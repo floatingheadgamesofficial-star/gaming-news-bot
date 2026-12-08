@@ -1,0 +1,9 @@
+# One feed per line:  Name | URL
+# These are news-only feeds, so fewer deals and guides get in.
+# Run "python -m newsbot check-feeds" to see which ones respond.
+IGN | https://www.ign.com/rss/v2/articles/feed
+PC Gamer | https://www.pcgamer.com/feeds/articletype/news/
+GameSpot | https://www.gamespot.com/feeds/game-news/
+Eurogamer | https://www.eurogamer.net/feed/news
+Polygon | https://www.polygon.com/rss/news/index.xml
+Rock Paper Shotgun | https://www.rockpapershotgun.com/feed

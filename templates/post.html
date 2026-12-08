@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Post</title>
+<style>
+  @font-face { font-family: "Anton"; src: url("fonts/Anton-Regular.ttf") format("truetype"); font-weight: 400; }
+  @font-face { font-family: "Fira Sans"; src: url("fonts/FiraSans-Regular.ttf") format("truetype"); font-weight: 400; }
+  @font-face { font-family: "Fira Sans"; src: url("fonts/FiraSans-SemiBold.ttf") format("truetype"); font-weight: 600; }
+
+  :root {
+    --night: #17113A;   /* deep arcade indigo */
+    --ink:   #F6F3FF;
+    --mist:  #B9B1E0;
+    --rule:  rgba(185, 177, 224, .22);
+    --accent: #FF6B3D;  /* set per rank */
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1080px; height: 1350px; overflow: hidden; background: var(--night); }
+  body { font-family: "Fira Sans", sans-serif; color: var(--ink); -webkit-font-smoothing: antialiased; }
+
+  .post {
+    position: relative; width: 1080px; height: 1350px; padding: 76px 84px 64px;
+    display: flex; flex-direction: column;
+    /* faint scanlines: a nod to CRT screens */
+    background: repeating-linear-gradient(0deg, rgba(255,255,255,.022) 0 2px, transparent 2px 7px), var(--night);
+  }
+  /* The one loud element: the story's rank in the day's top five */
+  .rank {
+    position: absolute; top: -40px; right: 40px;
+    font-family: "Anton", Impact, sans-serif; font-size: 640px; line-height: 1;
+    color: var(--accent);
+  }
+  .top { position: relative; height: 470px; display: flex; flex-direction: column; justify-content: space-between; }
+  .brand { font-weight: 600; font-size: 32px; }
+  .date { margin-top: 6px; font-size: 27px; color: var(--mist); }
+  .tag {
+    align-self: flex-start; background: var(--accent); color: var(--night);
+    font-weight: 600; font-size: 31px; padding: 9px 22px 11px; border-radius: 10px;
+  }
+  .content {
+    position: relative; flex: 1; min-height: 0;
+    display: flex; flex-direction: column; justify-content: flex-end; gap: 30px;
+    padding: 34px 0 44px;
+  }
+  .headline { font-family: "Anton", Impact, sans-serif; font-weight: 400; font-size: 112px; line-height: 1.04; text-wrap: balance; }
+  .summary { font-size: 38px; line-height: 1.34; color: var(--mist); max-width: 860px; }
+  .foot {
+    position: relative; display: flex; justify-content: space-between; align-items: baseline;
+    border-top: 2px solid var(--rule); padding-top: 26px; font-size: 29px; color: var(--mist);
+  }
+  .foot strong { color: var(--ink); font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="post">
+  <div class="rank" id="rank"></div>
+  <div class="top">
+    <div><div class="brand" id="brand"></div><div class="date" id="date"></div></div>
+    <div class="tag" id="tag"></div>
+  </div>
+  <div class="content" id="content">
+    <h1 class="headline" id="headline"></h1>
+    <p class="summary" id="summary"></p>
+  </div>
+  <div class="foot"><span>Source: <strong id="source"></strong></span><span id="handle"></span></div>
+</div>
+<script>
+  // Called by render.py with the post's data. Text is set with textContent, so nothing is treated as HTML.
+  window.renderPost = async function (d) {
+    document.documentElement.style.setProperty("--accent", d.accent);
+    for (const k of ["rank", "brand", "date", "tag", "headline", "summary", "source", "handle"]) {
+      document.getElementById(k).textContent = d[k] == null ? "" : String(d[k]);
+    }
+    await document.fonts.ready;
+    // Shrink the headline (then the summary) until everything fits above the footer.
+    const box = document.getElementById("content");
+    const h = document.getElementById("headline"), s = document.getElementById("summary");
+    const room = () => box.clientHeight - 34 - 44;
+    const used = () => h.offsetHeight + s.offsetHeight + 30;
+    let size = 112;
+    while (used() > room() && size > 64) { size -= 4; h.style.fontSize = size + "px"; }
+    let small = 38;
+    while (used() > room() && small > 28) { small -= 2; s.style.fontSize = small + "px"; }
+    return true;
+  };
+</script>
+</body>
+</html>
