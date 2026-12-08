@@ -1,7 +1,7 @@
 # Autopost runbook (followed by the Claude scheduled task)
 
 Each run publishes ONE post to Instagram @floating_game_head through the Windsor.ai connector.
-Runs at 08:40, 11:40, 14:40, 17:40 and 20:40 Singapore time, so 5 posts a day.
+Runs at 06:38, 11:40, 14:40, 17:40 and 20:40 Singapore time, so 5 posts a day.
 
 ## 0. Safety rules (always)
 - Post only to the Instagram account `floating_game_head` (Windsor account id 17841442134555638). No other account, no comments, no deletes, no DMs.
