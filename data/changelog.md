@@ -30,3 +30,7 @@
 
 ## 2026-12-09 (19:10)
 - New format for the 17:50 hot topic slot from 2026-12-10: carousel in the style of a viral GTA 6 carousel the user shared (art on top, purple panel with '03 / 08 • KICKER', big title, detail). Drawn art only, fully automatic (newsbot/make_carousel.py). 21:50 stays the checklist Reel. The review should compare carousel vs Reel views, saves and shares.
+
+## 2026-12-09 (20:20)
+- The user collected viral reference posts; saved as FORMULAS.md (sector7gaming grid: 64.3K likes / 38.7K shares; gta6.intel_ carousel: 50.6K likes / 37.5K shares). Hot topic runs read it first.
+- Checklist Reel upgraded to that grid style: controller button icons per row, up to 14 items, gold bonus row, slanted headline.

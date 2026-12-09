@@ -15,7 +15,11 @@ checklist.json:
    "cta": "Save this checklist!",
    "sources": ["Outlet", "Outlet"],
    "items": [{"icon": "one emoji", "title": "max ~22 chars", "detail": "max ~45 chars"}]}
-4 to 12 items: up to 6 are shown in one big column, 7 to 12 in two columns.
+4 to 14 items: up to 6 are shown in one big column, 7 to 14 in two columns.
+Optional per item: "buttons": controller glyphs instead of a tick box, tokens separated by spaces:
+  L1 L2 R1 R2 L3 R3 TRI CIR CRS SQR DPAD DUP DDOWN DLEFT DRIGHT OPTIONS + / x2   e.g. "L2 + R1", "TRI x2", "DLEFT / DRIGHT"
+Optional "bonus": {"text": "max ~90 chars", "buttons": "..."} shown as a full-width gold row under the grid.
+Optional "hook_style": "slant" (viral-style slanted headline) with "hook_sub": a smaller line under it, e.g. "You probably didn't know existed".
 Only use facts confirmed by at least two reliable sources. Original art only (no game logos, characters or key art).
 """
 import hashlib
