@@ -9,7 +9,7 @@ Runs 7 times a day, see the content plan.
 Work out your slot from the current Singapore time and record it as "slot" in data/posted.json.
 
 ## H. Hot topic Reel (HOT TOPIC slots only)
-Not breaking news: the gaming topic people are talking about and searching for right now, turned into a list Reel people want to save and share. Any game or platform, not only GTA 6.
+Always about video games (games, consoles, gaming platforms, gaming events, gaming charts); never a non-gaming topic, as the user asked. Not breaking news: the gaming topic people are talking about and searching for right now, turned into a list Reel people want to save and share. Any game or platform, not only GTA 6.
 H1. Find what's hot: search the web for this week's trending gaming topics (big launches, viral moments, charts, sales, free games, updates people are discussing). Pick the topic with the widest appeal that isn't in data/tips.json from the last 7 days.
 H2. Good formats (pick the best fit): "X hidden tips/controls for <hot game>", "X things you missed in <trailer/update>", "Top X best-selling / most-played games this week" (from published charts or Steam player counts), "Free games you can claim this week" (Epic, PS Plus, Game Pass, Prime Gaming), "X biggest games releasing this month", "<game> vs <game>: the numbers", "X settings to change first in <game>", "X mistakes to avoid in <game>".
 H3. Facts only: read at least two reliable sources and include an item only if they agree (exact buttons, dates, prices, numbers). Rankings must come from published data (sales charts, player counts, review scores), never from opinion. If a list can't reach 5 solid items, pick a different topic.
