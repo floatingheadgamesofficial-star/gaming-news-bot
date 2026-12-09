@@ -26,6 +26,17 @@ class IGError(RuntimeError):
     pass
 
 
+_SECRETS = []
+
+
+def _redact(text):
+    """Logs of a public repo are public: never let the token or ids reach them."""
+    for v in _SECRETS:
+        if v:
+            text = text.replace(v, "***")
+    return text
+
+
 _HOST = None
 
 
@@ -36,6 +47,7 @@ def _host():
 def detect_host(cfg):
     """Use whichever Instagram server accepts this token (unified-login tokens can need graph.facebook.com)."""
     global _HOST
+    _SECRETS[:] = [cfg.ig_token, cfg.ig_user_id]
     errors = {}
     hosts = [env("IG_API_HOST").rstrip("/")] if env("IG_API_HOST") else []
     hosts += ["https://graph.instagram.com", "https://graph.facebook.com"]
@@ -48,7 +60,7 @@ def detect_host(cfg):
             _HOST = host
             return host
         except Exception as e:  # noqa: BLE001
-            errors[host] = str(e)[:300]
+            errors[host] = _redact(str(e))[:300]
             log.warning("%s rejected the token: %s", host, errors[host])
     raise IGError("Token rejected by both Instagram servers: " + json.dumps(errors))
 
@@ -67,7 +79,7 @@ def _ok(resp):
     except ValueError:
         data = {"raw": resp.text[:300]}
     if resp.status_code >= 400 or "error" in data:
-        raise IGError(f"HTTP {resp.status_code}: {str(data)[:500]}")
+        raise IGError(_redact(f"HTTP {resp.status_code}: {str(data)}")[:500])
     return data
 
 
@@ -161,7 +173,7 @@ def run_queue(cfg, sha, repo):
                 qid = json.loads(path.read_text(encoding="utf-8"))["id"]
                 rec = pub.setdefault(qid, {"type": "?", "attempts": 0})
                 if not (rec.get("reel_media_id") or rec.get("carousel_media_id")):
-                    rec["error"] = str(e)[:400]
+                    rec["error"] = _redact(str(e))[:400]
             _save_published(pub)
             return len(pending)
     failed = 0
@@ -199,7 +211,7 @@ def run_queue(cfg, sha, repo):
             rec.pop("error", None)
         except Exception as e:  # noqa: BLE001
             failed += 1
-            rec["error"] = str(e)[:400]
+            rec["error"] = _redact(str(e))[:400]
             if rec.get(main_key):
                 rec["story_gave_up"] = rec["attempts"] >= MAX_ATTEMPTS
             log.error("Failed %s: %s", qid, e)
