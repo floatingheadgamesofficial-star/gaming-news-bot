@@ -1,6 +1,6 @@
 # Autopost runbook (followed by the Claude scheduled task)
 
-Each run publishes ONE post to Instagram @floating_game_head through the Windsor.ai connector.
+Each run publishes ONE news story to Instagram, as a Reel and a story, @floating_game_head through the Windsor.ai connector.
 Runs at 06:38, 11:40, 14:40, 17:40 and 20:40 Singapore time, so 5 posts a day.
 
 ## 0. Safety rules (always)
@@ -41,11 +41,15 @@ Then make the Reel from the same post.json: python3 -m newsbot.make_reel post.js
 Check one late frame of the Reel (ffmpeg -ss 8.5 -i HHMM-reel.mp4 -frames:v 1 check.jpg, then Read it). If text overlaps the button or is cut off, shorten the headline or summary and render again.
 Save post.json as data/posts/YYYY-MM-DD/HHMM.json too.
 
-## 6. Publish
+## 6. Publish (Reel + story only, no image post)
 - Commit the post image, story image, Reel and post.json, and push. Note the commit SHA.
-- Image URL: https://raw.githubusercontent.com/floatingheadgamesofficial-star/gaming-news-bot/<SHA>/data/posts/YYYY-MM-DD/HHMM.jpg
-- Windsor execute_action: connector "instagram", account "17841442134555638", action "create_image_post", params:
-  image_url, alt_text (headline + summary), caption in this format:
+- Raw URL base: https://raw.githubusercontent.com/floatingheadgamesofficial-star/gaming-news-bot/<SHA>/data/posts/YYYY-MM-DD/
+- Do NOT publish the 1080x1350 image as a feed post. It is only used to build the story image.
+- First publish the Reel: Windsor execute_action, connector "instagram", account "17841442134555638", action "create_video_post", params {"video_url": base + "HHMM-reel.mp4", "caption": caption below, "share_to_feed": true, "thumb_offset": 8500}. share_to_feed is true so the Reel also appears in the grid.
+  If the Reel fails after one retry, publish nothing else and send the user a push notification with a one-line reason.
+- Then publish the story: action "create_story", params {"image_url": base + "HHMM-story.jpg"}. If only the story fails, retry once, then just note it.
+
+Caption format:
 
   <Headline> <one emoji>
 
@@ -55,11 +59,8 @@ Save post.json as data/posts/YYYY-MM-DD/HHMM.json too.
 
   <5-7 hashtags, including #gaming #gamingnews>
 
-- Right after the feed post succeeds, publish the story: Windsor execute_action, connector "instagram", account "17841442134555638", action "create_story", params {"image_url": the same raw URL but ending in HHMM-story.jpg}. If only the story fails, retry once, then just note it; the feed post still counts.
-- Then publish the Reel: Windsor execute_action, connector "instagram", account "17841442134555638", action "create_video_post", params {"video_url": the same raw URL but ending in HHMM-reel.mp4, "caption": the same caption as the feed post, "share_to_feed": false, "thumb_offset": 8500}. share_to_feed is false so the grid doesn't show every story twice; the Reel still goes to the Reels tab and to non-followers. If only the Reel fails, retry once, then just note it.
-
 ## 7. Record
-Append to data/posted.json: date, time, headline, story, source, url, media_id, story_media_id, reel_media_id. Commit and push.
+Append to data/posted.json: date, time, headline, story, source, url, reel_media_id, story_media_id. Commit and push.
 
 ## Errors
 If anything fails, retry that step once. If it still fails, do not post, and send the user a push notification with a one-line reason.
