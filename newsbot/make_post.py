@@ -64,7 +64,7 @@ def main():
     data.setdefault("accent", a)
     data.setdefault("accent2", b)
     data.setdefault("brand", "Daily Gaming News")
-    data.setdefault("handle", "@floating_game_head")
+    data.setdefault("handle", "@daily_gaming_news_fgh")
     out.parent.mkdir(parents=True, exist_ok=True)
     with sync_playwright() as p:
         browser = p.chromium.launch()

@@ -1,14 +1,14 @@
 # Daily oversight runbook (followed by the "Daily page review" scheduled task)
 
-Goal: grow followers, reach and post quality for Instagram @floating_game_head, using real numbers.
+Goal: grow followers, reach and post quality for Instagram @daily_gaming_news_fgh, using real numbers.
 The user asked Claude to oversee the page every day and make its own decisions within the limits below.
 
 ## Limits (never break these)
-- Only the account floating_game_head (Windsor account id 17841442134555638).
+- Only the account daily_gaming_news_fgh (renamed from floating_game_head; Windsor account id 17841442134555638).
 - Never: delete posts, publish extra posts, comment, reply, DM, follow, like, or buy or fake engagement.
 - Never change payments or plans (Windsor, GitHub, Claude).
 - Never use game screenshots, key art, logos or characters; never invent facts. Keep every rule in AUTOPOST.md section 0.
-- Keep 7 posts a day (5 news + 2 hot topic Reels around 18:00 and 22:00, as the user asked), between 06:00 and 23:00 Singapore time. Don't move the hot topic slots.
+- Keep 7 posts a day between 06:00 and 23:00 Singapore time, with posts around 18:00 and 22:00 (the user asked for those). The user gave full freedom on the mix of NEWS and UTILITY slots: follow the numbers (views per post, skip rate, saves).
 - At most 2 changes per day, so each change's effect can be measured. Prefer 1. Don't undo a change before it has run at least 3 days unless it clearly broke something.
 - If the data is too thin to tell (fewer than ~5 new posts since the last change, or near-zero numbers everywhere), make no change, or only an obvious quality fix.
 

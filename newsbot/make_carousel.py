@@ -31,7 +31,7 @@ def main():
     out = Path(sys.argv[2])
     out.mkdir(parents=True, exist_ok=True)
     load_custom_art(data, src.resolve().parent)
-    data.setdefault("handle", "@floating_game_head")
+    data.setdefault("handle", "@daily_gaming_news_fgh")
     items = data.get("items") or []
     if not 2 <= len(items) <= 8:
         raise SystemExit("carousel needs 2 to 8 items")

@@ -30,7 +30,7 @@ def main():
     data.setdefault("accent", a)
     data.setdefault("accent2", b)
     data.setdefault("brand", "Daily Gaming News")
-    data.setdefault("handle", "@floating_game_head")
+    data.setdefault("handle", "@daily_gaming_news_fgh")
     out.parent.mkdir(parents=True, exist_ok=True)
     wav = out.with_suffix(".music.wav")
     mood = "tense" if data.get("tag") in ("Rumor", "Breaking") else ("chill" if data.get("tag") in ("Industry",) else "drive")

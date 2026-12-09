@@ -47,3 +47,9 @@
 - Quality: checklist Reel first frame, 19:40 news Reel late frame and story all readable, no overlaps. Last 5 captions checked; the GOTY list (incl. the Ocarina of Time remake) matches published nominee lists. No missed runs (the 15:40 slot only started with today's 17:50 plan change).
 - Change: none to templates, times or rules. Too little data, and the 21:00 theme/animation change has not run on any post yet. Only added today's result to the early-data note in AUTOPOST.md H0 so hot topic runs aim for stakes-driven one-screen checklists.
 - Watch next: 17:50 carousel (first run 2026-12-10) vs 21:50 checklist; news Reels vs hot topic; whether followers rise after the 1.9K-view Reel.
+
+## 2026-12-09 (23:30) big change, from the data
+- Day-1 numbers: best-ending checklist Reel 1,886 views / 23 saves / 55% skip; tips Reel 118; news Reels 7-48 (64-100% skip); Game Awards list 21.
+- New plan: 5 UTILITY posts (GTA 6 checklists with stakes: 10:40, 13:40, 15:40, 21:50 Reels + 17:50 carousel) and 2 NEWS posts (06:38, 19:40) done as news checklists (section N) instead of the old headline Reel.
+- Page renamed to @daily_gaming_news_fgh: handle updated in all makers; account id unchanged.
+- The review should judge this by views per post and skip rate, and keep GTA 6 utility as long as it wins.
