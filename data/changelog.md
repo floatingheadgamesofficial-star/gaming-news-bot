@@ -8,3 +8,7 @@
 
 ## 2026-12-09 (10:30)
 - Each run now draws original artwork for its story (setting and mood only, no characters or logos). Preset scenes stay as the fallback. The review should compare views before and after.
+
+## 2026-12-09 (12:30)
+- Cinematic finish added to all art: bloom, light rays, glow, haze, drifting dust, colour grade, vignette and film grain. Reels now move far, mid and near layers at different speeds (parallax).
+- Art standard raised in AUTOPOST.md 4b (light source, three depth layers, rim light, scale, detail). Reference: templates/art-examples/canyon-wreck-cinematic.svg. Starts with the 14:40 post. The review should compare views with the earlier posts.

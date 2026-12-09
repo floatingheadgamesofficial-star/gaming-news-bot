@@ -39,7 +39,15 @@ Draw an ORIGINAL illustration for this story as an SVG file, saved next to post.
 - Canvas: viewBox="0 0 1080 860". The bottom ~300px sits behind the text fade, so put the main subject in the top two thirds.
 - Show the story's setting and mood, not the game itself: for a sci-fi RPG, alien ruins under two moons; for a crime game, a neon skyline at night; for a racing game, a track at sunset; for hardware, a glowing chip; for a studio or industry story, an office tower or stage lights; for esports, an arena.
 - NEVER draw a game's characters, creatures, logos, title lettering, signature weapons, vehicles, costumes or symbols, or anything a fan would recognise as that specific game. If unsure, make it more generic.
-- Style: flat vector, rich gradients, glowing accents, a strong focal point and depth (sky, far, middle and near layers). Look at templates/art-examples/ for the expected level of detail.
+- Style: cinematic game concept art in vector form. Study templates/art-examples/canyon-wreck-cinematic.svg first and match or beat its detail. Every scene needs:
+  * one strong light source (sun, moon, neon sign, explosion, screen glow) drawn as an element with id="light": the template adds glow and light rays around it;
+  * depth in three layers, each wrapped in its own group: <g class="far"> (sky, stars, distant hills, hazy and light), <g class="mid"> (the main subject and its ground), <g class="near"> (dark foreground silhouettes framing the scene). Reels move these layers at different speeds for a 3D feel. Put no transform attribute on these three groups themselves; nest an inner <g> if you need one;
+  * atmospheric perspective: farther shapes lighter, bluer and lower in contrast; nearer shapes darker;
+  * rim light: thin bright strokes along edges that face the light;
+  * a focal point and a sense of scale (a tiny figure, vehicle or building next to something huge), with no recognisable character;
+  * gradients on every large shape, 40 or more shapes overall, and small details (windows, cables, rocks, sparks, smoke).
+  The main subject must sit between y=120 and y=560; the area below y=560 is covered by the text fade. Fill the whole canvas down to y=860 (no gaps showing the sky at the bottom).
+  It should look like polished stylised concept art, not like a real screenshot or photo of the game: never imitate real gameplay footage.
 - No <script>, no external images or fonts, no text in the art.
 - After rendering in step 5, look at the image. If the art is muddy, empty or unclear, improve it once; if it's still weak, remove "art" and use the preset scene.
 

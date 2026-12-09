@@ -1,5 +1,6 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><title>Post</title>
+<link rel="stylesheet" href="cinematic.css">
 <style>
 @font-face{font-family:"Anton";src:url("fonts/Anton-Regular.ttf")}
 @font-face{font-family:"Fira Sans";src:url("fonts/FiraSans-Regular.ttf");font-weight:400}
@@ -8,7 +9,8 @@
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{width:1080px;height:1350px;overflow:hidden;background:var(--bg);font-family:"Fira Sans",sans-serif;color:var(--ink)}
 .post{position:relative;width:1080px;height:1350px;overflow:hidden}
-.scene{position:absolute;inset:0 0 auto 0;height:860px}
+.scene{position:absolute;inset:0 0 auto 0;height:860px;overflow:hidden}
+.scene svg{filter:saturate(1.12) contrast(1.06)}
 .scene svg{width:100%;height:100%;display:block}
 /* fade art into the text panel */
 .fade{position:absolute;left:0;right:0;top:520px;height:360px;background:linear-gradient(180deg,rgba(14,10,36,0),var(--bg) 92%)}
@@ -27,17 +29,19 @@ html,body{width:1080px;height:1350px;overflow:hidden;background:var(--bg);font-f
 .bar{position:absolute;left:0;right:0;bottom:0;height:10px;background:linear-gradient(90deg,var(--a),var(--b))}
 </style></head><body>
 <div class="post">
- <div class="scene" id="scene"></div><div class="fade"></div><div class="scan"></div>
+ <div class="scene" id="scene"></div><div class="fade"></div>
  <div class="top"><div class="badge"><span class="dot"></span><span id="tag"></span></div><div class="brand" id="brand"></div></div>
  <div class="panel" id="panel"><div class="kicker" id="kicker"></div><h1 class="headline" id="headline"></h1><p class="summary" id="summary"></p></div>
  <div class="foot"><span>Source: <b id="source"></b></span><span id="handle"></span></div>
  <div class="bar"></div>
 </div>
 <script src="scenes.js"></script>
+<script src="cinematic.js"></script>
 <script>
 window.renderPost=async function(d){
  const s=document.documentElement.style;s.setProperty("--a",d.accent||"#FF3D7F");s.setProperty("--b",d.accent2||"#FFB13D");
  document.getElementById("scene").innerHTML=(d.svg || (window.SCENES[d.scene]||window.SCENES.stage)());
+ const sc=document.getElementById("scene");sc.querySelectorAll(".cine").forEach(e=>e.remove());if(d.cinematic!==false)window.addCinematic(sc,{seed:7});
  for(const k of ["tag","brand","kicker","summary","source","handle"])document.getElementById(k).textContent=d[k]||"";
  const h=document.getElementById("headline");h.textContent="";
  const hl=d.highlight&&d.headline.toLowerCase().indexOf(d.highlight.toLowerCase());
