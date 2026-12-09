@@ -40,3 +40,10 @@
 
 ## 2026-12-09 (21:00)
 - Feedback via the user: hot topic posts all looked the same. Added 8 colour themes with 3 headline fonts (templates/themes.js) and 6 animation styles for checklist Reels; carousels take themes too. Each run must avoid the themes of the last 3 hot topic posts (AUTOPOST.md H4d). The 'stage' background no longer has '2027/2028' drawn in.
+
+## 2026-12-09 (21:55, daily review)
+- Numbers: 2 followers, 8 media. All posts are under 24 h old (page started today), so no week-over-week comparison yet.
+- Best post: GTA 6 best-ending checklist Reel (manual, 20:16): 1,886 views / 1,093 reach / 23 saves / 13 likes, skip rate 54.7% (lowest of all). Next: GTA 6 shortcuts tips Reel 118 views. News Reels: 7 to 48 views (avg ~31), skip 64-100%. TGA GOTY nominees hot topic (old one-item-at-a-time format, no stakes): 21 views.
+- Quality: checklist Reel first frame, 19:40 news Reel late frame and story all readable, no overlaps. Last 5 captions checked; the GOTY list (incl. the Ocarina of Time remake) matches published nominee lists. No missed runs (the 15:40 slot only started with today's 17:50 plan change).
+- Change: none to templates, times or rules. Too little data, and the 21:00 theme/animation change has not run on any post yet. Only added today's result to the early-data note in AUTOPOST.md H0 so hot topic runs aim for stakes-driven one-screen checklists.
+- Watch next: 17:50 carousel (first run 2026-12-10) vs 21:50 checklist; news Reels vs hot topic; whether followers rise after the 1.9K-view Reel.

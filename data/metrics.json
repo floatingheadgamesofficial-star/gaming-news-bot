@@ -1,0 +1,107 @@
+[
+ {
+  "date": "2026-12-09",
+  "taken_sgt": "21:55",
+  "followers": 2,
+  "media_count": 8,
+  "cache_age": null,
+  "posts": [
+   {
+    "media_id": "18455646061120084",
+    "type": "IMAGE",
+    "timestamp": "2026-12-08T17:42:34+0000",
+    "views": 10,
+    "reach": 2,
+    "likes": 0,
+    "comments": 0,
+    "saves": 0,
+    "shares": 0,
+    "skip_rate": null
+   },
+   {
+    "media_id": "17972227683217606",
+    "type": "REELS",
+    "timestamp": "2026-12-09T12:15:02+0000",
+    "views": 1886,
+    "reach": 1093,
+    "likes": 13,
+    "comments": 0,
+    "saves": 23,
+    "shares": 0,
+    "skip_rate": 0.547
+   },
+   {
+    "media_id": "18120118406025164",
+    "type": "REELS",
+    "timestamp": "2026-12-09T11:50:13+0000",
+    "views": 32,
+    "reach": 27,
+    "likes": 1,
+    "comments": 0,
+    "saves": 0,
+    "shares": 0,
+    "skip_rate": 0.643
+   },
+   {
+    "media_id": "18177509008458087",
+    "type": "REELS",
+    "timestamp": "2026-12-09T09:58:20+0000",
+    "views": 21,
+    "reach": 17,
+    "likes": 2,
+    "comments": 0,
+    "saves": 0,
+    "shares": 0,
+    "skip_rate": 0.588
+   },
+   {
+    "media_id": "18130308565919986",
+    "type": "REELS",
+    "timestamp": "2026-12-09T07:03:24+0000",
+    "views": 118,
+    "reach": 102,
+    "likes": 1,
+    "comments": 0,
+    "saves": 1,
+    "shares": 1,
+    "skip_rate": 0.765
+   },
+   {
+    "media_id": "18199726537395543",
+    "type": "REELS",
+    "timestamp": "2026-12-09T06:49:52+0000",
+    "views": 48,
+    "reach": 43,
+    "likes": 0,
+    "comments": 0,
+    "saves": 0,
+    "shares": 0,
+    "skip_rate": 0.78
+   },
+   {
+    "media_id": "17887517562629149",
+    "type": "REELS",
+    "timestamp": "2026-12-09T03:50:13+0000",
+    "views": 7,
+    "reach": 5,
+    "likes": 0,
+    "comments": 0,
+    "saves": 0,
+    "shares": 0,
+    "skip_rate": 1
+   },
+   {
+    "media_id": "17911012902671547",
+    "type": "REELS",
+    "timestamp": "2026-12-09T00:22:10+0000",
+    "views": 36,
+    "reach": 32,
+    "likes": 1,
+    "comments": 0,
+    "saves": 0,
+    "shares": 0,
+    "skip_rate": 0.788
+   }
+  ]
+ }
+]
