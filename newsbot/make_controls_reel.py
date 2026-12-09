@@ -7,6 +7,7 @@ tips.json: {"tag", "title_top", "title_hl", "title_bottom", "subtitle", "sources
 Button ids: dup ddown dleft dright tri cir crs sqr l1 l2 r1 r2 l3 r3 (use "dleft|dright" to light two at once).
 Only use controls confirmed by at least two reliable sources.
 """
+import hashlib
 import json
 import subprocess
 import sys
@@ -14,6 +15,7 @@ from pathlib import Path
 
 from playwright.sync_api import sync_playwright
 
+from . import music
 from .core import ROOT
 
 FPS = 30
@@ -23,8 +25,11 @@ def main():
     data = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
     out = Path(sys.argv[2])
     out.parent.mkdir(parents=True, exist_ok=True)
+    wav = out.with_suffix(".music.wav")
+    n_items = len(data["items"])
+    music.write_wav(wav, music.make(2.4 + 2.9 * n_items + 3.0 + 0.5, int(hashlib.sha1(data["title_hl"].encode()).hexdigest()[:8], 16), data.get("music", "drive")))
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "image2pipe", "-framerate", str(FPS), "-c:v", "mjpeg", "-i", "-",
-           "-f", "lavfi", "-i", "anullsrc=channel_layout=stereo:sample_rate=44100", "-shortest",
+           "-i", str(wav), "-af", "loudnorm=I=-16:TP=-1.5:LRA=11", "-shortest",
            "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", "-profile:v", "high",
            "-r", str(FPS), "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", str(out)]
     ff = subprocess.Popen(cmd, stdin=subprocess.PIPE)
@@ -41,6 +46,7 @@ def main():
     ff.stdin.close()
     if ff.wait() != 0:
         raise SystemExit("ffmpeg failed")
+    wav.unlink(missing_ok=True)
     print(out, f"{duration:.1f}s")
 
 

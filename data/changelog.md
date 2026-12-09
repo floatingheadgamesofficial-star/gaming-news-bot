@@ -15,3 +15,6 @@
 
 ## 2026-12-09 (15:10)
 - Manual post at the user's request: Reel '8 GTA 6 shortcuts' with an animated controller (newsbot/make_controls_reel.py). Logged in data/manual-posts.json, not posted.json. It's a tips post, a different format from news: the review should compare its saves, shares and views with the news Reels.
+
+## 2026-12-09 (15:30)
+- Reels now have original background music generated per Reel by newsbot/music.py (no samples, no copyrighted audio), about -16 LUFS. Mood follows the tag: Rumor/Breaking = tense, Industry = chill, others = drive. Starts with the 17:40 post. The review should compare views and watch-through with the silent Reels from earlier today.

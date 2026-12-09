@@ -32,7 +32,8 @@ Attach floatingheadgamesofficial-star/gaming-news-bot with push access and clone
  "highlight": a key word or phrase from the headline,
  "summary": one sentence, max 130 characters, what happened and why it matters,
  "source": outlet name,
- "art": "art.svg" (see 4b)}
+ "art": "art.svg" (see 4b),
+ "music": optional, "drive" | "tense" | "chill" to override the mood picked from the tag}
 
 ## 4b. Draw the artwork for this story
 Draw an ORIGINAL illustration for this story as an SVG file, saved next to post.json as art.svg, and add "art": "art.svg" to post.json. Keep "scene" too: it sets the colours and is the fallback.
