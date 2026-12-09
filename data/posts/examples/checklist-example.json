@@ -1,0 +1,16 @@
+{"tag": "GTA 6 Tips", "scene": "city", "music": "drive",
+ "hook": ["8 GTA 6", "shortcuts", "nobody told you"], "hook_hl": 1,
+ "strip": "8 hidden controls", "strip_side": "The game never explains these!",
+ "warning": "Stop opening the menu for the radio",
+ "cta": "Save this checklist!",
+ "sources": ["PC Gamer", "Kotaku", "GameLeap", "Player.One"],
+ "items": [
+  {"icon": "😡", "title": "Road rage", "detail": "R3 / right stick in a vehicle"},
+  {"icon": "😤", "title": "Flip people off", "detail": "Hold L2 + R1 / LT + RB on foot"},
+  {"icon": "🔑", "title": "Engine running", "detail": "Double-tap Triangle / Y"},
+  {"icon": "🚨", "title": "Hide from cops", "detail": "Hold Circle / B in a car"},
+  {"icon": "🎯", "title": "Swap shoulder", "detail": "D-pad Left while aiming"},
+  {"icon": "📻", "title": "Radio on / off", "detail": "Double-tap D-pad Left"},
+  {"icon": "↔️", "title": "Turn signals", "detail": "D-pad Left or Right, driving"},
+  {"icon": "🪑", "title": "Rest anywhere", "detail": "Hold Circle / B on foot"}
+ ]}

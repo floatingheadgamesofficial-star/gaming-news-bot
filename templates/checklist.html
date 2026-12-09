@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Checklist Reel</title>
+<link rel="stylesheet" href="cinematic.css">
+<style>
+@font-face{font-family:"Anton";src:url("fonts/Anton-Regular.ttf")}
+@font-face{font-family:"Fira Sans";src:url("fonts/FiraSans-Regular.ttf");font-weight:400}
+@font-face{font-family:"Fira Sans";src:url("fonts/FiraSans-SemiBold.ttf");font-weight:600}
+:root{--a:#FF3D7F;--b:#FFB13D;--c:#3DF5FF;--bg:#0E0A24;--mist:#C9C2EE;--ok:#7CFF6B}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--bg);font-family:"Fira Sans",sans-serif;color:#fff}
+.reel{position:relative;width:1080px;height:1920px;overflow:hidden}
+.bgart{position:absolute;left:0;right:0;top:0;height:900px;opacity:.55}
+.bgart svg{width:100%;height:100%;display:block}
+.bgfade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,10,36,.15) 0,rgba(14,10,36,.55) 22%,rgba(14,10,36,.92) 36%,var(--bg) 48%)}
+.bar{position:absolute;left:0;top:0;height:10px;width:100%;background:linear-gradient(90deg,var(--a),var(--b));transform-origin:left}
+.top{position:absolute;top:150px;left:48px;right:48px;display:flex;justify-content:space-between;align-items:center}
+.badge{display:flex;align-items:center;gap:12px;background:var(--a);color:var(--bg);font-weight:600;font-size:34px;padding:12px 26px 14px 22px;border-radius:999px;box-shadow:0 0 40px var(--a)}
+.dot{width:16px;height:16px;border-radius:50%;background:var(--bg)}
+.brand{font-weight:600;font-size:28px;background:rgba(14,10,36,.6);padding:10px 20px;border-radius:999px}
+.hook{position:absolute;left:48px;right:48px;top:240px;font-family:"Anton",Impact,sans-serif;font-size:150px;line-height:.92;text-transform:uppercase;text-shadow:0 8px 0 rgba(0,0,0,.45)}
+.hook span{color:var(--b);text-shadow:0 0 40px var(--b),0 8px 0 rgba(0,0,0,.45)}
+.strip{position:absolute;left:0;right:0;display:flex;align-items:center;gap:22px;padding:16px 48px;background:linear-gradient(90deg,var(--a),#B02A86);box-shadow:0 0 40px rgba(255,61,127,.45)}
+.strip .box{width:54px;height:54px;border:5px solid #fff;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:40px;font-weight:600;flex:none}
+.strip .main{font-family:"Anton";font-size:58px;line-height:1;text-transform:uppercase}
+.strip .side{margin-left:auto;font-weight:600;font-size:28px;line-height:1.15;text-align:right;color:#FFE3A8;max-width:300px}
+.grid{position:absolute;left:24px;right:104px;display:grid;gap:14px}
+.grid.two{grid-template-columns:1fr 1fr}
+.cell{position:relative;display:flex;align-items:center;gap:14px;padding:14px 14px 14px 12px;border-radius:22px;background:rgba(32,24,74,.88);border:3px solid rgba(255,61,127,.55);box-shadow:0 0 26px rgba(255,61,127,.16);overflow:hidden}
+.cell .n{font-family:"Anton";font-size:58px;line-height:1;color:var(--a);text-shadow:0 0 18px var(--a);width:66px;text-align:center;flex:none}
+.cell .ic{width:96px;height:96px;flex:none;border-radius:16px;background:linear-gradient(160deg,#3A2C7A,#1A1340);border:2px solid rgba(61,245,255,.4);display:flex;align-items:center;justify-content:center;font-size:58px}
+.cell .tx{flex:1;min-width:0}
+.cell .t{font-family:"Anton";font-size:40px;line-height:1.02;text-transform:uppercase}
+.cell .d{font-size:24px;line-height:1.18;color:var(--mist);margin-top:5px;font-weight:600}
+.cell .ck{width:50px;height:50px;flex:none;border:4px solid var(--mist);border-radius:10px;display:flex;align-items:center;justify-content:center}
+.cell .ck svg{width:40px;height:40px}
+.cell .ck path{fill:none;stroke:var(--ok);stroke-width:7;stroke-linecap:round;stroke-linejoin:round}
+.cell.done{border-color:rgba(124,255,107,.75);box-shadow:0 0 30px rgba(124,255,107,.25)}
+.cell.done .ck{border-color:var(--ok)}
+.one .cell{padding:20px 22px}
+.one .cell .ic{width:120px;height:120px;font-size:72px}
+.one .cell .n{font-size:74px;width:84px}
+.one .cell .t{font-size:56px}
+.one .cell .d{font-size:32px}
+.one .cell .ck{width:64px;height:64px}
+.one .cell .ck svg{width:52px;height:52px}
+.warn{position:absolute;left:0;right:0;padding:16px 40px;text-align:center;font-family:"Anton";font-size:46px;text-transform:uppercase;color:var(--bg);
+  background:repeating-linear-gradient(-45deg,#FFD23D 0 34px,#FFC21A 34px 68px);border-top:8px solid #111;border-bottom:8px solid #111}
+.cta{position:absolute;left:48px;right:48px;display:flex;justify-content:center}
+.cta div{font-family:"Anton";font-size:64px;text-transform:uppercase;background:linear-gradient(90deg,var(--a),var(--b));color:var(--bg);padding:14px 48px 18px;border-radius:999px;box-shadow:0 0 50px var(--a)}
+.srcs{position:absolute;left:48px;right:48px;text-align:center;font-size:26px;color:var(--mist)}
+</style></head><body>
+<div class="reel">
+ <div class="bgart" id="bgart"></div><div class="bgfade"></div>
+ <div class="bar" id="bar"></div>
+ <div class="top"><div class="badge"><span class="dot"></span><span id="tag"></span></div><div class="brand" id="brand"></div></div>
+ <div class="hook" id="hook"></div>
+ <div class="strip" id="strip"><div class="box">✓</div><div class="main" id="smain"></div><div class="side" id="sside"></div></div>
+ <div class="grid" id="grid"></div>
+ <div class="warn" id="warn"></div>
+ <div class="cta" id="cta"><div id="ctat"></div></div>
+ <div class="srcs" id="srcs"></div>
+</div>
+<script src="scenes.js"></script>
+<script src="cinematic.js"></script>
+<script>
+const $ = id => document.getElementById(id);
+let D, N, START = 1.4, STEP = 0.55, HOLD = 3.4;
+function ease(x){return 1-Math.pow(1-Math.min(1,Math.max(0,x)),3)}
+function show(el,a,dy){el.style.opacity=a; el.style.transform=`translateY(${(1-a)*(dy||30)}px)`}
+window.setup = async function (d) {
+  D = d; N = d.items.length;
+  if (d.accent) document.documentElement.style.setProperty("--a", d.accent);
+  $("bgart").innerHTML = window.SCENES[d.scene || "city"]();
+  window.addCinematic($("bgart"), {seed: 7, dust: 24});
+  $("tag").textContent = d.tag; $("brand").textContent = d.brand || "Daily Gaming News";
+  // hook: array of lines, the line index in hook_hl gets the accent colour
+  const h = $("hook"); h.textContent = "";
+  d.hook.forEach((line, i) => { if (i) h.append(document.createElement("br"));
+    if (i === (d.hook_hl ?? d.hook.length - 1)) { const s = document.createElement("span"); s.textContent = line; h.append(s); } else h.append(line); });
+  $("smain").textContent = d.strip; $("sside").textContent = d.strip_side || "";
+  const g = $("grid"); g.className = "grid " + (N > 6 ? "two" : "one");
+  d.items.forEach((it, i) => {
+    const c = document.createElement("div"); c.className = "cell";
+    c.innerHTML = `<div class="n"></div><div class="ic"></div><div class="tx"><div class="t"></div><div class="d"></div></div><div class="ck"><svg viewBox="0 0 40 40"><path pathLength="1" d="M7 21 L16 30 L33 10"/></svg></div>`;
+    c.querySelector(".n").textContent = String(i + 1).padStart(2, "0");
+    c.querySelector(".ic").textContent = it.icon || "";
+    c.querySelector(".t").textContent = it.title; c.querySelector(".d").textContent = it.detail || "";
+    if (N > 6) { const col = i < Math.ceil(N / 2) ? 0 : 1, row = col ? i - Math.ceil(N / 2) : i; c.style.gridColumn = col + 1; c.style.gridRow = row + 1; }
+    g.append(c);
+  });
+  $("warn").textContent = d.warning || ""; $("warn").style.display = d.warning ? "block" : "none";
+  $("ctat").textContent = d.cta || "Save this checklist!";
+  $("srcs").textContent = "Sources: " + d.sources.join(", ");
+  await document.fonts.ready;
+  let size = 150; window.BOTTOM = layout(d);
+  while (window.BOTTOM > 1880 && size > 96) { size -= 6; $("hook").style.fontSize = size + "px"; window.BOTTOM = layout(d); }
+  window.DURATION = START + N * STEP + HOLD;
+  return window.DURATION;
+};
+function layout(d) {
+  // stack the blocks top to bottom from the hook down (right column leaves ~100px for Instagram's side buttons)
+  let y = $("hook").offsetTop + $("hook").offsetHeight + 34;
+  $("strip").style.top = y + "px"; y += $("strip").offsetHeight + 22;
+  $("grid").style.top = y + "px"; y += $("grid").offsetHeight + 24;
+  if (d.warning) { $("warn").style.top = y + "px"; y += $("warn").offsetHeight + 28; }
+  $("cta").style.top = y + "px"; y += $("cta").offsetHeight + 16;
+  $("srcs").style.top = y + "px"; y += $("srcs").offsetHeight;
+  return y;
+}
+window.frame = function (t) {
+  const T = window.DURATION;
+  $("bar").style.transform = `scaleX(${t / T})`;
+  // everything is on screen from the first frame; small entrance motion only
+  show($("hook"), 0.6 + 0.4 * ease(t / 0.4), 20);
+  show($("strip"), 0.6 + 0.4 * ease((t - 0.1) / 0.4), 15);
+  [...$("grid").children].forEach((c, i) => {
+    const a = 0.75 + 0.25 * ease((t - 0.15 - i * 0.04) / 0.4); c.style.opacity = a;
+    const k = (t - START - i * STEP) / 0.3, p = c.querySelector(".ck path");
+    p.style.strokeDasharray = `${Math.min(1, Math.max(0, k))} 1`; p.style.opacity = k > 0 ? 1 : 0;
+    c.classList.toggle("done", k >= 1);
+    c.style.transform = k > 0 && k < 1.6 ? `scale(${1 + 0.035 * Math.sin(Math.min(1, k / 1.6) * Math.PI)})` : "none";
+  });
+  show($("warn"), 0.8 + 0.2 * ease((t - 0.3) / 0.4), 10);
+  const end = START + N * STEP;
+  const pulse = t > end ? 1 + 0.06 * Math.sin((t - end) * 6) : 1;
+  $("cta").style.opacity = 0.85 + 0.15 * ease((t - 0.3) / 0.4); $("cta").style.transform = `scale(${pulse})`;
+  $("srcs").style.opacity = 1;
+};
+</script></body></html>
