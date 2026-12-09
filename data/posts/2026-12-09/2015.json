@@ -1,0 +1,63 @@
+{
+ "tag": "GTA 6 Guide",
+ "scene": "city",
+ "music": "tense",
+ "hook": [
+  "Don't start",
+  "the GTA 6",
+  "finale yet"
+ ],
+ "hook_hl": 2,
+ "strip": "Best ending: 8 steps",
+ "strip_side": "Some can't be undone!",
+ "warning": "Light spoilers: final choices named",
+ "cta": "Save this checklist!",
+ "sources": [
+  "Insider Gaming",
+  "MetaForge",
+  "Rare Thief",
+  "Game Rant"
+ ],
+ "items": [
+  {
+   "icon": "💰",
+   "title": "Save $2M",
+   "detail": "In BuckMe Family Savings"
+  },
+  {
+   "icon": "🔒",
+   "title": "No way back",
+   "detail": "Savings can't be withdrawn"
+  },
+  {
+   "icon": "💵",
+   "title": "Keep $150K",
+   "detail": "For Abe's fee (unlocks finale)"
+  },
+  {
+   "icon": "❤️",
+   "title": "Max the bond",
+   "detail": "Hot Together (4/4)"
+  },
+  {
+   "icon": "🕴️",
+   "title": "Stay clean",
+   "detail": "Both profiles Professional"
+  },
+  {
+   "icon": "💾",
+   "title": "Manual save",
+   "detail": "Before Abe's office, no replay"
+  },
+  {
+   "icon": "🎯",
+   "title": "Pick Shoot",
+   "detail": "Not Take Deal (Protective Custody)"
+  },
+  {
+   "icon": "🌊",
+   "title": "Swim for It",
+   "detail": "Then Exit (The End of the Road)"
+  }
+ ]
+}
