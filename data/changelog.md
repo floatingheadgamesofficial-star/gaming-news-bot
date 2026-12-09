@@ -27,3 +27,6 @@
 ## 2026-12-09 (17:50)
 - Correction from the user: the idea was hot topics in general, not GTA 6 only. New plan: 7 posts a day. NEWS at 06:38, 10:40, 13:40, 15:40, 19:40; HOT TOPIC Reels (any trending game or theme, list format) at 17:50 and 21:50 so they land around 18:00 and 22:00. The 14:40/20:40 tips slots are gone.
 - Duplicate rule is now per slot instead of 'not within 2 hours'.
+
+## 2026-12-09 (19:10)
+- New format for the 17:50 hot topic slot from 2026-12-10: carousel in the style of a viral GTA 6 carousel the user shared (art on top, purple panel with '03 / 08 • KICKER', big title, detail). Drawn art only, fully automatic (newsbot/make_carousel.py). 21:50 stays the checklist Reel. The review should compare carousel vs Reel views, saves and shares.
