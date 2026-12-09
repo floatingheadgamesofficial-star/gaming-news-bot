@@ -12,3 +12,6 @@
 ## 2026-12-09 (12:30)
 - Cinematic finish added to all art: bloom, light rays, glow, haze, drifting dust, colour grade, vignette and film grain. Reels now move far, mid and near layers at different speeds (parallax).
 - Art standard raised in AUTOPOST.md 4b (light source, three depth layers, rim light, scale, detail). Reference: templates/art-examples/canyon-wreck-cinematic.svg. Starts with the 14:40 post. The review should compare views with the earlier posts.
+
+## 2026-12-09 (15:10)
+- Manual post at the user's request: Reel '8 GTA 6 shortcuts' with an animated controller (newsbot/make_controls_reel.py). Logged in data/manual-posts.json, not posted.json. It's a tips post, a different format from news: the review should compare its saves, shares and views with the news Reels.

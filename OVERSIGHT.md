@@ -26,6 +26,7 @@ The user asked Claude to oversee the page every day and make its own decisions w
 ## 3. Review quality
 - Render one recent Reel frame and one story image from data/posts (the newest folder) and look at them with Read. Check: text fits, nothing overlaps, readable on a phone, art matches the story.
 - Read the last 5 captions. Check: facts match the source, rumors marked, no copied sentences, hashtags relevant.
+- Also read data/manual-posts.json: posts made by hand at the user's request (for example tips Reels). Include them in the comparison, but don't count them as scheduled runs.
 - Check data/posted.json for missed runs (fewer than 5 posts on a past day), failures or repeats.
 
 ## 4. Decide
