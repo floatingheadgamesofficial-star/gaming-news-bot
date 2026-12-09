@@ -1,0 +1,77 @@
+{
+ "for_date": "2026-12-09",
+ "for_slot": "21:50",
+ "topic": "GTA 6 best ending checklist (before Protective Custody)",
+ "game": "GTA 6",
+ "approved_by_user": "2026-12-09 chat: user said Okay to doing the best-ending checklist at 22:00",
+ "source_urls": [
+  "https://insider-gaming.com/all-gta-6-endings-explained-how-to-get-best-ending/",
+  "https://metaforge.app/gta-6/gta-6-endings-how-to-get-every-ending",
+  "https://rarethief.com/how-to-get-the-best-ending-in-gta-vi/",
+  "https://gamerant.com/gta-6-missables-points-of-no-return-grand-theft-auto-6/"
+ ],
+ "verified_note": "Every item is stated by 2+ of these pages (read 2026-12-09). Left out on purpose: number of endings (pages disagree: 8 vs ~9+), exact minimum relationship tier (3/4 vs 4/4; 4/4 works on all pages).",
+ "checklist": {
+  "tag": "GTA 6 Guide",
+  "scene": "city",
+  "music": "tense",
+  "hook": [
+   "Don't start",
+   "the GTA 6",
+   "finale yet"
+  ],
+  "hook_hl": 2,
+  "strip": "Best ending: 8 steps",
+  "strip_side": "Some can't be undone!",
+  "warning": "No story spoilers, just the steps",
+  "cta": "Save this checklist!",
+  "sources": [
+   "Insider Gaming",
+   "MetaForge",
+   "Rare Thief",
+   "Game Rant"
+  ],
+  "items": [
+   {
+    "icon": "💰",
+    "title": "Save $2M",
+    "detail": "In BuckMe Family Savings"
+   },
+   {
+    "icon": "🔒",
+    "title": "No way back",
+    "detail": "Savings can't be withdrawn"
+   },
+   {
+    "icon": "💵",
+    "title": "Keep $150K",
+    "detail": "For Abe's fee (unlocks finale)"
+   },
+   {
+    "icon": "❤️",
+    "title": "Max the bond",
+    "detail": "Hot Together (4/4)"
+   },
+   {
+    "icon": "🕴️",
+    "title": "Stay clean",
+    "detail": "Both profiles Professional"
+   },
+   {
+    "icon": "💾",
+    "title": "Manual save",
+    "detail": "Before Abe's office, no replay"
+   },
+   {
+    "icon": "🎯",
+    "title": "Pick Shoot",
+    "detail": "Not Take Deal (Protective Custody)"
+   },
+   {
+    "icon": "🌊",
+    "title": "Swim for It",
+    "detail": "Then Exit (The End of the Road)"
+   }
+  ]
+ }
+}
