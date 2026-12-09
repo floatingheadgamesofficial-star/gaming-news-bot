@@ -10,6 +10,7 @@ carousel.json:
   sources      outlet names, shown on the last slide
   art          optional path to an original SVG (viewBox 0 0 1080 860, AUTOPOST.md 4b rules); each slide shows a different crop
   scene        preset scene used if there is no art (city, space, retro, stage, fantasy, racing, hardware, arena)
+  theme        neon | vapor | ice | inferno | toxic | gold | military | royal (colours and headline font)
   accent, accent2   optional hex colours
 Writes 01.jpg (cover), 02.jpg ... and the last slide (save + follow + sources). At most 10 slides.
 Fails if any slide's text doesn't fit: shorten it.

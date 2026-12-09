@@ -5,36 +5,38 @@
 @font-face{font-family:"Anton";src:url("fonts/Anton-Regular.ttf")}
 @font-face{font-family:"Fira Sans";src:url("fonts/FiraSans-Regular.ttf");font-weight:400}
 @font-face{font-family:"Fira Sans";src:url("fonts/FiraSans-SemiBold.ttf");font-weight:600}
-:root{--a:#FF3D7F;--b:#FFB13D;--c:#3DF5FF;--bg:#0E0A24;--mist:#C9C2EE;--ok:#7CFF6B}
+@font-face{font-family:"Archivo Black";src:url("fonts/ArchivoBlack-Regular.ttf")}
+@font-face{font-family:"Montserrat";src:url("fonts/Montserrat-Italic-VF.ttf");font-style:italic;font-weight:100 900}
+:root{--r:22px;--a2:#B02A86;--bgrgb:14,10,36;--cell:rgba(32,24,74,.88);--ic1:#3A2C7A;--ic2:#1A1340;--w1:#FFD23D;--w2:#FFC21A;--gold:#FFD23D;--hf:"Anton";--hw:400;--hs:normal;--hscale:1;--a:#FF3D7F;--b:#FFB13D;--c:#3DF5FF;--bg:#0E0A24;--mist:#C9C2EE;--ok:#7CFF6B}
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{width:1080px;height:1920px;overflow:hidden;background:var(--bg);font-family:"Fira Sans",sans-serif;color:#fff}
 .reel{position:relative;width:1080px;height:1920px;overflow:hidden}
 .bgart{position:absolute;left:0;right:0;top:0;height:900px;opacity:.55}
 .bgart svg{width:100%;height:100%;display:block}
-.bgfade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,10,36,.15) 0,rgba(14,10,36,.55) 22%,rgba(14,10,36,.92) 36%,var(--bg) 48%)}
+.bgfade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(var(--bgrgb),.15) 0,rgba(var(--bgrgb),.55) 22%,rgba(var(--bgrgb),.92) 36%,var(--bg) 48%)}
 .bar{position:absolute;left:0;top:0;height:10px;width:100%;background:linear-gradient(90deg,var(--a),var(--b));transform-origin:left}
 .top{position:absolute;top:150px;left:48px;right:48px;display:flex;justify-content:space-between;align-items:center}
 .badge{display:flex;align-items:center;gap:12px;background:var(--a);color:var(--bg);font-weight:600;font-size:34px;padding:12px 26px 14px 22px;border-radius:999px;box-shadow:0 0 40px var(--a)}
 .dot{width:16px;height:16px;border-radius:50%;background:var(--bg)}
 .brand{font-weight:600;font-size:28px;background:rgba(14,10,36,.6);padding:10px 20px;border-radius:999px}
-.hook{position:absolute;left:48px;right:48px;top:240px;font-family:"Anton",Impact,sans-serif;font-size:150px;line-height:.92;text-transform:uppercase;text-shadow:0 8px 0 rgba(0,0,0,.45)}
+.hook{position:absolute;left:48px;right:48px;top:240px;font-family:var(--hf),"Anton",Impact,sans-serif;font-weight:var(--hw);font-style:var(--hs);font-size:150px;line-height:.92;text-transform:uppercase;text-shadow:0 8px 0 rgba(0,0,0,.45)}
 .hook span{color:var(--b);text-shadow:0 0 40px var(--b),0 8px 0 rgba(0,0,0,.45)}
-.strip{position:absolute;left:0;right:0;display:flex;align-items:center;gap:22px;padding:16px 48px;background:linear-gradient(90deg,var(--a),#B02A86);box-shadow:0 0 40px rgba(255,61,127,.45)}
+.strip{position:absolute;left:0;right:0;display:flex;align-items:center;gap:22px;padding:16px 48px;background:linear-gradient(90deg,var(--a),var(--a2));box-shadow:0 0 40px color-mix(in srgb,var(--a) 45%,transparent)}
 .strip .box{width:54px;height:54px;border:5px solid #fff;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:40px;font-weight:600;flex:none}
 .strip .main{font-family:"Anton";font-size:58px;line-height:1;text-transform:uppercase}
 .strip .side{margin-left:auto;font-weight:600;font-size:28px;line-height:1.15;text-align:right;color:#FFE3A8;max-width:300px}
 .grid{position:absolute;left:24px;right:104px;display:grid;gap:14px}
 .grid.two{grid-template-columns:1fr 1fr}
-.cell{position:relative;display:flex;align-items:center;gap:14px;padding:14px 14px 14px 12px;border-radius:22px;background:rgba(32,24,74,.88);border:3px solid rgba(255,61,127,.55);box-shadow:0 0 26px rgba(255,61,127,.16);overflow:hidden}
+.cell{position:relative;display:flex;align-items:center;gap:14px;padding:14px 14px 14px 12px;border-radius:var(--r);background:var(--cell);border:3px solid color-mix(in srgb,var(--a) 55%,transparent);box-shadow:0 0 26px color-mix(in srgb,var(--a) 16%,transparent);overflow:hidden}
 .cell .n{font-family:"Anton";font-size:58px;line-height:1;color:var(--a);text-shadow:0 0 18px var(--a);width:66px;text-align:center;flex:none}
-.cell .ic{width:96px;height:96px;flex:none;border-radius:16px;background:linear-gradient(160deg,#3A2C7A,#1A1340);border:2px solid rgba(61,245,255,.4);display:flex;align-items:center;justify-content:center;font-size:58px}
+.cell .ic{width:96px;height:96px;flex:none;border-radius:16px;background:linear-gradient(160deg,var(--ic1),var(--ic2));border:2px solid color-mix(in srgb,var(--c) 40%,transparent);display:flex;align-items:center;justify-content:center;font-size:58px}
 .cell .tx{flex:1;min-width:0}
 .cell .t{font-family:"Anton";font-size:40px;line-height:1.02;text-transform:uppercase}
 .cell .d{font-size:24px;line-height:1.18;color:var(--mist);margin-top:5px;font-weight:600}
 .cell .ck{width:50px;height:50px;flex:none;border:4px solid var(--mist);border-radius:10px;display:flex;align-items:center;justify-content:center}
 .cell .ck svg{width:40px;height:40px}
 .cell .ck path{fill:none;stroke:var(--ok);stroke-width:7;stroke-linecap:round;stroke-linejoin:round}
-.cell.done{border-color:rgba(124,255,107,.75);box-shadow:0 0 30px rgba(124,255,107,.25)}
+.cell.done{border-color:var(--ok);box-shadow:0 0 30px color-mix(in srgb,var(--ok) 25%,transparent)}
 .cell.done .ck{border-color:var(--ok)}
 .one .cell{padding:20px 22px}
 .one .cell .ic{width:120px;height:120px;font-size:72px}
@@ -52,10 +54,10 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:var(--bg);font-f
 .btns .dpad{width:54px;height:54px}
 .btns .op{font-size:28px;color:var(--mist)}
 .btns .x2{font-family:"Anton";font-size:34px;color:#fff}
-.cell.hot{border-color:rgba(61,245,255,.85);box-shadow:0 0 30px rgba(61,245,255,.3)}
+.cell.hot{border-color:var(--c);box-shadow:0 0 30px color-mix(in srgb,var(--c) 30%,transparent)}
 .cell.hot .btns .g:not(.op):not(.x2){border-color:#3DF5FF;box-shadow:0 0 16px #3DF5FF}
-.bonus{position:absolute;left:24px;right:60px;display:flex;align-items:center;gap:18px;padding:16px 20px;border-radius:22px;background:rgba(32,24,74,.92);border:3px solid #FFD23D;box-shadow:0 0 30px rgba(255,210,61,.25)}
-.bonus .bl{font-family:"Anton";font-size:52px;color:#FFD23D;text-transform:uppercase;flex:none}
+.bonus{position:absolute;left:24px;right:60px;display:flex;align-items:center;gap:18px;padding:16px 20px;border-radius:var(--r);background:var(--cell);border:3px solid var(--gold);box-shadow:0 0 30px color-mix(in srgb,var(--gold) 25%,transparent)}
+.bonus .bl{font-family:"Anton";font-size:52px;color:var(--gold);text-transform:uppercase;flex:none}
 .bonus .bt{font-size:28px;font-weight:600;line-height:1.2;flex:1}
 .hook.slant{transform-origin:left top;font-style:normal}
 .hook.slant .hl{display:block;transform:skewX(-9deg);color:#fff;text-shadow:0 8px 0 rgba(0,0,0,.45)}
@@ -67,8 +69,12 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:var(--bg);font-f
 .grid.dense .cell .ic{width:72px;height:72px;font-size:44px;border-radius:12px}
 .grid.dense .cell .t{font-size:32px}
 .grid.dense .cell .d{font-size:21px}
+.scanbar{position:absolute;left:0;right:0;height:16px;background:linear-gradient(90deg,transparent,var(--c),transparent);box-shadow:0 0 40px var(--c);opacity:0;pointer-events:none}
+.stamp{position:absolute;right:14px;top:50%;font-family:"Anton";font-size:64px;color:var(--ok);border:5px solid var(--ok);border-radius:12px;padding:0 12px;line-height:1.05;opacity:0;transform:translateY(-50%) rotate(-12deg);text-shadow:0 0 20px var(--ok)}
+.cell .fill{position:absolute;inset:0;background:linear-gradient(90deg,color-mix(in srgb,var(--ok) 22%,transparent),transparent);transform-origin:left;transform:scaleX(0);pointer-events:none}
+.content{position:absolute;inset:0;transform-origin:50% 40%}
 .warn{position:absolute;left:0;right:0;padding:16px 40px;text-align:center;font-family:"Anton";font-size:46px;text-transform:uppercase;color:var(--bg);
-  background:repeating-linear-gradient(-45deg,#FFD23D 0 34px,#FFC21A 34px 68px);border-top:8px solid #111;border-bottom:8px solid #111}
+  background:repeating-linear-gradient(-45deg,var(--w1) 0 34px,var(--w2) 34px 68px);border-top:8px solid #111;border-bottom:8px solid #111}
 .cta{position:absolute;left:48px;right:48px;display:flex;justify-content:center}
 .cta div{font-family:"Anton";font-size:64px;text-transform:uppercase;background:linear-gradient(90deg,var(--a),var(--b));color:var(--bg);padding:14px 48px 18px;border-radius:999px;box-shadow:0 0 50px var(--a)}
 .srcs{position:absolute;left:48px;right:48px;text-align:center;font-size:26px;color:var(--mist)}
@@ -86,10 +92,11 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:var(--bg);font-f
  <div class="srcs" id="srcs"></div>
 </div>
 <script src="scenes.js"></script>
+<script src="themes.js"></script>
 <script src="cinematic.js"></script>
 <script>
 const $ = id => document.getElementById(id);
-let D, N, START = 1.4, STEP = 0.55, HOLD = 3.4;
+let D, N, ANIM = "tick", START = 1.4, STEP = 0.55, HOLD = 3.4;
 function ease(x){return 1-Math.pow(1-Math.min(1,Math.max(0,x)),3)}
 function show(el,a,dy){el.style.opacity=a; el.style.transform=`translateY(${(1-a)*(dy||30)}px)`}
 
@@ -119,8 +126,9 @@ function buttons(spec){
 }
 window.setup = async function (d) {
   D = d; N = d.items.length;
+  const TH = window.applyTheme(d.theme || "neon");
   if (d.accent) document.documentElement.style.setProperty("--a", d.accent);
-  $("bgart").innerHTML = window.SCENES[d.scene || "city"]();
+  $("bgart").innerHTML = d.svg || window.SCENES[d.scene || TH.scene || "city"]();
   window.addCinematic($("bgart"), {seed: 7, dust: 24});
   $("tag").textContent = d.tag; $("brand").textContent = d.brand || "Daily Gaming News";
   // hook: array of lines, the line index in hook_hl gets the accent colour
@@ -148,8 +156,15 @@ window.setup = async function (d) {
   $("ctat").textContent = d.cta || "Save this checklist!";
   $("srcs").textContent = "Sources: " + d.sources.join(", ");
   await document.fonts.ready;
-  let size = 150; window.BOTTOM = layout(d);
-  while (window.BOTTOM > 1880 && size > 96) { size -= 6; $("hook").style.fontSize = size + "px"; window.BOTTOM = layout(d); }
+  let size = Math.round(150 * (TH.hf === "Archivo" ? 0.78 : TH.hf === "Montserrat" ? 0.86 : 1)); $("hook").style.fontSize = size + "px";
+  window.BOTTOM = layout(d);
+  while (window.BOTTOM > 1880 && size > 80) { size -= 6; $("hook").style.fontSize = size + "px"; window.BOTTOM = layout(d); }
+  // animation style extras
+  ANIM = d.anim || "tick";
+  if (ANIM === "cascade") STEP = 0.4;
+  if (ANIM === "stamp") [...$("grid").children].forEach(c => { if (!c.dataset.btn) { const st = document.createElement("div"); st.className = "stamp"; st.textContent = "✓"; c.append(st); const ck = c.querySelector(".ck"); if (ck) ck.style.visibility = "hidden"; } });
+  if (ANIM === "fill" || ANIM === "zoom") [...$("grid").children].forEach(c => { const f = document.createElement("div"); f.className = "fill"; c.prepend(f); });
+  if (ANIM === "scan") { const sb = document.createElement("div"); sb.className = "scanbar"; sb.id = "scanbar"; document.querySelector(".reel").append(sb); }
   window.DURATION = START + N * STEP + HOLD;
   return window.DURATION;
 };
@@ -170,13 +185,31 @@ window.frame = function (t) {
   // everything is on screen from the first frame; small entrance motion only
   show($("hook"), 0.6 + 0.4 * ease(t / 0.4), 20);
   show($("strip"), 0.6 + 0.4 * ease((t - 0.1) / 0.4), 15);
-  [...$("grid").children].forEach((c, i) => {
-    const a = 0.75 + 0.25 * ease((t - 0.15 - i * 0.04) / 0.4); c.style.opacity = a;
-    const k = (t - START - i * STEP) / 0.3, p = c.querySelector(".ck path");
+  const cells = [...$("grid").children];
+  // scan: a light bar sweeps down the grid and each row lights up as it passes
+  let scanY = -1;
+  if (ANIM === "scan") {
+    const g = $("grid"), top = g.offsetTop, h = g.offsetHeight, p0 = Math.min(1, Math.max(0, (t - START) / (N * STEP * 0.5 + 0.6)));
+    scanY = top + p0 * h; const sb = $("scanbar"); sb.style.top = (scanY - 8) + "px"; sb.style.opacity = p0 > 0 && p0 < 1 ? 1 : 0;
+  }
+  cells.forEach((c, i) => {
+    let a = 0.75 + 0.25 * ease((t - 0.15 - i * 0.04) / 0.4), tf = "none";
+    let k = (t - START - i * STEP) / 0.3;
+    if (ANIM === "cascade") {                       // rows fly in from alternating sides, all in place by ~1.3s
+      const e = ease((t - 0.1 - i * 0.07) / 0.45); a = e; tf = `translateX(${(1 - e) * (i % 2 ? 140 : -140)}px)`;
+    }
+    if (ANIM === "scan") { const mid = c.offsetTop + $("grid").offsetTop + c.offsetHeight / 2; k = scanY >= mid ? 1.2 : -1; }
+    const p = c.querySelector(".ck path");
     if (p) { p.style.strokeDasharray = `${Math.min(1, Math.max(0, k))} 1`; p.style.opacity = k > 0 ? 1 : 0; c.classList.toggle("done", k >= 1); }
     else c.classList.toggle("hot", k >= 0 && k < 2.2);
-    c.style.transform = k > 0 && k < 1.6 ? `scale(${1 + 0.035 * Math.sin(Math.min(1, k / 1.6) * Math.PI)})` : "none";
+    if (ANIM === "stamp") { const st = c.querySelector(".stamp"); if (st) { const e = Math.min(1, Math.max(0, k / 0.8));
+      st.style.opacity = k > 0 ? 1 : 0; st.style.transform = `translateY(-50%) rotate(-12deg) scale(${k > 0 ? 2.4 - 1.4 * ease(e) : 2.4})`; }
+      if (k > 0 && k < 0.6) tf = `translateX(${Math.sin(k * 40) * 4}px)`; }
+    else if (ANIM === "fill" || ANIM === "zoom") { const f = c.querySelector(".fill"); if (f) f.style.transform = `scaleX(${Math.min(1, Math.max(0, k / 1.2))})`; }
+    if (ANIM === "tick" || ANIM === "fill") tf = k > 0 && k < 1.6 ? `scale(${1 + 0.035 * Math.sin(Math.min(1, k / 1.6) * Math.PI)})` : "none";
+    c.style.opacity = a; c.style.transform = tf;
   });
+  if (ANIM === "zoom") { const z = 1 + 0.06 * (t / T); $("bgart").style.transform = `scale(${z})`; $("grid").style.transform = `scale(${1 + 0.02 * (t / T)})`; }
   show($("warn"), 0.8 + 0.2 * ease((t - 0.3) / 0.4), 10);
   if (D.bonus) show($("bonus"), 0.75 + 0.25 * ease((t - START - N * STEP + 0.2) / 0.4), 10);
   const end = START + N * STEP;

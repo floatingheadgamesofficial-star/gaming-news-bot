@@ -37,3 +37,6 @@
 
 ## 2026-12-09 (20:16)
 - Posted the GTA 6 best-ending checklist now at the user's request (manual-posts.json), instead of at 21:50. Warning line changed to 'Light spoilers: final choices named'. data/next-hot.json removed, so the 21:50 run picks a fresh hot topic.
+
+## 2026-12-09 (21:00)
+- Feedback via the user: hot topic posts all looked the same. Added 8 colour themes with 3 headline fonts (templates/themes.js) and 6 animation styles for checklist Reels; carousels take themes too. Each run must avoid the themes of the last 3 hot topic posts (AUTOPOST.md H4d). The 'stage' background no longer has '2027/2028' drawn in.

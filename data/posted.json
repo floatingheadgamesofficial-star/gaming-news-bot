@@ -1,72 +1,74 @@
 [
- {
-  "date": "2026-12-09",
-  "time": "01:43",
-  "headline": "GTA 6 patch fixes broken autosaves",
-  "story": "GTA 6 update 930.087.001 (December 8 patch notes)",
-  "source": "Game Rant",
-  "url": "https://gamerant.com/gta-6-update-patch-notes-december-8-2026",
-  "media_id": "18455646061120084",
-  "story_media_id": "18122361866013494"
- },
- {
-  "date": "2026-12-09",
-  "time": "06:44",
-  "headline": "Leaked shots reportedly show Aspyr's KOTOR remake",
-  "story": "KOTOR remake screenshots from Aspyr build leak on r/KOTOR (unconfirmed)",
-  "source": "Gfinity Esports",
-  "url": "https://www.gfinityesports.com/article/star-wars-kotor-remake-alleged-aspyr-screenshots-leak-ahead-of-the-game-awards",
-  "media_id": "18033829793922379",
-  "story_media_id": "18092522975288592",
-  "reel_media_id": "17911012902671547"
- },
- {
-  "date": "2026-12-09",
-  "time": "11:40",
-  "headline": "New Professor Layton game launches December 9",
-  "story": "Professor Layton and the New World of Steam launches Dec 9 (US) / Dec 10 (Japan); sequel already announced",
-  "source": "25 Years Later",
-  "url": "https://25yearslatersite.com/gaming/news/professor-layton-and-the-new-world-of-steam-gets-first-famitsu-review-and-a-sequel-before-launch/",
-  "media_id": "17887517562629149",
-  "reel_media_id": "17887517562629149",
-  "story_media_id": "18134601919760958"
- },
- {
-  "date": "2026-12-09",
-  "time": "14:40",
-  "headline": "PlayStation reportedly ending discs by late 2027",
-  "story": "Reported notice to publishers sets Dec 1, 2027 disc-order cutoff (code/art by Nov 22, 2027) for new PlayStation games; reprints still allowed",
-  "source": "Press Start (via Game File)",
-  "url": "https://press-start.com.au/news/playstation/2026/12/09/playstation-has-reiterated-that-theyre-dropping-discs-at-end-of-next-year/",
-  "media_id": "18199726537395543",
-  "reel_media_id": "18199726537395543",
-  "story_media_id": "18102326111121366"
- },
- {
-  "date": "2026-12-09",
-  "time": "17:58",
-  "slot": "17:50",
-  "type": "hot",
-  "headline": "The 6 Game of the Year nominees at The Game Awards 2026",
-  "topic": "The Game Awards 2026 Game of the Year nominees",
-  "sources": [
-   "https://www.gematsu.com/2026/11/the-game-awards-2026-nominees-announced",
-   "https://www.gameinformer.com/2026/11/17/here-are-the-nominees-for-the-game-awards-2026",
-   "https://www.dexerto.com/gaming/the-game-awards-2026-3428374"
-  ],
-  "reel_media_id": "18177509008458087",
-  "story_media_id": "18035572181684970"
- },
- {
-  "date": "2026-12-09",
-  "time": "19:40",
-  "slot": "19:40",
-  "type": "news",
-  "headline": "GTA 6 now streams on Samsung TVs via Xbox",
-  "story": "Xbox app on 2021+ Samsung smart TVs streams GTA 6 via Xbox Cloud from Dec 8; must own game; Game Pass cloud time, bought playtime or free with ads; GTA 5 and RDR2 also added to cloud",
-  "source": "Pure Xbox (via Xbox Wire)",
-  "url": "https://www.purexbox.com/news/2026/12/xbox-unveils-gta-6-for-samsung-tvs-and-brings-more-rockstar-titles-to-cloud-gaming",
-  "reel_media_id": "18120118406025164",
-  "story_media_id": "18362526127175238"
- }
+  {
+    "date": "2026-12-09",
+    "time": "01:43",
+    "headline": "GTA 6 patch fixes broken autosaves",
+    "story": "GTA 6 update 930.087.001 (December 8 patch notes)",
+    "source": "Game Rant",
+    "url": "https://gamerant.com/gta-6-update-patch-notes-december-8-2026",
+    "media_id": "18455646061120084",
+    "story_media_id": "18122361866013494"
+  },
+  {
+    "date": "2026-12-09",
+    "time": "06:44",
+    "headline": "Leaked shots reportedly show Aspyr's KOTOR remake",
+    "story": "KOTOR remake screenshots from Aspyr build leak on r/KOTOR (unconfirmed)",
+    "source": "Gfinity Esports",
+    "url": "https://www.gfinityesports.com/article/star-wars-kotor-remake-alleged-aspyr-screenshots-leak-ahead-of-the-game-awards",
+    "media_id": "18033829793922379",
+    "story_media_id": "18092522975288592",
+    "reel_media_id": "17911012902671547"
+  },
+  {
+    "date": "2026-12-09",
+    "time": "11:40",
+    "headline": "New Professor Layton game launches December 9",
+    "story": "Professor Layton and the New World of Steam launches Dec 9 (US) / Dec 10 (Japan); sequel already announced",
+    "source": "25 Years Later",
+    "url": "https://25yearslatersite.com/gaming/news/professor-layton-and-the-new-world-of-steam-gets-first-famitsu-review-and-a-sequel-before-launch/",
+    "media_id": "17887517562629149",
+    "reel_media_id": "17887517562629149",
+    "story_media_id": "18134601919760958"
+  },
+  {
+    "date": "2026-12-09",
+    "time": "14:40",
+    "headline": "PlayStation reportedly ending discs by late 2027",
+    "story": "Reported notice to publishers sets Dec 1, 2027 disc-order cutoff (code/art by Nov 22, 2027) for new PlayStation games; reprints still allowed",
+    "source": "Press Start (via Game File)",
+    "url": "https://press-start.com.au/news/playstation/2026/12/09/playstation-has-reiterated-that-theyre-dropping-discs-at-end-of-next-year/",
+    "media_id": "18199726537395543",
+    "reel_media_id": "18199726537395543",
+    "story_media_id": "18102326111121366"
+  },
+  {
+    "date": "2026-12-09",
+    "time": "17:58",
+    "slot": "17:50",
+    "type": "hot",
+    "headline": "The 6 Game of the Year nominees at The Game Awards 2026",
+    "topic": "The Game Awards 2026 Game of the Year nominees",
+    "sources": [
+      "https://www.gematsu.com/2026/11/the-game-awards-2026-nominees-announced",
+      "https://www.gameinformer.com/2026/11/17/here-are-the-nominees-for-the-game-awards-2026",
+      "https://www.dexerto.com/gaming/the-game-awards-2026-3428374"
+    ],
+    "reel_media_id": "18177509008458087",
+    "story_media_id": "18035572181684970",
+    "theme": "neon",
+    "anim": "(one item at a time)"
+  },
+  {
+    "date": "2026-12-09",
+    "time": "19:40",
+    "slot": "19:40",
+    "type": "news",
+    "headline": "GTA 6 now streams on Samsung TVs via Xbox",
+    "story": "Xbox app on 2021+ Samsung smart TVs streams GTA 6 via Xbox Cloud from Dec 8; must own game; Game Pass cloud time, bought playtime or free with ads; GTA 5 and RDR2 also added to cloud",
+    "source": "Pure Xbox (via Xbox Wire)",
+    "url": "https://www.purexbox.com/news/2026/12/xbox-unveils-gta-6-for-samsung-tvs-and-brings-more-rockstar-titles-to-cloud-gaming",
+    "reel_media_id": "18120118406025164",
+    "story_media_id": "18362526127175238"
+  }
 ]

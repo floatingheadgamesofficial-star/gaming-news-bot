@@ -19,6 +19,10 @@ checklist.json:
 Optional per item: "buttons": controller glyphs instead of a tick box, tokens separated by spaces:
   L1 L2 R1 R2 L3 R3 TRI CIR CRS SQR DPAD DUP DDOWN DLEFT DRIGHT OPTIONS + / x2   e.g. "L2 + R1", "TRI x2", "DLEFT / DRIGHT"
 Optional "bonus": {"text": "max ~90 chars", "buttons": "..."} shown as a full-width gold row under the grid.
+Optional "theme": neon | vapor | ice | inferno | toxic | gold | military | royal (colours, headline font, default background).
+Optional "anim": tick (boxes tick one by one) | cascade (rows fly in from both sides) | scan (a light bar sweeps down)
+  | stamp (a big tick is stamped on each row) | fill (each row fills with colour) | zoom (slow push-in with fills).
+Optional "art": path to an original SVG used as the background instead of a preset scene.
 Optional "hook_style": "slant" (viral-style slanted headline) with "hook_sub": a smaller line under it, e.g. "You probably didn't know existed".
 Only use facts confirmed by at least two reliable sources. Original art only (no game logos, characters or key art).
 """
@@ -32,12 +36,14 @@ from playwright.sync_api import sync_playwright
 
 from . import music
 from .core import ROOT
+from .make_post import load_custom_art
 
 FPS = 30
 
 
 def main():
     data = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
+    load_custom_art(data, Path(sys.argv[1]).resolve().parent)
     out = Path(sys.argv[2])
     out.parent.mkdir(parents=True, exist_ok=True)
     with sync_playwright() as p:
