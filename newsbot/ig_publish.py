@@ -26,8 +26,31 @@ class IGError(RuntimeError):
     pass
 
 
+_HOST = None
+
+
 def _host():
-    return env("IG_API_HOST", "https://graph.instagram.com").rstrip("/")
+    return _HOST or env("IG_API_HOST", "https://graph.instagram.com").rstrip("/")
+
+
+def detect_host(cfg):
+    """Use whichever Instagram server accepts this token (unified-login tokens can need graph.facebook.com)."""
+    global _HOST
+    errors = {}
+    hosts = [env("IG_API_HOST").rstrip("/")] if env("IG_API_HOST") else []
+    hosts += ["https://graph.instagram.com", "https://graph.facebook.com"]
+    for host in dict.fromkeys(hosts):
+        try:
+            r = requests.get(f"{host}/{cfg.graph_version}/{cfg.ig_user_id}", headers=_auth(cfg),
+                             params={"fields": "username"}, timeout=30)
+            data = _ok(r)
+            log.info("Token accepted by %s (account %s)", host, data.get("username"))
+            _HOST = host
+            return host
+        except Exception as e:  # noqa: BLE001
+            errors[host] = str(e)[:300]
+            log.warning("%s rejected the token: %s", host, errors[host])
+    raise IGError("Token rejected by both Instagram servers: " + json.dumps(errors))
 
 
 def _base(cfg):
@@ -128,6 +151,19 @@ def run_queue(cfg, sha, repo):
         raise SystemExit("IG_ACCESS_TOKEN and IG_USER_ID must be set (GitHub repo secrets).")
     raw = f"https://raw.githubusercontent.com/{repo}/{sha}/"
     pub = _load_published()
+    pending = [p for p in (DATA / "queue").glob("*.json")]
+    if pending:
+        try:
+            detect_host(cfg)
+        except IGError as e:
+            log.error("%s", e)
+            for path in pending:
+                qid = json.loads(path.read_text(encoding="utf-8"))["id"]
+                rec = pub.setdefault(qid, {"type": "?", "attempts": 0})
+                if not (rec.get("reel_media_id") or rec.get("carousel_media_id")):
+                    rec["error"] = str(e)[:400]
+            _save_published(pub)
+            return len(pending)
     failed = 0
     for path in sorted((DATA / "queue").glob("*.json")):
         item = json.loads(path.read_text(encoding="utf-8"))
