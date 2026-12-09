@@ -37,9 +37,12 @@ Attach floatingheadgamesofficial-star/gaming-news-bot with push access and clone
 Run: python3 -m newsbot.make_post post.json data/posts/YYYY-MM-DD/HHMM.jpg
 Look at the image with the Read tool. If text overlaps or is cut off, shorten the headline or summary and render again.
 Then make the story version: python3 -m newsbot.make_story data/posts/YYYY-MM-DD/HHMM.jpg data/posts/YYYY-MM-DD/HHMM-story.jpg
+Then make the Reel from the same post.json: python3 -m newsbot.make_reel post.json data/posts/YYYY-MM-DD/HHMM-reel.mp4
+Check one late frame of the Reel (ffmpeg -ss 8.5 -i HHMM-reel.mp4 -frames:v 1 check.jpg, then Read it). If text overlaps the button or is cut off, shorten the headline or summary and render again.
+Save post.json as data/posts/YYYY-MM-DD/HHMM.json too.
 
 ## 6. Publish
-- Commit both images and push. Note the commit SHA.
+- Commit the post image, story image, Reel and post.json, and push. Note the commit SHA.
 - Image URL: https://raw.githubusercontent.com/floatingheadgamesofficial-star/gaming-news-bot/<SHA>/data/posts/YYYY-MM-DD/HHMM.jpg
 - Windsor execute_action: connector "instagram", account "17841442134555638", action "create_image_post", params:
   image_url, alt_text (headline + summary), caption in this format:
@@ -53,9 +56,10 @@ Then make the story version: python3 -m newsbot.make_story data/posts/YYYY-MM-DD
   <5-7 hashtags, including #gaming #gamingnews>
 
 - Right after the feed post succeeds, publish the story: Windsor execute_action, connector "instagram", account "17841442134555638", action "create_story", params {"image_url": the same raw URL but ending in HHMM-story.jpg}. If only the story fails, retry once, then just note it; the feed post still counts.
+- Then publish the Reel: Windsor execute_action, connector "instagram", account "17841442134555638", action "create_video_post", params {"video_url": the same raw URL but ending in HHMM-reel.mp4, "caption": the same caption as the feed post, "share_to_feed": false, "thumb_offset": 8500}. share_to_feed is false so the grid doesn't show every story twice; the Reel still goes to the Reels tab and to non-followers. If only the Reel fails, retry once, then just note it.
 
 ## 7. Record
-Append to data/posted.json: date, time, headline, story, source, url, media_id, story_media_id. Commit and push.
+Append to data/posted.json: date, time, headline, story, source, url, media_id, story_media_id, reel_media_id. Commit and push.
 
 ## Errors
 If anything fails, retry that step once. If it still fails, do not post, and send the user a push notification with a one-line reason.
