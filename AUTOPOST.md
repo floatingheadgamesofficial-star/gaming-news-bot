@@ -1,34 +1,31 @@
 # Autopost runbook (followed by the Claude scheduled task)
 
 Each run publishes ONE Reel and one story to Instagram (a news story or a tips Reel, see the content plan), @floating_game_head through the Windsor.ai connector.
-Runs at 06:38, 11:40, 14:40, 17:40 and 20:40 Singapore time, so 5 posts a day.
+Runs 7 times a day, see the content plan.
 
-## Content plan (decided from the data on 2026-12-09)
-The first tips Reel (8 GTA 6 shortcuts) got about 4x the views of the best news Reel in a fraction of the time, plus the first save and share.
-So each day has two kinds of slots (Singapore time):
-- NEWS slots: 06:38, 11:40, 17:40. Follow sections 3 to 7 below. Strongly prefer the biggest franchises and platforms (GTA 6 first, then PlayStation, Xbox, Nintendo, Call of Duty, Fortnite, Minecraft, Pokemon and other mega-franchises). Prefer news about these even if a smaller game's story is fresher.
-- TIPS slots: 14:40 and 20:40. Follow section T below instead of sections 3 to 7.
-Work out which slot you are in from the current Singapore time.
+## Content plan (7 posts a day, Singapore time; updated 2026-12-09 at the user's request)
+- NEWS slots: 06:38, 10:40, 13:40, 15:40, 19:40 (runs start then; the post lands ~10 minutes later). Follow sections 1 to 7. Prefer the biggest franchises and platforms (GTA 6, PlayStation, Xbox, Nintendo, Call of Duty, Fortnite, Minecraft, Pokemon and similar) over small games.
+- HOT TOPIC slots: 17:50 and 21:50 (posts land around 18:00 and 22:00). Follow section H below instead.
+Work out your slot from the current Singapore time and record it as "slot" in data/posted.json.
 
-## T. Tips Reel (TIPS slots only)
-T1. Pick the game: GTA 6 by default, because it's the biggest game right now and the first tips Reel proved it. Use another game only if it is clearly trending this week (a huge launch or update), and at most one non-GTA tips Reel per day.
-T2. Pick a topic not in data/tips.json for that game, for example: hidden controls, money tips, best early-game cars or weapons, secrets and easter eggs, settings to change first, things players missed, fastest ways to level up, mistakes to avoid. Search the web and read at least two reliable guides (major outlets or established guide sites) for that topic.
-T3. Write tips.json for newsbot/make_controls_reel.py (see its docstring): 5 to 8 items. Only include a tip if at least two of the sources you read agree on it, including the exact buttons; drop anything where sources disagree. Write everything in your own words.
-   - For button tips, use "ps", "xbox", "chip" and "press" (the controller lights up). For everything else, use list mode: "icon" (one emoji) and "detail" (one or two short sentences, max ~120 characters).
-   - "title" max ~22 characters, "note" max ~40 characters. Intro: title_top a number, title_hl the game, title_bottom the hook (for example "money tips", "secrets you missed").
-   - "sources": the outlet names.
-T4. Render: python3 -m newsbot.make_controls_reel tips.json data/posts/YYYY-MM-DD/HHMM-reel.mp4. Look at 3 frames (intro, one item, the end) with ffmpeg and Read; fix any overlap or cut-off text and render again.
-   Story image: ffmpeg -ss 1.8 -i HHMM-reel.mp4 -frames:v 1 -q:v 2 data/posts/YYYY-MM-DD/HHMM-story.jpg (the intro frame is already story-sized).
-T5. Commit and push the Reel, story image and tips.json (as HHMM.json). Publish the Reel with create_video_post (share_to_feed true, thumb_offset 1500) and a caption: hook line with one emoji, the numbered tips in short form (PS / Xbox buttons where relevant), "Save this for your next session" plus a question inviting comments, "Sources: ...", 5-7 hashtags including the game's tags. Then publish the story (create_story).
-T6. Record in data/posted.json (type "tips", date, time, headline = the hook, game, topic, sources, reel_media_id, story_media_id) and add {date, game, topic} to data/tips.json. Commit and push.
-All rules in section 0 still apply. Never invent a tip, a button or a location.
+## H. Hot topic Reel (HOT TOPIC slots only)
+Not breaking news: the gaming topic people are talking about and searching for right now, turned into a list Reel people want to save and share. Any game or platform, not only GTA 6.
+H1. Find what's hot: search the web for this week's trending gaming topics (big launches, viral moments, charts, sales, free games, updates people are discussing). Pick the topic with the widest appeal that isn't in data/tips.json from the last 7 days.
+H2. Good formats (pick the best fit): "X hidden tips/controls for <hot game>", "X things you missed in <trailer/update>", "Top X best-selling / most-played games this week" (from published charts or Steam player counts), "Free games you can claim this week" (Epic, PS Plus, Game Pass, Prime Gaming), "X biggest games releasing this month", "<game> vs <game>: the numbers", "X settings to change first in <game>", "X mistakes to avoid in <game>".
+H3. Facts only: read at least two reliable sources and include an item only if they agree (exact buttons, dates, prices, numbers). Rankings must come from published data (sales charts, player counts, review scores), never from opinion. If a list can't reach 5 solid items, pick a different topic.
+H4. Write tips.json for newsbot/make_controls_reel.py (see its docstring), 5 to 8 items. Button tips use the controller ("ps", "xbox", "chip", "press"); everything else uses list mode ("icon" one emoji, "detail" max ~120 characters). "tag" is a short label such as "Hot right now", "GTA 6 Tips", "Free this week". title_top a number, title_hl the game or theme, title_bottom the hook. Own words only.
+H5. Render: python3 -m newsbot.make_controls_reel tips.json data/posts/YYYY-MM-DD/HHMM-reel.mp4. Check 3 frames (intro, one item, end) with ffmpeg and Read; fix overlaps or cut-off text and render again.
+    Story image: ffmpeg -ss 1.8 -i HHMM-reel.mp4 -frames:v 1 -q:v 2 data/posts/YYYY-MM-DD/HHMM-story.jpg
+H6. Commit and push the Reel, story image and tips.json (as HHMM.json). Publish the Reel (create_video_post, share_to_feed true, thumb_offset 1500) with a caption: hook line with one emoji, the items in short form, "Save this" plus a question inviting comments, "Sources: ...", 5-7 relevant hashtags. Then publish the story (create_story).
+H7. Record in data/posted.json (type "hot", slot, date, time, headline = the hook, topic, sources, reel_media_id, story_media_id) and add {date, game, topic} to data/tips.json. Commit and push.
+All rules in section 0 still apply.
 
 ## 0. Safety rules (always)
 - Post only to the Instagram account `floating_game_head` (Windsor account id 17841442134555638). No other account, no comments, no deletes, no DMs.
 - Original artwork only: use the scenes in templates/post2.html. Never add game screenshots, key art, logos or characters.
 - Every fact on the post and in the caption must come from the source article you read in this run. Write in your own words; never copy sentences.
 - Unconfirmed reports get tag "Rumor" and the word "reportedly" or "unconfirmed".
-- Never post twice: if data/posted.json has an entry less than 2 hours old, stop without posting.
+- Never post twice for the same slot: if data/posted.json already has an entry with today's date and this slot, stop without posting.
 
 ## 1. Check Windsor
 Load the Windsor tools with ToolSearch (query "+Windsor"). Call get_current_user.

@@ -8,7 +8,7 @@ The user asked Claude to oversee the page every day and make its own decisions w
 - Never: delete posts, publish extra posts, comment, reply, DM, follow, like, or buy or fake engagement.
 - Never change payments or plans (Windsor, GitHub, Claude).
 - Never use game screenshots, key art, logos or characters; never invent facts. Keep every rule in AUTOPOST.md section 0.
-- Keep 5 posts a day, between 06:00 and 23:00 Singapore time.
+- Keep 7 posts a day (5 news + 2 hot topic Reels around 18:00 and 22:00, as the user asked), between 06:00 and 23:00 Singapore time. Don't move the hot topic slots.
 - At most 2 changes per day, so each change's effect can be measured. Prefer 1. Don't undo a change before it has run at least 3 days unless it clearly broke something.
 - If the data is too thin to tell (fewer than ~5 new posts since the last change, or near-zero numbers everywhere), make no change, or only an obvious quality fix.
 
@@ -30,12 +30,12 @@ The user asked Claude to oversee the page every day and make its own decisions w
 - Check data/posted.json for missed runs (fewer than 5 posts on a past day), failures or repeats.
 
 ## 4. Decide
-Compare posts by views and reach per post, and tips Reels against news Reels (see the content plan in AUTOPOST.md; you may move slots between NEWS and TIPS, keeping 5 posts a day), (and follows, once there is enough data). Look for patterns: story topic (franchise, platform, news type), art (custom story art since 2026-12-09 vs preset scenes), headline style, hook length, posting time, hashtags.
+Compare posts by views and reach per post, and hot topic Reels against news Reels (see the content plan in AUTOPOST.md), (and follows, once there is enough data). Look for patterns: story topic (franchise, platform, news type), art (custom story art since 2026-12-09 vs preset scenes), headline style, hook length, posting time, hashtags.
 Then pick at most 2 changes, for example:
 - story selection rules in AUTOPOST.md section 3 (topics or franchises that do better);
 - headline, kicker or caption rules in AUTOPOST.md section 4 and the caption format (shorter hooks, a question to invite comments, better hashtags);
 - design: templates/reel.html (timing, size, motion), templates/post2.html, templates/scenes.js (new or better scenes). After any design change, render a test with newsbot.make_reel and newsbot.make_story and check it visually before committing;
-- posting times: update_trigger on the scheduled tasks named "Morning gaming news post" (once a day) and "Daily gaming news post" (four times a day). Keep 5 a day between 06:00 and 23:00 Singapore time, and update the "Runs at" line in AUTOPOST.md to match.
+- news posting times: update_trigger on the scheduled tasks "Morning gaming news post" (once a day) and "Daily gaming news post" (four times a day). Keep the 7-a-day plan, keep at least ~1.5 hours between posts, and update the content plan in AUTOPOST.md and the "Post cross-check" times to match.
 Only make changes the evidence supports. Write the reason down.
 
 ## 5. Record and report

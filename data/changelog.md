@@ -23,3 +23,7 @@
 - Data: GTA 6 shortcuts tips Reel = 118 views / 102 reach / 1 save / 1 share in ~2.5 h; best news Reel = 31 views in ~17 h.
 - Change: 14:40 and 20:40 become TIPS slots (tips Reels, GTA 6 by default); 06:38, 11:40, 17:40 stay NEWS but prefer mega-franchises. Tips list mode added to the controls Reel template. First automated tips Reel: tonight 20:40.
 - The review should keep comparing tips vs news per slot; if tips keep winning, consider a third tips slot.
+
+## 2026-12-09 (17:50)
+- Correction from the user: the idea was hot topics in general, not GTA 6 only. New plan: 7 posts a day. NEWS at 06:38, 10:40, 13:40, 15:40, 19:40; HOT TOPIC Reels (any trending game or theme, list format) at 17:50 and 21:50 so they land around 18:00 and 22:00. The 14:40/20:40 tips slots are gone.
+- Duplicate rule is now per slot instead of 'not within 2 hours'.
