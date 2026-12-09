@@ -70,5 +70,25 @@
     "url": "https://www.purexbox.com/news/2026/12/xbox-unveils-gta-6-for-samsung-tvs-and-brings-more-rockstar-titles-to-cloud-gaming",
     "reel_media_id": "18120118406025164",
     "story_media_id": "18362526127175238"
+  },
+  {
+    "date": "2026-12-09",
+    "time": "21:55",
+    "slot": "21:50",
+    "type": "hot",
+    "format": "checklist",
+    "headline": "Don't start The Cartel Heist yet: 8 GTA 6 Chapter 3 missables",
+    "topic": "GTA 6 Chapter 3 missables (before The Cartel Heist)",
+    "sources": [
+      "https://beebom.com/gta-6-chapter-3-missables-items/",
+      "https://metaforge.app/gta-6/gta-6-chapter-3-missables-point-of-no-return",
+      "https://gameriv.com/gta-6-chapter-3-all-missables/",
+      "https://www.keengamer.com/articles/guides/gta-6-chapter-3-guide-all-missables-and-things-to-do-before-the-cartel-heist/"
+    ],
+    "file": "data/posts/2026-12-09/2150-reel.mp4",
+    "theme": "vapor",
+    "anim": "stamp",
+    "reel_media_id": "18117846563144195",
+    "story_media_id": "17896718919445703"
   }
 ]
