@@ -34,3 +34,6 @@
 ## 2026-12-09 (20:20)
 - The user collected viral reference posts; saved as FORMULAS.md (sector7gaming grid: 64.3K likes / 38.7K shares; gta6.intel_ carousel: 50.6K likes / 37.5K shares). Hot topic runs read it first.
 - Checklist Reel upgraded to that grid style: controller button icons per row, up to 14 items, gold bonus row, slanted headline.
+
+## 2026-12-09 (20:16)
+- Posted the GTA 6 best-ending checklist now at the user's request (manual-posts.json), instead of at 21:50. Warning line changed to 'Light spoilers: final choices named'. data/next-hot.json removed, so the 21:50 run picks a fresh hot topic.
