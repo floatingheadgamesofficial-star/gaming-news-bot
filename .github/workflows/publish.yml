@@ -3,11 +3,7 @@ name: Publish to Instagram
 # Claude renders a post and commits a json into data/queue/. That push triggers this job,
 # which posts it with your own Instagram token (repo secrets IG_ACCESS_TOKEN and IG_USER_ID).
 on:
-  push:
-    branches: [main]
-    paths: ["data/queue/*.json"]
-  schedule:
-    - cron: "30 */6 * * *"   # refresh views/reach/saves for the daily review
+  # parked: posting goes through Windsor for now. Re-enable the push/schedule triggers if switching to the direct API.
   workflow_dispatch:
     inputs:
       action:
