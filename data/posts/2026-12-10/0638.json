@@ -1,0 +1,13 @@
+{"tag": "PlayStation News", "scene": "hardware", "music": "drive", "theme": "ice", "anim": "cascade",
+ "hook": ["Don't buy", "Astro Bot", "yet!"], "hook_hl": 1,
+ "strip": "What you need to know",
+ "strip_side": "PS Plus Extra, December 2026",
+ "cta": "Follow for daily gaming news",
+ "sources": ["Kotaku", "Final Weapon"],
+ "items": [
+  {"icon": "🤖", "title": "Astro Bot joins Extra", "detail": "PS5, from December 15"},
+  {"icon": "🚀", "title": "Mass Effect Legendary", "detail": "PS4 version, from December 15"},
+  {"icon": "⚔️", "title": "Dynasty Warriors: Origins", "detail": "PS5, from December 15"},
+  {"icon": "🪐", "title": "The Alters is out now", "detail": "PS5, added December 9"},
+  {"icon": "🎁", "title": "3 more on December 22", "detail": "LEGO Party!, Marvel Cosmic Invasion, Tales of the Shire"}
+ ]}
