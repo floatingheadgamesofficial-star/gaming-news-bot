@@ -18,3 +18,8 @@
 
 ## 2026-12-09 (15:30)
 - Reels now have original background music generated per Reel by newsbot/music.py (no samples, no copyrighted audio), about -16 LUFS. Mood follows the tag: Rumor/Breaking = tense, Industry = chill, others = drive. Starts with the 17:40 post. The review should compare views and watch-through with the silent Reels from earlier today.
+
+## 2026-12-09 (17:50)
+- Data: GTA 6 shortcuts tips Reel = 118 views / 102 reach / 1 save / 1 share in ~2.5 h; best news Reel = 31 views in ~17 h.
+- Change: 14:40 and 20:40 become TIPS slots (tips Reels, GTA 6 by default); 06:38, 11:40, 17:40 stay NEWS but prefer mega-franchises. Tips list mode added to the controls Reel template. First automated tips Reel: tonight 20:40.
+- The review should keep comparing tips vs news per slot; if tips keep winning, consider a third tips slot.

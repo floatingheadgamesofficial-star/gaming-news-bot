@@ -5,7 +5,10 @@
 tips.json: {"tag", "title_top", "title_hl", "title_bottom", "subtitle", "sources": [..],
   "items": [{"title", "ps", "xbox", "chip", "note", "press": [{"btn": "tri", "mode": "tap|double|hold", "at": 0.45}]}]}
 Button ids: dup ddown dleft dright tri cir crs sqr l1 l2 r1 r2 l3 r3 (use "dleft|dright" to light two at once).
-Only use controls confirmed by at least two reliable sources.
+Items without "press" are shown in list mode: a card with "icon" (one emoji) and "detail" (one or two short sentences)
+instead of the controller. Use that for tips that aren't button presses (money, secrets, settings, locations).
+Optional "title_top"/"title_hl"/"title_bottom" set the intro, "music" picks drive|tense|chill.
+Only use facts confirmed by at least two reliable sources.
 """
 import hashlib
 import json

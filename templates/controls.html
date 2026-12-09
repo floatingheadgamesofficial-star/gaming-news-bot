@@ -31,6 +31,10 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:var(--bg);font-f
 .how div{font-size:46px;line-height:1.2}
 .how b{display:inline-block;min-width:130px;color:var(--c);font-weight:600}
 .pad{position:absolute;left:40px;top:860px;width:1000px;height:620px}
+.detail{position:absolute;left:64px;right:64px;top:880px;min-height:560px;display:flex;flex-direction:column;justify-content:center;gap:26px;padding:48px 52px;border-radius:40px;background:rgba(30,22,70,.72);border:3px solid rgba(61,245,255,.45);box-shadow:0 0 60px rgba(61,245,255,.18)}
+.detail .icon{font-size:120px;line-height:1}
+.detail .text{font-size:54px;line-height:1.28;font-weight:600}
+.detail .text em{font-style:normal;color:var(--c)}
 .chip{position:absolute;left:0;right:0;top:1500px;text-align:center}
 .chip span{display:inline-block;background:rgba(61,245,255,.14);border:3px solid var(--c);color:#fff;font-weight:600;font-size:40px;padding:14px 34px;border-radius:999px}
 .note{position:absolute;left:64px;right:64px;top:1590px;text-align:center;font-size:34px;color:var(--mist)}
@@ -76,6 +80,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:var(--bg);font-f
   <g id="r3"><circle class="btn" cx="630" cy="430" r="66"/><circle cx="630" cy="430" r="44" fill="#1A1336" stroke="#6E5FB8" stroke-width="3"/><text class="lbl" x="630" y="430">R3</text></g>
   <g id="rings"></g>
  </svg>
+ <div class="detail" id="detail"><div class="icon" id="dicon"></div><div class="text" id="dtext"></div></div>
  <div class="chip" id="chipwrap"><span id="chip"></span></div>
  <div class="note" id="note"></div>
  <div class="cta" id="cta"><div>Save this for your next session</div></div>
@@ -117,13 +122,17 @@ window.frame = function (t) {
   show($("cta"), outro ? ease((t - INTRO - n * PER) / 0.5) : 0, 40);
   show($("outro"), outro ? ease((t - INTRO - n * PER) / 0.4) : 0, 60);
   show($("srcs"), outro ? ease((t - INTRO - n * PER - 0.3) / 0.5) : 0, 20);
-  if (!inItems) { show($("item"), 0); show($("chipwrap"), 0); show($("note"), 0); return; }
+  if (!inItems) { show($("item"), 0); show($("chipwrap"), 0); show($("note"), 0); show($("detail"), 0); return; }
   const i = Math.floor((t - INTRO) / PER), lt = t - INTRO - i * PER, it = D.items[i];
   const a = ease(lt / 0.35) * (lt > PER - 0.25 ? (PER - lt) / 0.25 : 1);
   $("num").innerHTML = String(i + 1).padStart(2, "0") + ` <small>/ ${String(n).padStart(2, "0")}</small>`;
-  $("title").textContent = it.title; $("ps").textContent = it.ps; $("xb").textContent = it.xbox;
+  $("title").textContent = it.title; $("ps").textContent = it.ps || ""; $("xb").textContent = it.xbox || "";
+  document.querySelector(".how").style.display = (it.ps || it.xbox) ? "flex" : "none";
+  const listMode = !it.press; $("dicon").textContent = it.icon || ""; $("dtext").textContent = it.detail || "";
   $("chip").textContent = it.chip; $("note").textContent = it.note || "";
   show($("item"), a, 50); show($("chipwrap"), a, 20); show($("note"), a, 20);
+  show($("detail"), listMode ? a : 0, 60);
+  if (listMode) { $("pad").style.opacity = 0; return; }
   // button animation: each step is {btn, mode: tap|double|hold, at}
   for (const s of it.press) {
     const st = lt - (s.at || 0.45);
