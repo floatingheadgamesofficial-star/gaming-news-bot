@@ -103,7 +103,10 @@ window.setup = async function (d) {
   $("introTitle").innerHTML = ""; const t = document.createElement("span");
   $("introTitle").append(d.title_top + " "); t.textContent = d.title_hl; $("introTitle").append(t, " " + d.title_bottom);
   $("introSub").textContent = d.subtitle;
-  $("outroTitle").innerHTML = "Save it.<br><span>Try it</span><br>tonight.";
+  const oT = $("outroTitle"); oT.textContent = "";
+  if (d.outro) { d.outro.forEach((line, i) => { if (i) oT.append(document.createElement("br")); if (i === 1) { const s = document.createElement("span"); s.textContent = line; oT.append(s); } else oT.append(line); }); }
+  else oT.innerHTML = "Save it.<br><span>Try it</span><br>tonight.";
+  if (d.cta) $("cta").firstElementChild.textContent = d.cta;
   $("outroSub").textContent = "Follow for daily gaming news and tips"; $("srcs").textContent = "Sources: " + d.sources.join(", ");
   await document.fonts.ready;
   window.DURATION = INTRO + d.items.length * PER + OUTRO;

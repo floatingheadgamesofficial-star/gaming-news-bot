@@ -1,0 +1,52 @@
+{
+ "tag": "Hot right now",
+ "scene": "stage",
+ "music": "drive",
+ "title_top": "6",
+ "title_hl": "Game of the Year",
+ "title_bottom": "nominees at TGA 2026",
+ "subtitle": "The Game Awards airs December 10 from LA",
+ "sources": [
+  "Gematsu",
+  "Game Informer",
+  "Dexerto"
+ ],
+ "items": [
+  {
+   "title": "Grand Theft Auto VI",
+   "icon": "🏆",
+   "detail": "Leads the whole show with 8 nominations, including Game of the Year."
+  },
+  {
+   "title": "Resident Evil Requiem",
+   "icon": "🧟",
+   "detail": "Capcom's horror sequel is up for the top prize with 6 nominations in total."
+  },
+  {
+   "title": "CONTROL Resonant",
+   "icon": "🌀",
+   "detail": "Remedy's new entry also picked up 6 nominations, tied for second place."
+  },
+  {
+   "title": "Phantom Blade Zero",
+   "icon": "⚔️",
+   "detail": "The action game from S-GAME earned 5 nominations across the categories."
+  },
+  {
+   "title": "007 First Light",
+   "icon": "🕶️",
+   "detail": "The new James Bond adventure made the final six for Game of the Year."
+  },
+  {
+   "title": "Zelda: Ocarina of Time",
+   "icon": "🗡️",
+   "detail": "Nintendo's Ocarina of Time is in the Game of the Year race too."
+  }
+ ],
+ "outro": [
+  "Who wins?",
+  "Your pick",
+  "below."
+ ],
+ "cta": "Save this for awards night"
+}
