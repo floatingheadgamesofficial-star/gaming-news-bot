@@ -31,7 +31,17 @@ Attach floatingheadgamesofficial-star/gaming-news-bot with push access and clone
  "headline": punchy, max 60 characters, facts only,
  "highlight": a key word or phrase from the headline,
  "summary": one sentence, max 130 characters, what happened and why it matters,
- "source": outlet name}
+ "source": outlet name,
+ "art": "art.svg" (see 4b)}
+
+## 4b. Draw the artwork for this story
+Draw an ORIGINAL illustration for this story as an SVG file, saved next to post.json as art.svg, and add "art": "art.svg" to post.json. Keep "scene" too: it sets the colours and is the fallback.
+- Canvas: viewBox="0 0 1080 860". The bottom ~300px sits behind the text fade, so put the main subject in the top two thirds.
+- Show the story's setting and mood, not the game itself: for a sci-fi RPG, alien ruins under two moons; for a crime game, a neon skyline at night; for a racing game, a track at sunset; for hardware, a glowing chip; for a studio or industry story, an office tower or stage lights; for esports, an arena.
+- NEVER draw a game's characters, creatures, logos, title lettering, signature weapons, vehicles, costumes or symbols, or anything a fan would recognise as that specific game. If unsure, make it more generic.
+- Style: flat vector, rich gradients, glowing accents, a strong focal point and depth (sky, far, middle and near layers). Look at templates/art-examples/ for the expected level of detail.
+- No <script>, no external images or fonts, no text in the art.
+- After rendering in step 5, look at the image. If the art is muddy, empty or unclear, improve it once; if it's still weak, remove "art" and use the preset scene.
 
 ## 5. Render and check
 Run: python3 -m newsbot.make_post post.json data/posts/YYYY-MM-DD/HHMM.jpg
@@ -39,7 +49,7 @@ Look at the image with the Read tool. If text overlaps or is cut off, shorten th
 Then make the story version: python3 -m newsbot.make_story data/posts/YYYY-MM-DD/HHMM.jpg data/posts/YYYY-MM-DD/HHMM-story.jpg
 Then make the Reel from the same post.json: python3 -m newsbot.make_reel post.json data/posts/YYYY-MM-DD/HHMM-reel.mp4
 Check one late frame of the Reel (ffmpeg -ss 8.5 -i HHMM-reel.mp4 -frames:v 1 check.jpg, then Read it). If text overlaps the button or is cut off, shorten the headline or summary and render again.
-Save post.json as data/posts/YYYY-MM-DD/HHMM.json too.
+Save post.json as data/posts/YYYY-MM-DD/HHMM.json and art.svg as data/posts/YYYY-MM-DD/HHMM-art.svg too (change "art" in the saved copy to "HHMM-art.svg").
 
 ## 6. Publish (Reel + story only, no image post)
 - Commit the post image, story image, Reel and post.json, and push. Note the commit SHA.

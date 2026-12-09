@@ -13,7 +13,7 @@ from pathlib import Path
 from playwright.sync_api import sync_playwright
 
 from .core import ROOT
-from .make_post import DEFAULT_ACCENTS, SCENES
+from .make_post import DEFAULT_ACCENTS, SCENES, load_custom_art
 
 FPS = 30
 
@@ -21,6 +21,7 @@ FPS = 30
 def main():
     data = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
     out = Path(sys.argv[2])
+    load_custom_art(data, Path(sys.argv[1]).resolve().parent)
     if data.get("scene") not in SCENES:
         raise SystemExit(f"scene must be one of {sorted(SCENES)}")
     a, b = DEFAULT_ACCENTS[data["scene"]]

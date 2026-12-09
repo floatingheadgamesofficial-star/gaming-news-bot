@@ -53,7 +53,7 @@ window.DURATION = 9;
 window.renderReel = async function (d) {
   const s = document.documentElement.style;
   s.setProperty("--a", d.accent); s.setProperty("--b", d.accent2);
-  document.getElementById("scene").innerHTML = (window.SCENES[d.scene] || window.SCENES.stage)();
+  document.getElementById("scene").innerHTML = (d.svg || (window.SCENES[d.scene]||window.SCENES.stage)());
   for (const k of ["tag", "brand", "kicker", "summary", "source"]) document.getElementById(k).textContent = d[k] || "";
   document.getElementById("cta").textContent = "Follow for daily gaming news";
   // Headline: one span per word, highlighted words in accent colour, staggered rise
