@@ -1,8 +1,7 @@
 name: Gaming news bot
 
 on:
-  schedule:
-    - cron: "5 * * * *"   # every hour at :05 (UTC). The bot decides what to do in your time zone.
+  # hourly schedule switched off: posting now goes through data/queue + publish.yml
   workflow_dispatch:
     inputs:
       dry_run:

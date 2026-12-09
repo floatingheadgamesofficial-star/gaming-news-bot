@@ -4,16 +4,16 @@ Goal: grow followers, reach and post quality for Instagram @daily_gaming_news_fg
 The user asked Claude to oversee the page every day and make its own decisions within the limits below.
 
 ## Limits (never break these)
-- Only the account daily_gaming_news_fgh (renamed from floating_game_head; Windsor account id 17841442134555638).
+- Only the account daily_gaming_news_fgh (renamed from floating_game_head; Instagram user id 17841442134555638).
 - Never: delete posts, publish extra posts, comment, reply, DM, follow, like, or buy or fake engagement.
-- Never change payments or plans (Windsor, GitHub, Claude).
+- Never change payments or plans (GitHub, Claude).
 - Never use game screenshots, key art, logos or characters; never invent facts. Keep every rule in AUTOPOST.md section 0.
 - Keep 7 posts a day between 06:00 and 23:00 Singapore time, with posts around 18:00 and 22:00 (the user asked for those). The user gave full freedom on the mix of NEWS and UTILITY slots: follow the numbers (views per post, skip rate, saves).
 - At most 2 changes per day, so each change's effect can be measured. Prefer 1. Don't undo a change before it has run at least 3 days unless it clearly broke something.
 - If the data is too thin to tell (fewer than ~5 new posts since the last change, or near-zero numbers everywhere), make no change, or only an obvious quality fix.
 
 ## 1. Load tools and repo
-- Load the Windsor tools with ToolSearch (query "+Windsor"). If Windsor says the trial or plan has ended, send the user a push notification about it and stop.
+- Read data/published.json and data/insights.json (git pull first). If a post shows an "error", send the user a push notification about it and stop.
 - Attach floatingheadgamesofficial-star/gaming-news-bot with push access, clone it into a new empty folder, read AUTOPOST.md, OVERSIGHT.md, data/posted.json, data/metrics.json and data/changelog.md (the last two may not exist yet).
 
 ## 2. Collect numbers

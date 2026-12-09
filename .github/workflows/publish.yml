@@ -1,0 +1,50 @@
+name: Publish to Instagram
+
+# Claude renders a post and commits a json into data/queue/. That push triggers this job,
+# which posts it with your own Instagram token (repo secrets IG_ACCESS_TOKEN and IG_USER_ID).
+on:
+  push:
+    branches: [main]
+    paths: ["data/queue/*.json"]
+  schedule:
+    - cron: "30 */6 * * *"   # refresh views/reach/saves for the daily review
+  workflow_dispatch:
+    inputs:
+      action:
+        description: "What to run"
+        type: choice
+        options: [ig-check, ig-publish, ig-insights]
+        default: ig-check
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-instagram
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Run
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_API_HOST: ${{ vars.IG_API_HOST }}
+        run: python -m newsbot ${{ inputs.action || (github.event_name == 'schedule' && 'ig-insights') || 'ig-publish' }}
+      - name: Save results
+        if: always()
+        run: |
+          git config user.name "gaming-news-bot"
+          git config user.email "gaming-news-bot@users.noreply.github.com"
+          git add data/published.json data/insights.json 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -m "Instagram publish results"
+          for i in 1 2 3; do git push && break || git pull --rebase; done

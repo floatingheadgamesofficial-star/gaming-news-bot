@@ -1,6 +1,6 @@
 # Autopost runbook (followed by the Claude scheduled task)
 
-Each run publishes ONE Reel and one story to Instagram (a news story or a tips Reel, see the content plan), @daily_gaming_news_fgh through the Windsor.ai connector.
+Each run publishes ONE Reel and one story to Instagram (a news story or a tips Reel, see the content plan), @daily_gaming_news_fgh through the direct Instagram API. Claude never calls Instagram itself (this sandbox cannot reach it): it commits a queue file and the GitHub Action `publish.yml` posts it with the user's own token (section Q).
 Runs 7 times a day, see the content plan.
 
 ## Content plan (7 posts a day, Singapore time; rebuilt 2026-12-09 23:30 from the data, the user gave full freedom to chase views)
@@ -22,12 +22,12 @@ Work out your slot from the current Singapore time and record it as "slot" in da
 N1. Pick the biggest gaming story of the last 24 hours (GTA 6, PlayStation, Xbox, Nintendo, Call of Duty, Fortnite, Minecraft, Pokemon and similar first). Read the source article; for rumors use a second source or say it's unconfirmed.
 N2. Write it as a checklist Reel json for newsbot/make_checklist_reel.py with stakes for the player: hook = what it means for them, as a short punchy claim or question (e.g. ["PlayStation", "discs are", "ending?"]), strip = "What you need to know", 3 to 5 items (each one fact in max ~6 words + detail), "warning" = "Not confirmed yet" for rumors, cta "Follow for daily gaming news", sources. Pick theme and anim per H4d. Optional custom art (4b).
 N3. Render: python3 -m newsbot.make_checklist_reel news.json data/posts/YYYY-MM-DD/HHMM-reel.mp4; check the first and last frames. Story image = the last frame (ffmpeg -sseof -0.5 ... -frames:v 1).
-N4. Commit, push, publish the Reel (create_video_post, share_to_feed true, thumb_offset 500) with a caption (hook, the facts, a question, "Source: ...", hashtags), then the story. Record in data/posted.json (type "news", slot, theme, anim, reel_media_id, story_media_id).
+N4. Commit and push the files together with a queue file (section Q, type reel) holding the caption (hook, the facts, a question, "Source: ...", hashtags). The Action publishes the Reel (shared to the grid) and then the story. Record in data/posted.json (type "news", slot, theme, anim, reel_media_id, story_media_id).
 
 ## H. Hot topic Reel (HOT TOPIC slots only)
 Always about video games (games, consoles, gaming platforms, gaming events, gaming charts); never a non-gaming topic, as the user asked. Not breaking news: the gaming topic people are talking about and searching for right now, turned into a list Reel people want to save and share. Any game or platform, not only GTA 6.
 H00. Read FORMULAS.md first: viral posts the user collected, with numbers. Pick a topic and format that fit one of those formulas.
-H0. Goal is VIEWS (the user, 2026-12-09: "I just need views"). Before picking a topic, pull the last 14 days of the account's Reels with Windsor get_data (connector instagram, account 17841442134555638, fields timestamp, media_caption, media_product_type, media_views, media_reach, media_saved, media_shares, media_reel_skip_rate). Ignore Reels under 24 hours old. Note which topics and formats got the most views and the lowest skip rate, and prefer the same kind of topic and format this run (still a different topic from the last 7 days). Early data (2026-12-09): a GTA 6 controls/tips list Reel got ~3x the views of the best news Reel; skip rates were 70-79%, so the first 2 seconds of the intro need a strong, clear hook. Update (2026-12-09 review): the GTA 6 best-ending one-screen checklist (stakes: "Don't start the finale yet") got 1,886 views and 23 saves with a 54.7% skip rate, about 16x the shortcuts Reel and 60x+ the average news Reel; a no-stakes one-item-at-a-time list (TGA nominees) got only 21 views. Stakes + everything visible on the first frame is the pattern to repeat.
+H0. Goal is VIEWS (the user, 2026-12-09: "I just need views"). Before picking a topic, pull the last 14 days of the account's Reels from data/insights.json (refreshed every 6 hours by the publish workflow; fields timestamp, caption, type, views, reach, saved, shares, reels_skip_rate; a field can be missing). Ignore Reels under 24 hours old. Note which topics and formats got the most views and the lowest skip rate, and prefer the same kind of topic and format this run (still a different topic from the last 7 days). Early data (2026-12-09): a GTA 6 controls/tips list Reel got ~3x the views of the best news Reel; skip rates were 70-79%, so the first 2 seconds of the intro need a strong, clear hook. Update (2026-12-09 review): the GTA 6 best-ending one-screen checklist (stakes: "Don't start the finale yet") got 1,886 views and 23 saves with a 54.7% skip rate, about 16x the shortcuts Reel and 60x+ the average news Reel; a no-stakes one-item-at-a-time list (TGA nominees) got only 21 views. Stakes + everything visible on the first frame is the pattern to repeat.
 H0b. Planned topic: if data/next-hot.json exists and its for_date and for_slot match this run, skip H1-H4: use its "checklist" as checklist.json (already verified with the user's approval; source_urls lists the pages), render it (H5) and publish (H6). In H7 record its topic and source_urls, then delete data/next-hot.json in the same commit. If for_date is in the past, delete the file and continue normally.
 H1. Find what's hot: search the web for this week's trending gaming topics (big launches, viral moments, charts, sales, free games, updates people are discussing). Pick the topic with the widest appeal that isn't in data/tips.json from the last 7 days.
 H2. Good formats (pick the best fit): "X hidden tips/controls for <hot game>", "X things you missed in <trailer/update>", "Top X best-selling / most-played games this week" (from published charts or Steam player counts), "Free games you can claim this week" (Epic, PS Plus, Game Pass, Prime Gaming), "X biggest games releasing this month", "<game> vs <game>: the numbers", "X settings to change first in <game>", "X mistakes to avoid in <game>".
@@ -35,7 +35,7 @@ H3. Facts only: read at least two reliable sources and include an item only if t
 H4. Default format is the ONE-SCREEN CHECKLIST (the user, 2026-12-09: copy the style of viral "save this checklist" posts, e.g. @sector7gaming.official "Don't leave Chapter 3 yet - 12 things to do before moving on", 14.3K likes / 6.4K shares). Write checklist.json for newsbot/make_checklist_reel.py (see its docstring): 6 to 12 items, all visible at once. Hook = 2-3 short lines that trigger fear of missing out or curiosity ("Don't miss these", "Do this before Chapter 3", "Claim before Friday"); strip = "N things to ..."; optional warning line; cta "Save this checklist!". Items: "icon" one emoji, "title" max ~22 chars, "detail" max ~45 chars with the exact button, place, price or date. Topic must have STAKES (the user, 2026-12-09: "shortcut is not must do"; a viral post works because missing an item costs you something). Ranked: (1) missables before a point of no return (e.g. GTA 6 chapter cutoffs: Tourist Trap, Checking Out, The Cartel Heist, Sunset, Protective Custody) - say what is lost forever; (2) what decides the best ending / what to do before the finale; (3) free games or rewards with a deadline (claim before <date>); (4) things to do first that save money/time. Plain tips or shortcuts with nothing to lose are the last choice. Each item should say the payoff or the loss ($ amount, unique car/weapon, mission lost, ending affected). Pick the chapter/stage most players are at right now (recent release = early/mid chapters). Spoilers: name missions and rewards, never plot twists; add "(spoiler-light)" to the caption for ending topics. Copy the format only: no game logos, characters, key art or anyone else's images. Own words only. (The old one-item-at-a-time make_controls_reel.py is only a fallback.)
 H4c. FORMAT BY SLOT (the user, 2026-12-09: wants the style of viral "8 permanent unlocks in GTA 6" carousels, fully automatic):
     - 17:50 slot = CAROUSEL. Same topic rules as H0-H3 (stakes, facts from 2+ sources). Write carousel.json for newsbot/make_carousel.py (see its docstring): cover hook with a number and stakes ("8 permanent unlocks in GTA 6 you should do"), 5 to 8 items, each with a short kicker (the reward or stake, e.g. "Max focus", "$250", "Lost forever"), a title and one or two sentences of detail with the exact place, action and payoff. Draw one original art.svg for the topic (section 4b rules); every slide shows a different crop of it. Render: python3 -m newsbot.make_carousel carousel.json data/posts/YYYY-MM-DD/HHMM-carousel/ and look at the cover, one item slide and the last slide. Story image: python3 -m newsbot.make_story data/posts/YYYY-MM-DD/HHMM-carousel/01.jpg data/posts/YYYY-MM-DD/HHMM-story.jpg.
-      Publish with Windsor create_carousel_post: image_urls = the raw GitHub URLs of all slides in order, caption as in H6 (hook, items in short form, "Save this", a question, sources, hashtags). Then the story. Record "carousel_media_id" (and story_media_id) in data/posted.json.
+      Publish by pushing a queue file (section Q, type carousel) listing the slide paths in order, with the caption as in H6 and the story image. Record the carousel_media_id and story_media_id from data/published.json in data/posted.json.
     - 21:50 slot = the one-screen checklist Reel (H4 to H6). For controls or how-to topics use the viral grid style from FORMULAS.md #1: "hook_style": "slant" with "hook_sub", 10 to 14 items with "buttons" glyphs, and a "bonus" row.
 H4d. LOOK: VARY THE THEME AND ANIMATION (user feedback 2026-12-09: followers said every hot topic post had the same colours and animation).
     Set "theme" (checklist Reel and carousel) and "anim" (checklist Reel) in the json. Read the last 3 hot topic entries in data/posted.json and data/manual-posts.json ("theme", "anim") and never repeat a theme used in them; don't repeat the previous animation either.
@@ -44,21 +44,19 @@ H4d. LOOK: VARY THE THEME AND ANIMATION (user feedback 2026-12-09: followers sai
     A custom "art" SVG (section 4b rules) as the background also helps each post look different. Record "theme" and "anim" in data/posted.json.
 H5. Render: python3 -m newsbot.make_checklist_reel checklist.json data/posts/YYYY-MM-DD/HHMM-reel.mp4 (it refuses layouts that are too tall: shorten text). Check 2 frames (0.1s and the last second) with ffmpeg and Read; every item must be readable on the first frame; fix cut-off text and render again.
     Story image: ffmpeg -sseof -0.5 -i HHMM-reel.mp4 -frames:v 1 -q:v 2 data/posts/YYYY-MM-DD/HHMM-story.jpg (all boxes ticked)
-H6. Commit and push the Reel, story image and checklist.json (as HHMM.json). Publish the Reel (create_video_post, share_to_feed true, thumb_offset 500) with a caption: hook line with one emoji, the items in short form, "Save this checklist" plus a question inviting comments, "Sources: ...", 5-7 relevant hashtags. Then publish the story (create_story).
+H6. Commit and push the Reel, story image and checklist.json (as HHMM.json) together with a queue file (section Q, type reel). Caption: hook line with one emoji, the items in short form, "Save this checklist" plus a question inviting comments, "Sources: ...", 5-7 relevant hashtags. The Action then publishes the Reel and the story.
 H7. Record in data/posted.json (type "hot", slot, date, time, headline = the hook, topic, sources, reel_media_id, story_media_id) and add {date, game, topic} to data/tips.json. Commit and push.
 All rules in section 0 still apply.
 
 ## 0. Safety rules (always)
-- Post only to the Instagram account `daily_gaming_news_fgh` (renamed from floating_game_head on 2026-12-09; Windsor account id 17841442134555638, the id is what matters). No other account, no comments, no deletes, no DMs.
+- Post only to the Instagram account `daily_gaming_news_fgh` (renamed from floating_game_head on 2026-12-09; Instagram user id 17841442134555638, the id is what matters). No other account, no comments, no deletes, no DMs.
 - Original artwork only: use the scenes in templates/post2.html. Never add game screenshots, key art, logos or characters.
 - Every fact on the post and in the caption must come from the source article you read in this run. Write in your own words; never copy sentences.
 - Unconfirmed reports get tag "Rumor" and the word "reportedly" or "unconfirmed".
 - Never post twice for the same slot: if data/posted.json already has an entry with today's date and this slot, stop without posting.
 
-## 1. Check Windsor
-Load the Windsor tools with ToolSearch (query "+Windsor"). Call get_current_user.
-If the plan is missing, expired, or the trial has ended, or any Windsor call says the trial/plan/subscription has ended or needs upgrading:
-do NOT post; send the user a push notification: "Daily Gaming News stopped: your Windsor.ai free plan has ended, so I couldn't post. Upgrade Windsor or tell me to switch to the GitHub bot."; then disable this scheduled task (list_triggers, then update_trigger to disable it). Stop.
+## 1. Publishing check
+There is no Windsor any more. Before building, `git pull` and read data/published.json: if the last queue item has an "error" field, or a queue file older than 30 minutes has no entry there, send the user a push notification with the error ("Daily Gaming News: Instagram posting failed: <reason>. Most likely the Instagram token or a GitHub secret needs attention.") and stop without queueing more.
 
 ## 2. Get the repo
 Attach floatingheadgamesofficial-star/gaming-news-bot with push access and clone it into a new empty folder. Work there.
@@ -106,12 +104,8 @@ Check one late frame of the Reel (ffmpeg -ss 8.5 -i HHMM-reel.mp4 -frames:v 1 ch
 Save post.json as data/posts/YYYY-MM-DD/HHMM.json and art.svg as data/posts/YYYY-MM-DD/HHMM-art.svg too (change "art" in the saved copy to "HHMM-art.svg").
 
 ## 6. Publish (Reel + story only, no image post)
-- Commit the post image, story image, Reel and post.json, and push. Note the commit SHA.
-- Raw URL base: https://raw.githubusercontent.com/floatingheadgamesofficial-star/gaming-news-bot/<SHA>/data/posts/YYYY-MM-DD/
+- Write the queue file (section Q, type reel) with the caption below, commit the Reel, story image, post.json and the queue file in ONE commit, and push to main. The push starts the publish Action.
 - Do NOT publish the 1080x1350 image as a feed post. It is only used to build the story image.
-- First publish the Reel: Windsor execute_action, connector "instagram", account "17841442134555638", action "create_video_post", params {"video_url": base + "HHMM-reel.mp4", "caption": caption below, "share_to_feed": true, "thumb_offset": 8500}. share_to_feed is true so the Reel also appears in the grid.
-  If the Reel fails after one retry, publish nothing else and send the user a push notification with a one-line reason.
-- Then publish the story: action "create_story", params {"image_url": base + "HHMM-story.jpg"}. If only the story fails, retry once, then just note it.
 
 Caption format:
 
@@ -124,7 +118,13 @@ Caption format:
   <5-7 hashtags, including #gaming #gamingnews>
 
 ## 7. Record
-Append to data/posted.json: date, time, headline, story, source, url, reel_media_id, story_media_id. Commit and push.
+Append to data/posted.json: date, time, headline, story, source, url. The media ids appear in data/published.json after the Action has run (about 2 to 5 minutes): `git pull`, read them by queue id, copy reel_media_id and story_media_id into posted.json, commit and push. If they are not there after 10 minutes, record the post without ids and continue.
 
 ## Errors
 If anything fails, retry that step once. If it still fails, do not post, and send the user a push notification with a one-line reason.
+
+## Q. Queue file (how a post gets published)
+Write data/queue/<YYYY-MM-DD>-<HHMM>.json and push it in the same commit as the media files:
+  {"id": "YYYY-MM-DD-HHMM", "type": "reel", "caption": "...", "video": "data/posts/YYYY-MM-DD/HHMM-reel.mp4", "story_image": "data/posts/YYYY-MM-DD/HHMM-story.jpg", "thumb_offset": 500}
+  carousel: {"id": ..., "type": "carousel", "caption": "...", "images": ["data/posts/.../HHMM-carousel/01.jpg", "..."], "story_image": "..."}
+Rules: one queue file per slot; the id is unique; the push must be to main (the Action only starts from main); never edit or re-queue a file that already has an entry in data/published.json (that would post twice). Results land in data/published.json as {id: {reel_media_id | carousel_media_id, story_media_id, attempts, error}}.

@@ -4,13 +4,16 @@
   python -m newsbot preview       render example posts to preview/ (no keys needed)
   python -m newsbot check-feeds   show which news feeds respond
   python -m newsbot whoami        check your Instagram token and show your user ID
+  python -m newsbot ig-check      test the token on both Instagram API hosts
+  python -m newsbot ig-publish    publish whatever is waiting in data/queue/
+  python -m newsbot ig-insights   save recent views/reach/saves to data/insights.json
 """
 import logging
 import shutil
 import sys
 from datetime import date, datetime, timedelta, timezone
 
-from . import collect, instagram, render, write
+from . import collect, ig_publish, instagram, render, write
 from .core import DATA, ROOT, env, git_sync, load_config, load_json, log, save_json
 
 MAX_ATTEMPTS = 3
@@ -181,6 +184,15 @@ def main():
             print(line)
     elif cmd == "whoami":
         print(instagram.whoami(load_config()))
+    elif cmd == "ig-check":
+        for host, res in ig_publish.whoami(load_config()).items():
+            print(host, "->", res)
+    elif cmd == "ig-publish":
+        import os
+        failed = ig_publish.run_queue(load_config(), os.environ.get("GITHUB_SHA", "main"), os.environ.get("GITHUB_REPOSITORY", ""))
+        sys.exit(1 if failed else 0)
+    elif cmd == "ig-insights":
+        print("saved insights for", ig_publish.fetch_insights(load_config()), "posts")
     else:
         print(__doc__)
 
