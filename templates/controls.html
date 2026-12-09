@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Controls Reel</title>
+<link rel="stylesheet" href="cinematic.css">
+<style>
+@font-face{font-family:"Anton";src:url("fonts/Anton-Regular.ttf")}
+@font-face{font-family:"Fira Sans";src:url("fonts/FiraSans-Regular.ttf");font-weight:400}
+@font-face{font-family:"Fira Sans";src:url("fonts/FiraSans-SemiBold.ttf");font-weight:600}
+:root{--a:#FF3D7F;--b:#FFB13D;--c:#3DF5FF;--bg:#0E0A24;--mist:#C9C2EE}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--bg);font-family:"Fira Sans",sans-serif;color:#fff}
+.reel{position:relative;width:1080px;height:1920px;overflow:hidden}
+.bgart{position:absolute;left:0;right:0;top:0;height:1300px;opacity:.38}
+.bgart svg{width:100%;height:100%;display:block}
+.bgfade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,10,36,.35) 0,rgba(14,10,36,.7) 35%,var(--bg) 70%)}
+.bar{position:absolute;left:0;top:0;height:10px;width:100%;background:linear-gradient(90deg,var(--a),var(--b));transform-origin:left}
+.top{position:absolute;top:190px;left:64px;right:64px;display:flex;justify-content:space-between;align-items:center}
+.badge{display:flex;align-items:center;gap:14px;background:var(--a);color:var(--bg);font-weight:600;font-size:40px;padding:14px 30px 16px 26px;border-radius:999px;box-shadow:0 0 50px var(--a)}
+.dot{width:18px;height:18px;border-radius:50%;background:var(--bg)}
+.brand{font-weight:600;font-size:32px;background:rgba(14,10,36,.6);padding:12px 22px;border-radius:999px}
+/* intro + outro */
+.card{position:absolute;left:64px;right:64px;top:330px}
+.big{font-family:"Anton",Impact,sans-serif;font-size:170px;line-height:.95;text-transform:uppercase}
+.big span{color:var(--b);text-shadow:0 0 40px var(--b)}
+.sub{font-size:48px;color:var(--mist);margin-top:26px;font-weight:600}
+/* items */
+.item{position:absolute;left:64px;right:64px;top:300px}
+.num{font-family:"Anton";font-size:64px;color:var(--a);text-shadow:0 0 30px var(--a)}
+.num small{font-size:40px;color:var(--mist);text-shadow:none}
+.title{font-family:"Anton";font-size:112px;line-height:1;text-transform:uppercase;margin-top:6px}
+.how{margin-top:28px;display:flex;flex-direction:column;gap:14px}
+.how div{font-size:46px;line-height:1.2}
+.how b{display:inline-block;min-width:130px;color:var(--c);font-weight:600}
+.pad{position:absolute;left:40px;top:860px;width:1000px;height:620px}
+.chip{position:absolute;left:0;right:0;top:1500px;text-align:center}
+.chip span{display:inline-block;background:rgba(61,245,255,.14);border:3px solid var(--c);color:#fff;font-weight:600;font-size:40px;padding:14px 34px;border-radius:999px}
+.note{position:absolute;left:64px;right:64px;top:1590px;text-align:center;font-size:34px;color:var(--mist)}
+.cta{position:absolute;left:64px;right:64px;top:1610px;display:flex;justify-content:center}
+.cta div{background:linear-gradient(90deg,var(--a),var(--b));color:var(--bg);font-weight:600;font-size:42px;padding:22px 40px;border-radius:999px;box-shadow:0 0 50px var(--a)}
+.srcs{position:absolute;left:64px;right:64px;top:1740px;text-align:center;font-size:28px;color:var(--mist)}
+/* controller */
+.pad .body{fill:url(#bodyg);stroke:#5B4A9A;stroke-width:4}
+.pad .btn{fill:#231A45;stroke:#6E5FB8;stroke-width:3}
+.pad .sym{fill:none;stroke:#D9D3FF;stroke-width:6;stroke-linecap:round;stroke-linejoin:round}
+.pad .lbl{font-family:"Fira Sans";font-weight:600;font-size:30px;fill:#D9D3FF;text-anchor:middle;dominant-baseline:central}
+.pad .on .btn{fill:var(--c);stroke:#fff}
+.pad .on .sym{stroke:#0E0A24}
+.pad .on .lbl{fill:#0E0A24}
+.pad .ring{fill:none;stroke:var(--b);stroke-width:8;stroke-linecap:round}
+</style></head><body>
+<div class="reel">
+ <div class="bgart" id="bgart"></div><div class="bgfade"></div>
+ <div class="bar" id="bar"></div>
+ <div class="top"><div class="badge"><span class="dot"></span><span id="tag"></span></div><div class="brand" id="brand"></div></div>
+ <div class="card" id="intro"><div class="big" id="introTitle"></div><div class="sub" id="introSub"></div></div>
+ <div class="card" id="outro"><div class="big" id="outroTitle"></div><div class="sub" id="outroSub"></div></div>
+ <div class="item" id="item"><div class="num" id="num"></div><div class="title" id="title"></div>
+   <div class="how"><div><b>PS5</b><span id="ps"></span></div><div><b>Xbox</b><span id="xb"></span></div></div></div>
+ <svg class="pad" id="pad" viewBox="0 0 1000 620">
+  <defs><linearGradient id="bodyg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2E2459"/><stop offset="1" stop-color="#151033"/></linearGradient>
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="10" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+  <g id="l2"><rect class="btn" x="150" y="20" width="190" height="64" rx="24"/><text class="lbl" x="245" y="52">L2</text></g>
+  <g id="r2"><rect class="btn" x="660" y="20" width="190" height="64" rx="24"/><text class="lbl" x="755" y="52">R2</text></g>
+  <g id="l1"><rect class="btn" x="165" y="92" width="170" height="44" rx="16"/><text class="lbl" x="250" y="114">L1</text></g>
+  <g id="r1"><rect class="btn" x="665" y="92" width="170" height="44" rx="16"/><text class="lbl" x="750" y="114">R1</text></g>
+  <path class="body" d="M230 145 H770 Q880 145 922 262 L982 470 Q1002 592 902 602 Q830 607 780 522 L720 432 H280 L220 522 Q170 607 98 602 Q-2 592 18 470 L78 262 Q120 145 230 145Z"/>
+  <rect x="440" y="215" width="26" height="12" rx="6" fill="#6E5FB8"/><rect x="534" y="215" width="26" height="12" rx="6" fill="#6E5FB8"/>
+  <g id="dup"><rect class="btn" x="222" y="208" width="56" height="58" rx="10"/><path class="sym" d="M240 244 L250 230 L260 244"/></g>
+  <g id="ddown"><rect class="btn" x="222" y="316" width="56" height="58" rx="10"/><path class="sym" d="M240 338 L250 352 L260 338"/></g>
+  <g id="dleft"><rect class="btn" x="164" y="262" width="58" height="56" rx="10"/><path class="sym" d="M200 280 L186 290 L200 300"/></g>
+  <g id="dright"><rect class="btn" x="278" y="262" width="58" height="56" rx="10"/><path class="sym" d="M300 280 L314 290 L300 300"/></g>
+  <g id="tri"><circle class="btn" cx="750" cy="222" r="36"/><path class="sym" d="M750 206 L766 234 L734 234Z"/></g>
+  <g id="cir"><circle class="btn" cx="818" cy="290" r="36"/><circle class="sym" cx="818" cy="290" r="15"/></g>
+  <g id="crs"><circle class="btn" cx="750" cy="358" r="36"/><path class="sym" d="M737 345 L763 371 M763 345 L737 371"/></g>
+  <g id="sqr"><circle class="btn" cx="682" cy="290" r="36"/><rect class="sym" x="668" y="276" width="28" height="28" rx="2"/></g>
+  <g id="l3"><circle class="btn" cx="370" cy="430" r="66"/><circle cx="370" cy="430" r="44" fill="#1A1336" stroke="#6E5FB8" stroke-width="3"/><text class="lbl" x="370" y="430">L3</text></g>
+  <g id="r3"><circle class="btn" cx="630" cy="430" r="66"/><circle cx="630" cy="430" r="44" fill="#1A1336" stroke="#6E5FB8" stroke-width="3"/><text class="lbl" x="630" y="430">R3</text></g>
+  <g id="rings"></g>
+ </svg>
+ <div class="chip" id="chipwrap"><span id="chip"></span></div>
+ <div class="note" id="note"></div>
+ <div class="cta" id="cta"><div>Save this for your next session</div></div>
+ <div class="srcs" id="srcs"></div>
+</div>
+<script src="scenes.js"></script>
+<script src="cinematic.js"></script>
+<script>
+const $ = id => document.getElementById(id);
+const RECTS = {l2:[146,16,198,72,28],r2:[656,16,198,72,28],l1:[161,88,178,52,20],r1:[661,88,178,52,20]};
+const CENTERS = {l2:[245,52,105],r2:[755,52,105],l1:[250,114,95],r1:[750,114,95],dup:[250,237,48],ddown:[250,345,48],dleft:[193,290,48],dright:[307,290,48],
+  tri:[750,222,50],cir:[818,290,50],crs:[750,358,50],sqr:[682,290,50],l3:[370,430,80],r3:[630,430,80]};
+let D, INTRO = 2.4, PER = 2.9, OUTRO = 3.0;
+window.setup = async function (d) {
+  D = d;
+  document.documentElement.style.setProperty("--a", d.accent || "#FF3D7F");
+  $("bgart").innerHTML = window.SCENES[d.scene || "city"]();
+  window.addCinematic($("bgart"), {seed: 11, dust: 30});
+  $("tag").textContent = d.tag; $("brand").textContent = d.brand || "Daily Gaming News";
+  $("introTitle").innerHTML = ""; const t = document.createElement("span");
+  $("introTitle").append(d.title_top + " "); t.textContent = d.title_hl; $("introTitle").append(t, " " + d.title_bottom);
+  $("introSub").textContent = d.subtitle;
+  $("outroTitle").innerHTML = "Save it.<br><span>Try it</span><br>tonight.";
+  $("outroSub").textContent = "Follow for daily gaming news and tips"; $("srcs").textContent = "Sources: " + d.sources.join(", ");
+  await document.fonts.ready;
+  window.DURATION = INTRO + d.items.length * PER + OUTRO;
+  return window.DURATION;
+};
+function ease(x){return 1-Math.pow(1-Math.min(1,Math.max(0,x)),3)}
+function show(el, a, dy){el.style.opacity=a; el.style.transform=`translateY(${(1-a)*(dy||40)}px)`}
+window.frame = function (t) {
+  const n = D.items.length, T = window.DURATION;
+  $("bar").style.transform = `scaleX(${t / T})`;
+  const inItems = t >= INTRO && t < INTRO + n * PER, outro = t >= INTRO + n * PER;
+  show($("intro"), t < INTRO ? ease(t / 0.5) * (t > INTRO - 0.3 ? (INTRO - t) / 0.3 : 1) : 0, 60);
+  show($("pad"), outro ? 1 - ease((t - INTRO - n * PER) / 0.4) : ease((t - INTRO + 0.2) / 0.5), 80);
+  ["dup","ddown","dleft","dright","tri","cir","crs","sqr","l1","l2","r1","r2","l3","r3"].forEach(k => $(k).classList.remove("on"));
+  $("rings").innerHTML = "";
+  show($("cta"), outro ? ease((t - INTRO - n * PER) / 0.5) : 0, 40);
+  show($("outro"), outro ? ease((t - INTRO - n * PER) / 0.4) : 0, 60);
+  show($("srcs"), outro ? ease((t - INTRO - n * PER - 0.3) / 0.5) : 0, 20);
+  if (!inItems) { show($("item"), 0); show($("chipwrap"), 0); show($("note"), 0); return; }
+  const i = Math.floor((t - INTRO) / PER), lt = t - INTRO - i * PER, it = D.items[i];
+  const a = ease(lt / 0.35) * (lt > PER - 0.25 ? (PER - lt) / 0.25 : 1);
+  $("num").innerHTML = String(i + 1).padStart(2, "0") + ` <small>/ ${String(n).padStart(2, "0")}</small>`;
+  $("title").textContent = it.title; $("ps").textContent = it.ps; $("xb").textContent = it.xbox;
+  $("chip").textContent = it.chip; $("note").textContent = it.note || "";
+  show($("item"), a, 50); show($("chipwrap"), a, 20); show($("note"), a, 20);
+  // button animation: each step is {btn, mode: tap|double|hold, at}
+  for (const s of it.press) {
+    const st = lt - (s.at || 0.45);
+    let on = false, ring = 0;
+    if (s.mode === "hold") { on = st >= 0; ring = Math.min(1, Math.max(0, st / 1.0)); }
+    else if (s.mode === "double") { const c = st % 1.1; on = st >= 0 && ((c >= 0 && c < 0.14) || (c >= 0.26 && c < 0.4)); }
+    else { const c = st % 1.0; on = st >= 0 && c < 0.2; }
+    for (const b of s.btn.split("|")) {
+      if (on) $(b).classList.add("on");
+      if (ring > 0 && RECTS[b]) {
+        const [x, y, w, h, rx] = RECTS[b];
+        $("rings").insertAdjacentHTML("beforeend", `<rect class="ring" x="${x}" y="${y}" width="${w}" height="${h}" rx="${rx}" pathLength="1" stroke-dasharray="${ring} 1" filter="url(#glow)"/>`);
+      } else if (ring > 0) {
+        const [cx, cy, r] = CENTERS[b], len = 2 * Math.PI * r;
+        $("rings").insertAdjacentHTML("beforeend", `<circle class="ring" cx="${cx}" cy="${cy}" r="${r}" stroke-dasharray="${len * ring} ${len}" transform="rotate(-90 ${cx} ${cy})" filter="url(#glow)"/>`);
+      }
+      if (on && RECTS[b]) { const [x, y, w, h, rx] = RECTS[b];
+        $("rings").insertAdjacentHTML("beforeend", `<rect x="${x+4}" y="${y+4}" width="${w-8}" height="${h-8}" rx="${rx-4}" fill="none" stroke="#3DF5FF" stroke-width="6" opacity=".9" filter="url(#glow)"/>`); }
+      else if (on) { const [cx, cy, r] = CENTERS[b];
+        $("rings").insertAdjacentHTML("beforeend", `<circle cx="${cx}" cy="${cy}" r="${r - 6}" fill="none" stroke="#3DF5FF" stroke-width="6" opacity=".9" filter="url(#glow)"/>`); }
+    }
+  }
+};
+</script></body></html>

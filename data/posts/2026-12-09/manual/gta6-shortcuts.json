@@ -1,0 +1,24 @@
+{
+  "tag": "GTA 6 Tips", "scene": "city",
+  "title_top": "8", "title_hl": "GTA 6", "title_bottom": "shortcuts you need",
+  "subtitle": "Hidden controls the game doesn't tell you",
+  "sources": ["PC Gamer", "Kotaku", "GameLeap", "Player.One"],
+  "items": [
+    {"title": "Road rage", "ps": "Press R3 in a vehicle", "xbox": "Click the right stick", "chip": "TAP", "note": "Yell at other drivers",
+     "press": [{"btn": "r3", "mode": "tap"}]},
+    {"title": "Flip people off", "ps": "Hold L2, then press R1", "xbox": "Hold LT, then press RB", "chip": "HOLD + TAP", "note": "The rude gesture, on foot",
+     "press": [{"btn": "l2", "mode": "hold", "at": 0.4}, {"btn": "r1", "mode": "tap", "at": 1.3}]},
+    {"title": "Leave the engine running", "ps": "Double-tap Triangle", "xbox": "Double-tap Y", "chip": "DOUBLE-TAP", "note": "Works for cars and boats",
+     "press": [{"btn": "tri", "mode": "double"}]},
+    {"title": "Hide from the cops", "ps": "Hold Circle in a car", "xbox": "Hold B in a car", "chip": "HOLD", "note": "Duck down in your seat",
+     "press": [{"btn": "cir", "mode": "hold"}]},
+    {"title": "Swap aiming shoulder", "ps": "Press Left on the D-pad", "xbox": "Press Left on the D-pad", "chip": "WHILE AIMING", "note": "Better angles around cover",
+     "press": [{"btn": "l2", "mode": "hold", "at": 0.4}, {"btn": "dleft", "mode": "tap", "at": 1.2}]},
+    {"title": "Radio on and off", "ps": "Double-tap Left on the D-pad", "xbox": "Double-tap Left on the D-pad", "chip": "DOUBLE-TAP", "note": "No menu needed",
+     "press": [{"btn": "dleft", "mode": "double"}]},
+    {"title": "Turn signals", "ps": "Press Left or Right on the D-pad", "xbox": "Press Left or Right on the D-pad", "chip": "TAP", "note": "While driving",
+     "press": [{"btn": "dleft", "mode": "tap", "at": 0.45}, {"btn": "dright", "mode": "tap", "at": 0.95}]},
+    {"title": "Rest anywhere", "ps": "Hold Circle on foot", "xbox": "Hold B on foot", "chip": "HOLD", "note": "Sit down or lean on a wall",
+     "press": [{"btn": "cir", "mode": "hold"}]}
+  ]
+}
