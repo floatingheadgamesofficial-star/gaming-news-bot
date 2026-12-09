@@ -1,0 +1,16 @@
+{"tag": "GTA 6 Guide", "scene": "city", "music": "tense", "theme": "vapor", "anim": "stamp",
+ "hook": ["Don't start", "Cartel Heist", "yet!"], "hook_hl": 1,
+ "strip": "8 missables in Chapter 3",
+ "strip_side": "Gone after The Cartel Heist",
+ "cta": "Save this checklist!",
+ "sources": ["Beebom", "MetaForge", "GameRiv", "KeenGamer"],
+ "items": [
+  {"icon": "🚗", "title": "Free Growler + garage", "detail": "Laptop: Muffins/Queen/15, garage code 92665"},
+  {"icon": "🔫", "title": "Monty's 1992 Pistol", "detail": "Missing Link: on the photo room floor"},
+  {"icon": "💰", "title": "Gil's Kalinga .50", "detail": "Safe Word: open the practice safe, +$1,500"},
+  {"icon": "🏁", "title": "Race Against Yago", "detail": "Jason only, timed invite: win $3,800"},
+  {"icon": "📞", "title": "Call Halifax back", "detail": "Dubious Provenance: ~$2,500 + a '32 Hustler"},
+  {"icon": "🧱", "title": "Boobie's red bag", "detail": "Bricked Up: grab it in the first room, $3,500"},
+  {"icon": "🏨", "title": "Y Hotel driveway cars", "detail": "Take them before it's your home: $10K+"},
+  {"icon": "📖", "title": "2 apartment magazines", "detail": "Bayside flat: by the bathtub and the TV"}
+ ]}
