@@ -1,0 +1,17 @@
+{"tag": "GTA 6 • Part 1", "music": "drive", "theme": "gold", "anim": "zoom",
+ "bg_image": "data/screens/cal-hampton-04.jpg",
+ "hook": ["FREE $30K+", "MOST MISS IT"], "hook_hl": 0,
+ "strip": "8 hidden money stashes",
+ "strip_side": "No glitches, all legit!",
+ "cta": "Follow for Part 2!",
+ "sources": ["Beebom", "KeenGamer", "Insider Gaming", "Of Zen and Computing", "Roonby", "Red Bull"],
+ "items": [
+  {"icon": "🏭", "title": "Vice-Dale warehouse", "detail": "~$13,000 in cash + product inside"},
+  {"icon": "🃏", "title": "Leroy Rook card", "detail": "Warehouse safe: pawn it for $6,000"},
+  {"icon": "🦀", "title": "Crab outpost bag", "detail": "Pelican Valley boathouse 0212: $10K+"},
+  {"icon": "🔐", "title": "Outpost safe 0072", "detail": "About $1,000 more in the main house"},
+  {"icon": "🦜", "title": "Exotic animal front", "detail": "Key Lento: vent $1,300 + safe $900"},
+  {"icon": "🐯", "title": "Tiger motel", "detail": "South of Hamlet: safe holds $1,000+"},
+  {"icon": "⚓", "title": "Kenton's dives", "detail": "Keys shipwrecks: ~$2,600 a hunt"},
+  {"icon": "🚗", "title": "Broken-down cars", "detail": "Check the trunk: ~$1,280 bag"}
+ ]}

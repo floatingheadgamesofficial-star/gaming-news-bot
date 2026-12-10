@@ -31,3 +31,21 @@ What wins: GTA 6 + a concrete reward (FREE item, $ amount, rare car) or a "don't
 Hooks that work: "Never ignore...", "Don't skip...", "Most players will finish GTA 6 without...", "FREE ... in GTA 6", "$X just sitting at...", "Only the smartest noticed...", "STOP! You're doing X wrong", "Did you know...".
 They all use real gameplay footage + voiceover; we can't. Our legal equivalent: the one-screen checklist / carousel with exact place + action + reward, big numbers in the hook.
 Facts: these videos are NOT sources. Every item we post still needs 2 reliable written guides that agree (some viral claims are wrong or fake).
+
+## 2026-12-10 21:50 run (vidIQ outlier search "GTA 6 tips, secrets, money and guides", posts since 3 Dec, min 50K views, sorted by outlier score; 5 credits)
+Result: again every breakout is GTA 6. Money/free loot and "where to find" guides dominate.
+
+| Theme | Example hooks (theirs, paraphrased) | Views (x creator's median) |
+|---|---|---|
+| Money glitch (SKIP: exploit) | "The ultimate money glitch" | 1.5M IG (689x) |
+| Free luxury car how-to | "Free trackerless Maybach" | 547K IG (142x) |
+| Free money + car | "Easiest $120,000 in GTA 6" / "$120K free loot + custom Corvette" | 90K IG (61x), 683K TikTok (159x) |
+| Money + legendary spots | "4 secret legendary locations & $91,000" | 212K IG (63x) |
+| Hidden car spots | "Secret Scoop container car", "2 hidden Porsches", "only bulletproof car" | 137K / 78K / 151K IG (67-161x) |
+| Hidden watch / valuables | "$1.4M watch on a wrecked yacht" | 142K TikTok (94x) |
+| Profile mechanic | "Psycho to Professional in under an hour" | 188K TikTok (1372x) |
+| Chapter missables | "Don't leave Chapter 3 before this" | 961K TikTok (1156x) |
+| Wanted level mechanic | "Can you escape 6 stars?" | 326K TikTok (415x) |
+| Which chapter to stay in | "STOP! You're in the wrong chapter" | 1.7M TikTok (151x) |
+| Free legendary sniper | "FREE legendary sniper" | 3.0M TikTok (586x) |
+Takeaway: "$ amount + FREE + exact place" is the strongest hook (money series). Next candidates: hidden free cars (secrets/unlocks), the Professional/Psycho profile (hidden_mechanics), wanted level escape (hidden_mechanics). Skip anything called a glitch.
