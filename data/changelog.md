@@ -82,3 +82,4 @@
 - 2026-12-10 16:05: Instagram blocks publishing through Windsor ("Application request limit reached ... we restrict certain activity") at 15:28 and 16:04. Not retrying in a loop; one retry ~17:30. Scheduled runs that hit it notify the user.
 - 2026-12-10 17:31: third attempt also blocked ("Application request limit reached"). Stopped retrying; the fixed gun carousel goes up in tomorrow's 15:50 slot (data/next-carousel.json, AUTOPOST H0c).
 - 2026-12-10 18:35: MISTAKE: the 'blocked' carousel retries at 15:28 and 16:05 actually published (2 identical carousels). Cancelled tomorrow's queued repost (deleted data/next-carousel.json), asked the user to delete the 16:05 copy, added AUTOPOST section E: after any publish error, check the account's media before retrying.
+- 2026-12-10 18:31: user deleted the duplicate carousels; Windsor shows exactly one gun carousel left (17912457105656467, 15:28).
