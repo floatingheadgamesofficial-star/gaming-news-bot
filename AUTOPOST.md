@@ -22,6 +22,15 @@ Work out your slot from the current Singapore time and record it as "slot" in da
 News slots are NEWS and must look like news: post.json + art.svg, then newsbot.make_post, newsbot.make_story and newsbot.make_reel (sections 4 to 6), headline as the hook.
 NEVER turn a news story into a checklist, a "Don't buy X yet" list or any hot topic format. Checklists, carousels and lists are only for the hot topic / utility slots (section H).
 
+## HE. Engagement proof for hot topics (user, 2026-12-10: "is Astro Bot a hot topic? how many engagements on Reddit, Insta, Facebook did you check?")
+A topic is only "hot" if you can show numbers. Before choosing, collect evidence and write it into data/posted.json as "evidence" (source + number):
+1. Our own numbers first (Windsor get_data, last 7 days): which topics and formats got the most views, saves and lowest skip rate on THIS page. So far: GTA 6 checklists with stakes win by far (best ending 1,886 views; others 7-118).
+2. FORMULAS.md: viral posts the user collected, with their likes and shares.
+3. If the vidIQ connector is available: its trending / outlier tools for Instagram, TikTok and YouTube gaming content (views, outlier score).
+4. Public player and viewer numbers found through WebSearch (for example SteamDB charts for current players). Check the page's date; ignore stale copies.
+What is NOT available: Reddit is blocked for these runs, and other accounts' Instagram/Facebook engagement can't be read. Never claim numbers you didn't see.
+If nothing beats the GTA 6 checklist evidence from step 1, the topic is GTA 6. Never call a story "hot" just because news sites wrote about it.
+
 ## H. Hot topic Reel (HOT TOPIC slots only)
 Always about video games (games, consoles, gaming platforms, gaming events, gaming charts); never a non-gaming topic, as the user asked. Not breaking news: the gaming topic people are talking about and searching for right now, turned into a list Reel people want to save and share. Any game or platform, not only GTA 6.
 H00. Read FORMULAS.md first: viral posts the user collected, with numbers. Pick a topic and format that fit one of those formulas.

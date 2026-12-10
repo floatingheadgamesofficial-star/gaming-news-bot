@@ -56,3 +56,6 @@
 
 ## 2026-12-10 (12:15)
 - User: news was being posted as a checklist (06:38 'Don't buy Astro Bot yet'), which looks like a hot topic. News slots are back to the news Reel (art + headline + summary + source). Headline now appears within the first half second (was ~1 s), summary at 1.3 s.
+
+## 2026-12-10 (12:25)
+- User called out that hot topics weren't backed by engagement data. Added section HE: every hot topic needs recorded evidence (own Windsor numbers first, FORMULAS.md, vidIQ if connected, dated public charts). Reddit is blocked and other accounts' IG/FB engagement isn't readable, so no claims about those.
