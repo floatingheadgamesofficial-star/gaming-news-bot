@@ -169,3 +169,6 @@ Append to data/posted.json: date, time, headline, story, source, url, reel_media
 
 ## Errors
 If anything fails, retry that step once. If it still fails, do not post, and send the user a push notification with a one-line reason.
+
+## E. Errors when publishing (2026-12-10 lesson)
+Instagram can return an error (e.g. "Application request limit reached") even though the post WAS published. On 2026-12-10 two retries after such errors put the same carousel up twice. So after ANY publish error: first read the account's media for today with Windsor get_data (fields media_id, timestamp, media_caption; date_preset last_2dT) and look for this post's caption. If it is there, it worked: record that media_id and do NOT retry. Only if it is not there may you retry, once, after at least 30 minutes, and check again the same way afterwards. Never retry in a loop.
