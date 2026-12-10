@@ -5,7 +5,7 @@ Each run publishes ONE post (Reel or carousel) and one story to Instagram, @dail
 ## Content plan: GTA 6 GUIDE PAGE (since 2026-12-10 14:50; Singapore time)
 Why (user, 2026-12-10: "zero sub increase ... need to change strategies for gaming audience", then "decide on your own"): every GTA 6 guide beat every news Reel (best-ending checklist 2,271 views, missables 142, GTA+ tip 130, shortcuts 120; 11 news Reels 8-58 each), yet 0 follows. A viewer who liked a GTA 6 guide found a random-games news page and had no reason to follow. So EVERY post is now about GTA 6, built as numbered series with a reason to follow.
 - 11:40 GTA 6 GUIDE Reel (one-screen checklist, section H)
-- 13:10 GTA 6 BIG NEWS check (section BN): a news Reel ONLY if there is huge GTA 6 news; otherwise post nothing
+- 13:10 GTA 6 BIG NEWS (section BN) if there is huge GTA 6 news; otherwise a QUESTION Reel (section Q) to get comments
 - 15:50 GTA 6 CAROUSEL (section H4c)
 - 19:40 GTA 6 GUIDE Reel (checklist or controls grid)
 - 21:50 GTA 6 GUIDE Reel (checklist or controls grid; the only run that may use vidIQ)
@@ -25,7 +25,16 @@ Series: missables (what you lose forever before a point of no return, by chapter
 
 ### BN. Big GTA 6 news (13:10 slot)
 Post only if, in the last 24 hours, there is huge GTA 6 news reported by 3 or more major outlets: an award result (e.g. Game of the Year at The Game Awards, which ends around 12:00 SGT on 2026-12-11: post the result and GTA 6's award count), a Rockstar announcement (trailer, DLC, online mode, PC version, release date), a major patch with new content, or official sales records. Use section N (news Reel), theme by mood, record "evidence". Never repeat a story already in data/posted.json.
-If there is no such news, publish nothing: add {"date", "time", "slot": "13:10", "type": "skipped", "reason": "no big GTA 6 news"} to data/posted.json, push, and stop. Rumors only when 3+ major outlets report them, labelled as unconfirmed.
+If there is no such news, post a QUESTION Reel instead (section Q). Rumors only when 3+ major outlets report them, labelled as unconfirmed.
+### Q. QUESTION Reel (13:10 when there is no big GTA 6 news; user idea 2026-12-10, like IGN's "What's your favorite radio station in GTA 6?")
+Goal: COMMENTS (comments push a post to more people). It's a Reel, not an image post, because Reels reach non-followers.
+- One GTA 6 question every player has an opinion on, max ~60 characters, ending with "?". 2 to 4 short options (max ~18 characters) that are REAL names (characters, places, cars, radio stations, weapons, missions) checked on 2 reliable sources or Rockstar's own pages. No spoilers, no politics, nothing about real people, no "comment X and I'll DM you".
+- Ideas: favorite radio station, Jason or Lucia, which place you'd explore first, best legendary gun (link to our carousel), best car, rate GTA 6 out of 10 ("Comment a number 1-10", then use options like "10/10", "8-9", "6-7", "Under 6"), Game of the Year pick, which series part people want next. Never repeat a question from data/tips.json in the last 14 days.
+- Write question.json for newsbot/make_question_reel.py (see its docstring): "question", "highlight", "options", "theme" (rotate), "bg_image" (a 9:16 "-phone" artwork or a screenshot that shows the subject, section V), "bg_y" (pixels to move the picture down; default 440 suits character artwork; postcards need about -250). Check the last frame with Read: the faces or subject must be visible between the question and the answers, and nothing may overlap.
+- Render: python3 -m newsbot.make_question_reel question.json data/posts/YYYY-MM-DD/HHMM-reel.mp4. Story image = last frame (ffmpeg -sseof -0.3 -i HHMM-reel.mp4 -frames:v 1 -q:v 2 HHMM-story.jpg).
+- Publish the Reel (create_video_post, share_to_feed true, thumb_offset 6000). Caption: the question with one emoji, the options as "A) ... B) ...", "Comment your letter 👇", "Follow @daily_gaming_news_fgh for daily GTA 6 secrets", the image credit, 5-7 hashtags. Then the story.
+- Record in data/posted.json: type "question", slot "13:10", theme, bg_image, reel_media_id, story_media_id; add the question to data/tips.json.
+
 Pick a "theme" for each news post (neon, vapor, ice, inferno, toxic, gold, military, royal) different from the last 3 posts; the news Reel shows a scrolling LIVE ticker.
 
 ## N. News format (user, 2026-12-10: "why are you posting checklist as news, it's hot topic")

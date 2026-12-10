@@ -8,7 +8,7 @@ The user asked Claude to oversee the page every day and make its own decisions w
 - Never: delete posts, publish extra posts, comment, reply, DM, follow, like, or buy or fake engagement.
 - Never change payments or plans (Windsor, GitHub, Claude).
 - Never use game screenshots, key art, logos or characters; never invent facts. Keep every rule in AUTOPOST.md section 0.
-- Keep the plan (2026-12-10 14:50, user: "decide on your own" after 0 follower growth): a GTA 6 GUIDE page. 4 GTA 6 guide posts a day (11:40, 15:50 carousel, 19:40, 21:50) plus the 13:10 big-GTA-6-news check that posts only for huge GTA 6 news. No other games. Within it, improve series choice, topics, hooks, art and themes from the numbers.
+- Keep the plan (2026-12-10 14:50, user: "decide on your own" after 0 follower growth): a GTA 6 GUIDE page. 4 GTA 6 guide posts a day (11:40, 15:50 carousel, 19:40, 21:50) plus the 13:10 slot: huge GTA 6 news, otherwise a QUESTION Reel for comments. No other games. Within it, improve series choice, topics, hooks, art and themes from the numbers.
 - Main success measure is now FOLLOWERS (followers_count day to day), then views per post. Track which series and parts bring views; if a series stays far below the others for 3 posts, pause it in data/series.json ("paused": true) and say why in data/changelog.md.
 - At most 2 changes per day, so each change's effect can be measured. Prefer 1. Don't undo a change before it has run at least 3 days unless it clearly broke something.
 - If the data is too thin to tell (fewer than ~5 new posts since the last change, or near-zero numbers everywhere), make no change, or only an obvious quality fix.
@@ -43,3 +43,5 @@ Only make changes the evidence supports. Write the reason down.
 - Append to data/changelog.md: date, the numbers that mattered (followers, average views per post this week vs last), what changed and why, or "no change" and why.
 - Commit and push (end the commit message with the attribution lines your system instructions give).
 - Send the user one push notification, 2-4 short lines: followers and today's best post, what you changed (or that nothing needed changing), and anything only they can do (for example replying to comments, or a manual task).
+
+- Question Reels (13:10) are judged on COMMENTS first (media_comments_count), then views. Read the comments on them (Windsor comments table: comment_text) to find what people want; you may turn a popular answer into the next guide topic.

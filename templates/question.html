@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Question Reel</title>
+<link rel="stylesheet" href="cinematic.css">
+<style>
+@font-face{font-family:"Anton";src:url("fonts/Anton-Regular.ttf")}
+@font-face{font-family:"Archivo Black";src:url("fonts/ArchivoBlack-Regular.ttf")}
+@font-face{font-family:"Montserrat";src:url("fonts/Montserrat-Italic-VF.ttf");font-style:italic;font-weight:100 900}
+@font-face{font-family:"Fira Sans";src:url("fonts/FiraSans-Regular.ttf");font-weight:400}
+@font-face{font-family:"Fira Sans";src:url("fonts/FiraSans-SemiBold.ttf");font-weight:600}
+:root{--hf:"Anton";--hw:400;--hs:normal}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--bg);font-family:"Fira Sans",sans-serif;color:#fff}
+.reel{position:relative;width:1080px;height:1920px;overflow:hidden}
+.bg{position:absolute;inset:0;transform-origin:50% 40%}
+.bg svg{width:100%;height:100%;display:block;filter:saturate(1.1) contrast(1.05)}
+.shade{position:absolute;inset:0;background:
+  linear-gradient(180deg,rgba(var(--bgrgb),.97) 0,rgba(var(--bgrgb),.9) 520px,rgba(var(--bgrgb),0) 760px,rgba(var(--bgrgb),0) 1180px,rgba(var(--bgrgb),.85) 1380px,rgba(var(--bgrgb),.97) 1920px)}
+.bar{position:absolute;top:0;left:0;height:8px;width:100%;background:linear-gradient(90deg,var(--a),var(--c));transform-origin:0 50%}
+.top{position:absolute;top:210px;left:70px;right:70px;text-align:center}
+.pill{display:inline-block;padding:14px 46px;border-radius:12px;background:linear-gradient(90deg,var(--a),var(--c));color:#0B0716;
+  font-family:"Archivo Black";font-size:40px;letter-spacing:18px;text-indent:18px;text-transform:uppercase}
+.q{margin-top:30px;font-family:var(--hf),"Anton";font-weight:var(--hw);font-style:var(--hs);font-size:100px;line-height:1.02;text-transform:uppercase;
+  text-shadow:0 6px 30px rgba(0,0,0,.65)}
+.q .hl{color:var(--b)}
+.sub{margin-top:22px;font-family:"Archivo Black";font-size:26px;letter-spacing:6px;color:var(--mist);text-transform:uppercase;white-space:nowrap}
+.sub i{display:inline-block;width:4px;height:34px;background:var(--a);margin:0 22px;vertical-align:-6px;font-style:normal}
+.opts{position:absolute;left:70px;right:150px;top:1240px;display:flex;flex-direction:column;gap:16px}
+.opt{display:flex;align-items:center;gap:24px;background:rgba(var(--bgrgb),.82);border:3px solid color-mix(in srgb,var(--a) 70%,transparent);
+  border-radius:var(--r);padding:12px 22px;backdrop-filter:blur(6px)}
+.opt .k{flex:0 0 auto;width:70px;height:70px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,var(--a),var(--c));
+  color:#0B0716;font-family:"Archivo Black";font-size:38px}
+.opt .t{font-family:var(--hf),"Anton";font-weight:var(--hw);font-style:var(--hs);font-size:52px;line-height:1.05;text-transform:uppercase}
+.cta{position:absolute;left:70px;right:150px;text-align:left;font-weight:600;font-size:46px;color:var(--b);text-shadow:0 3px 16px rgba(0,0,0,.7)}
+.handle{position:absolute;left:70px;font-weight:600;font-size:32px;color:var(--mist);opacity:.9}
+</style></head>
+<body><div class="reel">
+ <div class="bg" id="bg"></div><div class="shade"></div><div class="bar" id="bar"></div>
+ <div class="top" id="top"><div class="pill" id="pill">Question</div><div class="q" id="q"></div><div class="sub" id="sub"></div></div>
+ <div class="opts" id="opts"></div>
+ <div class="cta" id="cta"></div><div class="handle" id="handle"></div>
+</div>
+<script src="scenes.js"></script><script src="cinematic.js"></script><script src="themes.js"></script>
+<script>
+const $ = id => document.getElementById(id), ease = x => { x = Math.min(1, Math.max(0, x)); return 1 - Math.pow(1 - x, 3); };
+let D, T = 7, N = 0;
+window.setup = async function (d) {
+  D = d; const TH = window.applyTheme(d.theme || "vapor");
+  $("bg").innerHTML = d.svg || window.SCENES[d.scene || TH.scene || "city"]();
+  const sv = $("bg").querySelector("svg"); if (sv) sv.setAttribute("preserveAspectRatio", (sv.getAttribute("preserveAspectRatio") || "xMidYMid slice"));
+  const im = $("bg").querySelector("image.photo"); if (im) { const y = d.bg_y ?? 440; im.setAttribute("y", y); im.setAttribute("width", 1080); im.setAttribute("height", 1920); sv.setAttribute("viewBox", "0 0 1080 1920"); }
+  window.addCinematic($("bg"), {seed: 5, dust: 20});
+  $("pill").textContent = d.label || "Question";
+  // question with one highlighted phrase
+  const q = d.question, h = d.highlight || "", at = h ? q.toLowerCase().indexOf(h.toLowerCase()) : -1;
+  $("q").textContent = "";
+  if (at >= 0) { $("q").append(q.slice(0, at)); const s = document.createElement("span"); s.className = "hl"; s.textContent = q.slice(at, at + h.length); $("q").append(s, q.slice(at + h.length)); }
+  else $("q").textContent = q;
+  $("sub").innerHTML = ""; $("sub").append("GTA 6"); const bar = document.createElement("i"); $("sub").append(bar, d.sub || "Daily question");
+  N = d.options.length;
+  d.options.forEach((o, i) => { const r = document.createElement("div"); r.className = "opt";
+    r.innerHTML = '<div class="k"></div><div class="t"></div>'; r.querySelector(".k").textContent = "ABCD"[i]; r.querySelector(".t").textContent = o; $("opts").append(r); });
+  $("cta").textContent = d.cta || ("Comment " + "ABCD".slice(0, N).split("").join(", ").replace(/, ([A-D])$/, " or $1") + " 👇");
+  $("handle").textContent = d.handle || "@daily_gaming_news_fgh";
+  await document.fonts.ready;
+  let size = 100; $("q").style.fontSize = size + "px";
+  while ($("top").offsetHeight > 560 && size > 64) { size -= 6; $("q").style.fontSize = size + "px"; }
+  // options sit lower when there are fewer of them
+  const oh = $("opts").offsetHeight, top = Math.max($("top").offsetTop + $("top").offsetHeight + 60, 1620 - oh);
+  $("opts").style.top = top + "px";
+  $("cta").style.top = (top + oh + 30) + "px"; $("handle").style.top = (top + oh + 100) + "px";
+  window.BOTTOM = top + oh + 140;
+  T = d.duration || 7; return T;
+};
+window.frame = function (t) {
+  $("bar").style.transform = `scaleX(${t / T})`;
+  $("bg").style.transform = `scale(${1.02 + 0.07 * (t / T)})`;
+  const e1 = ease(t / 0.35); $("top").style.opacity = 0.35 + 0.65 * e1; $("top").style.transform = `translateY(${(1 - e1) * 30}px)`;
+  [...$("opts").children].forEach((c, i) => { const e = ease((t - 0.25 - i * 0.18) / 0.35);
+    c.style.opacity = 0.2 + 0.8 * e; c.style.transform = `translateX(${(1 - e) * (i % 2 ? 90 : -90)}px)`; });
+  const end = 0.25 + N * 0.18 + 0.3, pulse = t > end ? 1 + 0.05 * Math.sin((t - end) * 6) : 1;
+  $("cta").style.opacity = ease((t - end + 0.3) / 0.3); $("cta").style.transform = `scale(${pulse})`; $("cta").style.transformOrigin = "0 50%";
+};
+</script></body></html>
