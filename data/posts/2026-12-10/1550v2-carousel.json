@@ -1,0 +1,76 @@
+{
+ "label": "GTA 6 • Part 1",
+ "hook_top": "8",
+ "hook_hl": "FREE legendary guns",
+ "hook_bottom": "most GTA 6 players walk past",
+ "subtitle": "They stay in your loadout for good",
+ "theme": "military",
+ "bg_image": "data/screens/art-jason-and-lucia-lock-and-load.jpg",
+ "bg_focus": 50,
+ "cta": "Follow for Part 2",
+ "end_kicker": "Don't miss these",
+ "end_title": "Save this post",
+ "sources": [
+  "KeenGamer",
+  "Roonby",
+  "Of Zen and Computing"
+ ],
+ "items": [
+  {
+   "kicker": "Free sniper",
+   "title": "Gun Nut SMS-01",
+   "detail": "Beach house on Key Lento's southeast side. Take down the armed owner inside and open his weapon case. Works from Chapter 1.",
+   "bg_image": "data/screens/jason-duval-17.jpg",
+   "bg_focus": 55
+  },
+  {
+   "kicker": "Early sniper",
+   "title": "Cruel Huntsman's SM-69",
+   "detail": "Ruined hunting cabin in the Pelican Valley swamp. It's lying on the wooden boardwalk by the porch.",
+   "bg_image": "data/screens/grassrivers-01.jpg",
+   "bg_focus": 70
+  },
+  {
+   "kicker": "Silenced pistol",
+   "title": "Assassin Nipper .38",
+   "detail": "Derelict boat off the southeast tip of Permit Keys. Climb aboard and search below deck.",
+   "bg_image": "data/screens/lucia-caminos-13.jpg",
+   "bg_focus": 60
+  },
+  {
+   "kicker": "Code 0212",
+   "title": "Crabshack VF5",
+   "detail": "Research outpost in southwest Pelican Valley. Restore the power, solve the computer puzzle, then enter 0212 at the boathouse keypad.",
+   "bg_image": "data/screens/jason-and-lucia-15.jpg",
+   "bg_focus": 40
+  },
+  {
+   "kicker": "Secret bunker",
+   "title": "Cold War 556",
+   "detail": "Woods near Big Pine, North Mariana County. Follow the secret bunker trail, find the ground hatch and enter code 085355.",
+   "bg_image": "data/screens/jason-duval-05.jpg",
+   "bg_focus": 45
+  },
+  {
+   "kicker": "Underwater",
+   "title": "Drug Mule KZ-59",
+   "detail": "Sunken speedboat off the north coast of Riquezas Keys. Follow the floating packages and dive. Scuba gear needed.",
+   "bg_image": "data/screens/vice-city-12.jpg",
+   "bg_focus": 35
+  },
+  {
+   "kicker": "Hidden armory",
+   "title": "Conspiracist Type 9",
+   "detail": "Balsero trailer park: the antenna-covered trailer near Griffin Shooting Range has a hatch in the floor. The SMG is below.",
+   "bg_image": "data/screens/jason-and-lucia-02.jpg",
+   "bg_focus": 55
+  },
+  {
+   "kicker": "Heavy firepower",
+   "title": "Mercenary LMG 6",
+   "detail": "Yellow \"Scoop\" shipping container in the north cargo area of Port Vice City. Come in from the water and climb up.",
+   "bg_image": "data/screens/jason-duval-16.jpg",
+   "bg_focus": 40
+  }
+ ]
+}
