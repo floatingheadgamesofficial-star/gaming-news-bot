@@ -91,3 +91,4 @@
 - Quality: 19:40 Reel first frame and story readable, nothing overlaps, hook + all 10 items visible on frame 1, Part 3 / Follow for Part 4 shown. Carousel slide 2 clean. Last captions: sources and Rockstar credit present, "Follow for Part N+1" present. The grid's wider right margin (104 px) is intentional room for Instagram's Reel buttons; left as is.
 - Change: none. Under 5 posts since the strategy change and screenshots arrived; the existing series rule (prefer the series whose last part had the most views) already favours missables.
 - Watch next: first question Reel comments (13:10), carousel at 15:50 without a block, Rockstar screenshot Reels vs original art, followers after missables posts.
+- 2026-12-10 23:10: user asked for the page review twice a day: now 10:52 and 21:52 (max 1 change per review).

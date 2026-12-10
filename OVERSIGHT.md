@@ -10,7 +10,7 @@ The user asked Claude to oversee the page every day and make its own decisions w
 - Never use game screenshots, key art, logos or characters; never invent facts. Keep every rule in AUTOPOST.md section 0.
 - Keep the plan (2026-12-10 14:50, user: "decide on your own" after 0 follower growth): a GTA 6 GUIDE page. 4 GTA 6 guide posts a day (11:40, 15:50 carousel, 19:40, 21:50) plus the 13:10 slot: huge GTA 6 news, otherwise a QUESTION Reel for comments. No other games. Within it, improve series choice, topics, hooks, art and themes from the numbers.
 - Main success measure is now FOLLOWERS (followers_count day to day), then views per post. Track which series and parts bring views; if a series stays far below the others for 3 posts, pause it in data/series.json ("paused": true) and say why in data/changelog.md.
-- At most 2 changes per day, so each change's effect can be measured. Prefer 1. Don't undo a change before it has run at least 3 days unless it clearly broke something.
+- The review runs TWICE a day (user, 2026-12-10: "change that to daily 2 times"): 10:52 (morning: judge yesterday's full day plus the overnight numbers, before the first post) and 21:52 (night: judge today's posts). At most 1 change per review (so still at most 2 a day), so each change's effect can be measured; none is fine. Read data/changelog.md first and don't change the same thing the other review just changed. Don't undo a change before it has run at least 3 days unless it clearly broke something.
 - If the data is too thin to tell (fewer than ~5 new posts since the last change, or near-zero numbers everywhere), make no change, or only an obvious quality fix.
 
 ## 1. Load tools and repo
@@ -36,7 +36,7 @@ Then pick at most 2 changes, for example:
 - story selection rules in AUTOPOST.md section 3 (topics or franchises that do better);
 - headline, kicker or caption rules in AUTOPOST.md section 4 and the caption format (shorter hooks, a question to invite comments, better hashtags);
 - design: templates/reel.html (timing, size, motion), templates/post2.html, templates/scenes.js (new or better scenes). After any design change, render a test with newsbot.make_reel and newsbot.make_story and check it visually before committing;
-- news posting times: update_trigger on the scheduled tasks "Morning gaming news post" (once a day) and "Daily gaming news post" (four times a day). Keep the 7-a-day plan, keep at least ~1.5 hours between posts, and update the content plan in AUTOPOST.md and the "Post cross-check" times to match.
+- posting times: update_trigger on the scheduled tasks "GTA 6 guide Reels" (11:40, 19:40), "GTA 6 carousel + night Reel" (15:50, 21:50) and "GTA 6 news or question (13:10)". Keep the number of posts, keep at least ~1.5 hours between posts, and update the content plan in AUTOPOST.md and the "Post cross-check" times to match.
 Only make changes the evidence supports. Write the reason down.
 
 ## 5. Record and report
