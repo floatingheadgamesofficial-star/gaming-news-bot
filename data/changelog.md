@@ -53,3 +53,6 @@
 - New plan: 5 UTILITY posts (GTA 6 checklists with stakes: 10:40, 13:40, 15:40, 21:50 Reels + 17:50 carousel) and 2 NEWS posts (06:38, 19:40) done as news checklists (section N) instead of the old headline Reel.
 - Page renamed to @daily_gaming_news_fgh: handle updated in all makers; account id unchanged.
 - The review should judge this by views per post and skip rate, and keep GTA 6 utility as long as it wins.
+
+## 2026-12-10 (12:15)
+- User: news was being posted as a checklist (06:38 'Don't buy Astro Bot yet'), which looks like a hot topic. News slots are back to the news Reel (art + headline + summary + source). Headline now appears within the first half second (was ~1 s), summary at 1.3 s.

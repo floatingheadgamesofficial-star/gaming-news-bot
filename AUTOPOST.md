@@ -6,23 +6,21 @@ Runs 7 times a day, see the content plan.
 ## Content plan (7 posts a day, Singapore time; rebuilt 2026-12-09 23:30 from the data, the user gave full freedom to chase views)
 Data on day 1: "Don't start the GTA 6 finale yet" best-ending checklist Reel = 1,886 views, 23 saves, 55% skip in under 2 hours.
 News Reels = 7 to 48 views (64-100% skip). Tips Reel = 118. So most slots are now UTILITY checklists with stakes.
-- 06:38 NEWS (the single biggest gaming story, done as a news checklist, section N)
+- 06:38 NEWS (the single biggest gaming story, as a news Reel: sections 2 to 7)
 - 10:40 UTILITY checklist Reel (section H)
 - 13:40 UTILITY checklist Reel (section H)
 - 15:40 UTILITY checklist Reel (section H)
 - 17:50 UTILITY carousel (section H, H4c)
-- 19:40 NEWS (section N)
+- 19:40 NEWS (as a news Reel: sections 2 to 7)
 - 21:50 UTILITY checklist Reel (section H)
 UTILITY = section H: a GTA 6 topic most of the time (at least 4 of the 5 utility posts a day while GTA 6 is the biggest game), another huge game only when it is clearly trending.
 Every utility post needs STAKES in the hook (something you can miss, lose, waste or get stuck on): "Don't start X yet", "Do this before X", "N things you can miss forever", "Stop doing this in GTA 6", "N permanent unlocks to get first".
 Never repeat a topic from data/tips.json in the last 7 days; vary theme and animation (H4d).
 Work out your slot from the current Singapore time and record it as "slot" in data/posted.json.
 
-## N. News slot as a checklist Reel (replaces sections 4 to 6 for news; sections 1 to 3 and 7 still apply)
-N1. Pick the biggest gaming story of the last 24 hours (GTA 6, PlayStation, Xbox, Nintendo, Call of Duty, Fortnite, Minecraft, Pokemon and similar first). Read the source article; for rumors use a second source or say it's unconfirmed.
-N2. Write it as a checklist Reel json for newsbot/make_checklist_reel.py with stakes for the player: hook = what it means for them, as a short punchy claim or question (e.g. ["PlayStation", "discs are", "ending?"]), strip = "What you need to know", 3 to 5 items (each one fact in max ~6 words + detail), "warning" = "Not confirmed yet" for rumors, cta "Follow for daily gaming news", sources. Pick theme and anim per H4d. Optional custom art (4b).
-N3. Render: python3 -m newsbot.make_checklist_reel news.json data/posts/YYYY-MM-DD/HHMM-reel.mp4; check the first and last frames. Story image = the last frame (ffmpeg -sseof -0.5 ... -frames:v 1).
-N4. Commit, push, publish the Reel (create_video_post, share_to_feed true, thumb_offset 500) with a caption (hook, the facts, a question, "Source: ...", hashtags), then the story. Record in data/posted.json (type "news", slot, theme, anim, reel_media_id, story_media_id).
+## N. News format (user, 2026-12-10: "why are you posting checklist as news, it's hot topic")
+News slots are NEWS and must look like news: post.json + art.svg, then newsbot.make_post, newsbot.make_story and newsbot.make_reel (sections 4 to 6), headline as the hook.
+NEVER turn a news story into a checklist, a "Don't buy X yet" list or any hot topic format. Checklists, carousels and lists are only for the hot topic / utility slots (section H).
 
 ## H. Hot topic Reel (HOT TOPIC slots only)
 Always about video games (games, consoles, gaming platforms, gaming events, gaming charts); never a non-gaming topic, as the user asked. Not breaking news: the gaming topic people are talking about and searching for right now, turned into a list Reel people want to save and share. Any game or platform, not only GTA 6.

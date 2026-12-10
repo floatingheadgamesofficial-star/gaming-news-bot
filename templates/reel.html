@@ -20,20 +20,20 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:var(--bg);font-f
 .scan{position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(0,0,0,.16) 0 2px,transparent 2px 6px);pointer-events:none}
 /* Top: badge + brand, below the Reels top bar */
 .top{position:absolute;top:190px;left:64px;right:64px;display:flex;justify-content:space-between;align-items:center}
-.badge{display:flex;align-items:center;gap:14px;background:var(--a);color:var(--bg);font-weight:600;font-size:40px;padding:14px 30px 16px 26px;border-radius:999px;box-shadow:0 0 50px var(--a);animation:pop .5s cubic-bezier(.2,1.6,.4,1) .2s both}
+.badge{display:flex;align-items:center;gap:14px;background:var(--a);color:var(--bg);font-weight:600;font-size:40px;padding:14px 30px 16px 26px;border-radius:999px;box-shadow:0 0 50px var(--a);animation:pop .4s cubic-bezier(.2,1.6,.4,1) 0s both}
 .dot{width:18px;height:18px;border-radius:50%;background:var(--bg);animation:blink 1s steps(2) infinite}
 @keyframes blink{50%{opacity:0}}
 @keyframes pop{from{transform:scale(.4);opacity:0}to{transform:scale(1);opacity:1}}
-.brand{font-weight:600;font-size:32px;background:rgba(14,10,36,.6);padding:12px 22px;border-radius:999px;animation:fadeup .6s ease .4s both}
+.brand{font-weight:600;font-size:32px;background:rgba(14,10,36,.6);padding:12px 22px;border-radius:999px;animation:fadeup .4s ease .05s both}
 /* Text, kept above the Reels caption area at the bottom */
 .panel{position:absolute;left:64px;right:64px;top:1020px;display:flex;flex-direction:column;gap:22px}
-.kicker{font-weight:600;font-size:42px;color:var(--b);animation:fadeup .6s ease .6s both}
+.kicker{font-weight:600;font-size:42px;color:var(--b);animation:fadeup .4s ease .05s both}
 .headline{font-family:"Anton",Impact,sans-serif;font-size:124px;line-height:1.0;text-transform:uppercase}
 .w{display:inline-block;animation:rise .55s cubic-bezier(.2,.9,.3,1) both;white-space:pre}
 .w.hl{color:var(--a);text-shadow:0 0 30px var(--a)}
 @keyframes rise{from{transform:translateY(70px);opacity:0}to{transform:none;opacity:1}}
-.summary{font-size:40px;line-height:1.32;color:var(--mist);animation:fadeup .7s ease 2.4s both}
-.source{font-size:32px;color:var(--mist);animation:fadeup .6s ease 3s both}
+.summary{font-size:40px;line-height:1.32;color:var(--mist);animation:fadeup .6s ease 1.3s both}
+.source{font-size:32px;color:var(--mist);animation:fadeup .5s ease 1.8s both}
 .source b{color:#fff}
 @keyframes fadeup{from{transform:translateY(30px);opacity:0}to{transform:none;opacity:1}}
 .cta{position:absolute;left:64px;right:64px;top:1610px;display:flex;justify-content:center;animation:fadeup .6s cubic-bezier(.2,1.4,.4,1) 5.4s both}
@@ -66,7 +66,7 @@ window.renderReel = async function (d) {
     const span = document.createElement("span");
     span.className = "w" + (hl.includes(word.toLowerCase().replace(/[^a-z0-9']/g, "")) || hl.includes(word.toLowerCase()) ? " hl" : "");
     span.textContent = word + (i < all.length - 1 ? " " : "");
-    span.style.animationDelay = (0.9 + i * 0.09) + "s";
+    span.style.animationDelay = (0.1 + i * 0.05) + "s";
     h.appendChild(span);
   });
   await document.fonts.ready;
