@@ -59,3 +59,6 @@
 
 ## 2026-12-10 (12:25)
 - User called out that hot topics weren't backed by engagement data. Added section HE: every hot topic needs recorded evidence (own Windsor numbers first, FORMULAS.md, vidIQ if connected, dated public charts). Reddit is blocked and other accounts' IG/FB engagement isn't readable, so no claims about those.
+
+## 2026-12-10 (12:20)
+- User: don't use a connector. vidIQ removed from the evidence sources; no new connectors.
