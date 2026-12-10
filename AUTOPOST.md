@@ -75,6 +75,7 @@ Rockstar publishes these screenshots on its own site, and its fan policy (suppor
 - Non-commercial only: no paid promotions, sponsorships or affiliate links on posts that use these. If the page ever earns money, stop using screenshots and tell the user.
 - If Instagram removes a post or warns about copyright, stop using screenshots (log it in data/changelog.md), go back to original artwork and notify the user.
 - If data/screens/ is empty, use original artwork (section 4b) as before.
+- NEW FILES FROM THE USER: the user may upload screenshots straight to data/screens/ on GitHub (images or .zip). At the start of every run, if data/screens/ has a .zip, an image over 1 MB, or an image missing from index.json: unzip zips (then delete the .zip), convert each image to JPEG 1600px wide, quality 85 (ffmpeg -i in -vf scale=1600:-2 -q:v 3 out.jpg), name it <set>-NN.jpg, look at it with Read and add {"file", "set", "tags": [place, vehicle, weapon, character, activity, time of day, mood]} to data/screens/index.json, delete the original, commit "Process new screenshots" and push. Only Rockstar's official GTA 6 screenshots belong there: if a file looks like a leak, a fan edit or another game, move it out to data/screens/rejected/ and don't use it.
 
 ## 0. Safety rules (always)
 - Post only to the Instagram account `daily_gaming_news_fgh` (renamed from floating_game_head on 2026-12-09; Windsor account id 17841442134555638, the id is what matters). No other account, no comments, no deletes, no DMs.
