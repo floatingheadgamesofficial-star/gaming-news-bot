@@ -37,9 +37,10 @@ html,body{width:1080px;height:1350px;overflow:hidden;background:var(--bg);font-f
 </div>
 <script src="scenes.js"></script>
 <script src="cinematic.js"></script>
+<script src="themes.js"></script>
 <script>
 window.renderPost=async function(d){
- const s=document.documentElement.style;s.setProperty("--a",d.accent||"#FF3D7F");s.setProperty("--b",d.accent2||"#FFB13D");
+ const s=document.documentElement.style;if(d.theme){const T=window.applyTheme(d.theme);s.setProperty("--a",T.a);s.setProperty("--b",T.b);}else{s.setProperty("--a",d.accent||"#FF3D7F");s.setProperty("--b",d.accent2||"#FFB13D");}
  document.getElementById("scene").innerHTML=(d.svg || (window.SCENES[d.scene]||window.SCENES.stage)());
  const sc=document.getElementById("scene");sc.querySelectorAll(".cine").forEach(e=>e.remove());if(d.cinematic!==false)window.addCinematic(sc,{seed:7});
  for(const k of ["tag","brand","kicker","summary","source","handle"])document.getElementById(k).textContent=d[k]||"";

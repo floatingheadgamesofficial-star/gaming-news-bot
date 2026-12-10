@@ -68,3 +68,7 @@
 
 ## 2026-12-10 (12:30)
 - First vidIQ lookup (5 of 150 credits): all 20 top IG + TikTok gaming breakouts this month are GTA 6 secrets, free items, money spots, side missions, mechanics and choices (75K to 6.2M views). Saved to data/trends.md. Budget: 1 vidIQ lookup a day (21:50 run); everyone else reads data/trends.md.
+
+## 2026-12-10 (12:35)
+- User: 5 hot news + 2 hot topic daily. News at 06:38, 10:40, 13:40, 15:40, 19:40 (news Reels); hot topics at 17:50 (carousel) and 21:50 (checklist Reel). 'Hot news' must have evidence: trends.md, 3+ outlets, own numbers, mega franchise.
+- News Reels now rotate the 8 themes and show a scrolling LIVE ticker; the user allowed art-style changes.

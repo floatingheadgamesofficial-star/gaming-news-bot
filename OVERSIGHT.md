@@ -8,7 +8,7 @@ The user asked Claude to oversee the page every day and make its own decisions w
 - Never: delete posts, publish extra posts, comment, reply, DM, follow, like, or buy or fake engagement.
 - Never change payments or plans (Windsor, GitHub, Claude).
 - Never use game screenshots, key art, logos or characters; never invent facts. Keep every rule in AUTOPOST.md section 0.
-- Keep 7 posts a day between 06:00 and 23:00 Singapore time, with posts around 18:00 and 22:00 (the user asked for those). The user gave full freedom on the mix of NEWS and UTILITY slots: follow the numbers (views per post, skip rate, saves).
+- Keep the user's plan: 7 posts a day, 5 HOT NEWS + 2 HOT TOPIC (around 18:00 and 22:00), between 06:00 and 23:00 Singapore time. Don't change that mix. Within it, improve topic choice, hooks, art style and themes from the numbers.
 - At most 2 changes per day, so each change's effect can be measured. Prefer 1. Don't undo a change before it has run at least 3 days unless it clearly broke something.
 - If the data is too thin to tell (fewer than ~5 new posts since the last change, or near-zero numbers everywhere), make no change, or only an obvious quality fix.
 

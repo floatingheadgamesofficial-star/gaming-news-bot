@@ -19,7 +19,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:var(--bg);font-f
 .fade{position:absolute;left:0;right:0;top:780px;height:420px;background:linear-gradient(180deg,rgba(14,10,36,0),var(--bg) 90%)}
 .scan{position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(0,0,0,.16) 0 2px,transparent 2px 6px);pointer-events:none}
 /* Top: badge + brand, below the Reels top bar */
-.top{position:absolute;top:190px;left:64px;right:64px;display:flex;justify-content:space-between;align-items:center}
+.top{position:absolute;top:210px;left:64px;right:64px;display:flex;justify-content:space-between;align-items:center}
 .badge{display:flex;align-items:center;gap:14px;background:var(--a);color:var(--bg);font-weight:600;font-size:40px;padding:14px 30px 16px 26px;border-radius:999px;box-shadow:0 0 50px var(--a);animation:pop .4s cubic-bezier(.2,1.6,.4,1) 0s both}
 .dot{width:18px;height:18px;border-radius:50%;background:var(--bg);animation:blink 1s steps(2) infinite}
 @keyframes blink{50%{opacity:0}}
@@ -38,23 +38,30 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:var(--bg);font-f
 @keyframes fadeup{from{transform:translateY(30px);opacity:0}to{transform:none;opacity:1}}
 .cta{position:absolute;left:64px;right:64px;top:1610px;display:flex;justify-content:center;animation:fadeup .6s cubic-bezier(.2,1.4,.4,1) 5.4s both}
 .cta div{white-space:nowrap;background:linear-gradient(90deg,var(--a),var(--b));color:var(--bg);font-weight:600;font-size:40px;padding:22px 40px;border-radius:999px;box-shadow:0 0 50px var(--a)}
+.ticker{position:absolute;left:0;right:0;top:110px;height:58px;background:color-mix(in srgb,var(--a) 88%,black);overflow:hidden;display:flex;align-items:center;box-shadow:0 0 40px color-mix(in srgb,var(--a) 45%,transparent)}
+.ticker span{white-space:nowrap;font-family:"Anton";font-size:34px;letter-spacing:2px;color:var(--bg);animation:tick 9s linear both;padding-left:20px}
+@keyframes tick{from{transform:translateX(0)}to{transform:translateX(-1400px)}}
 .bar{position:absolute;left:0;top:0;height:10px;width:100%;background:linear-gradient(90deg,var(--a),var(--b));transform-origin:left;animation:grow 9s linear both}
 @keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 </style></head><body class="is-reel">
 <div class="reel">
  <div class="art" id="art"><div class="scene" id="scene"></div><div class="sweep"></div></div><div class="fade"></div>
  <div class="bar"></div>
+ <div class="ticker"><span id="tickertext"></span></div>
  <div class="top"><div class="badge"><span class="dot"></span><span id="tag"></span></div><div class="brand" id="brand"></div></div>
  <div class="panel" id="panel"><div class="kicker" id="kicker"></div><h1 class="headline" id="headline"></h1><p class="summary" id="summary"></p><div class="source">Source: <b id="source"></b></div></div>
  <div class="cta"><div id="cta"></div></div>
 </div>
 <script src="scenes.js"></script>
 <script src="cinematic.js"></script>
+<script src="themes.js"></script>
 <script>
 window.DURATION = 9;
 window.renderReel = async function (d) {
   const s = document.documentElement.style;
-  s.setProperty("--a", d.accent); s.setProperty("--b", d.accent2);
+  if (d.theme) { const T = window.applyTheme(d.theme); s.setProperty("--a", T.a); s.setProperty("--b", T.b); }
+  else { s.setProperty("--a", d.accent); s.setProperty("--b", d.accent2); }
+  const tk = document.getElementById("tickertext"); if (tk) { const one = `LIVE  •  ${(d.tag || "News").toUpperCase()}  •  ${d.source || ""}  •  DAILY GAMING NEWS  •  `; tk.textContent = one.repeat(6); }
   document.getElementById("scene").innerHTML = (d.svg || (window.SCENES[d.scene]||window.SCENES.stage)());
   if (d.cinematic !== false) window.addCinematic(document.getElementById("art"), {seed: 7});
   for (const k of ["tag", "brand", "kicker", "summary", "source"]) document.getElementById(k).textContent = d[k] || "";

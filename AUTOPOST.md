@@ -3,20 +3,24 @@
 Each run publishes ONE Reel and one story to Instagram (a news story or a tips Reel, see the content plan), @daily_gaming_news_fgh through the Windsor.ai connector.
 Runs 7 times a day, see the content plan.
 
-## Content plan (7 posts a day, Singapore time; rebuilt 2026-12-09 23:30 from the data, the user gave full freedom to chase views)
-Data on day 1: "Don't start the GTA 6 finale yet" best-ending checklist Reel = 1,886 views, 23 saves, 55% skip in under 2 hours.
-News Reels = 7 to 48 views (64-100% skip). Tips Reel = 118. So most slots are now UTILITY checklists with stakes.
-- 06:38 NEWS (the single biggest gaming story, as a news Reel: sections 2 to 7)
-- 10:40 UTILITY checklist Reel (section H)
-- 13:40 UTILITY checklist Reel (section H)
-- 15:40 UTILITY checklist Reel (section H)
-- 17:50 UTILITY carousel (section H, H4c)
-- 19:40 NEWS (as a news Reel: sections 2 to 7)
-- 21:50 UTILITY checklist Reel (section H)
-UTILITY = section H: a GTA 6 topic most of the time (at least 4 of the 5 utility posts a day while GTA 6 is the biggest game), another huge game only when it is clearly trending.
-Every utility post needs STAKES in the hook (something you can miss, lose, waste or get stuck on): "Don't start X yet", "Do this before X", "N things you can miss forever", "Stop doing this in GTA 6", "N permanent unlocks to get first".
-Never repeat a topic from data/tips.json in the last 7 days; vary theme and animation (H4d).
+## Content plan (user, 2026-12-10 12:21: "5 hot news and 2 hot topic daily"; Singapore time)
+- 06:38 HOT NEWS (news Reel)
+- 10:40 HOT NEWS (news Reel)
+- 13:40 HOT NEWS (news Reel)
+- 15:40 HOT NEWS (news Reel)
+- 17:50 HOT TOPIC (carousel, section H / H4c)
+- 19:40 HOT NEWS (news Reel)
+- 21:50 HOT TOPIC (checklist Reel, section H)
 Work out your slot from the current Singapore time and record it as "slot" in data/posted.json.
+
+### Picking HOT news (every news slot)
+"Hot" means proven interest, not just "a site published it" (user: "is Astro Bot a hot topic?"). Choose the story from the last 24 hours with the strongest evidence, and record it in data/posted.json as "evidence":
+1. data/trends.md: what gamers are watching right now (currently GTA 6 by far). A news story about a game or platform that is trending there wins.
+2. Coverage: how many major outlets (IGN, GameSpot, Eurogamer, PC Gamer, VGC, Polygon, Kotaku, The Verge...) reported it in the last 24 hours. Prefer stories covered by 3 or more.
+3. This page's own numbers: which news topics got views here (data/metrics.json).
+4. Size: mega franchises and platforms (GTA 6, PlayStation, Xbox, Nintendo, Call of Duty, Fortnite, Minecraft, Pokemon) over small games.
+Skip small or niche stories (a minor PS Plus catalog, a small indie update) unless the evidence above says otherwise. Never repeat a story already in data/posted.json.
+Pick a "theme" for each news post (neon, vapor, ice, inferno, toxic, gold, military, royal) different from the last 3 posts, and set it in post.json; the news Reel shows a scrolling LIVE news ticker.
 
 ## N. News format (user, 2026-12-10: "why are you posting checklist as news, it's hot topic")
 News slots are NEWS and must look like news: post.json + art.svg, then newsbot.make_post, newsbot.make_story and newsbot.make_reel (sections 4 to 6), headline as the hook.
