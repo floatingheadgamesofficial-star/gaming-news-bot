@@ -103,5 +103,195 @@
     "skip_rate": 0.788
    }
   ]
+ },
+ {
+  "date": "2026-12-10",
+  "taken_sgt": "21:55",
+  "followers": 2,
+  "media_count": 15,
+  "cache_age": null,
+  "note": "21:50 guide Reel not yet in Windsor at snapshot time",
+  "posts": [
+   {
+    "media_id": "18455646061120084",
+    "type": "IMAGE",
+    "timestamp": "2026-12-08T17:42:34+0000",
+    "views": 10,
+    "reach": 2,
+    "likes": 0,
+    "comments": 0,
+    "saves": 0,
+    "shares": 0,
+    "skip_rate": null
+   },
+   {
+    "media_id": "17878734072650077",
+    "type": "REELS",
+    "timestamp": "2026-12-09T14:41:32+0000",
+    "views": 16,
+    "reach": 16,
+    "likes": 0,
+    "comments": 0,
+    "saves": 0,
+    "shares": 0,
+    "skip_rate": 0.867
+   },
+   {
+    "media_id": "18214524076366520",
+    "type": "REELS",
+    "timestamp": "2026-12-09T14:28:26+0000",
+    "views": 130,
+    "reach": 116,
+    "likes": 3,
+    "comments": 0,
+    "saves": 0,
+    "shares": 1,
+    "skip_rate": 0.678
+   },
+   {
+    "media_id": "17972227683217606",
+    "type": "REELS",
+    "timestamp": "2026-12-09T12:15:02+0000",
+    "views": 2280,
+    "reach": 1362,
+    "likes": 15,
+    "comments": 0,
+    "saves": 29,
+    "shares": 3,
+    "skip_rate": 0.536
+   },
+   {
+    "media_id": "18120118406025164",
+    "type": "REELS",
+    "timestamp": "2026-12-09T11:50:13+0000",
+    "views": 48,
+    "reach": 42,
+    "likes": 1,
+    "comments": 0,
+    "saves": 0,
+    "shares": 0,
+    "skip_rate": 0.773
+   },
+   {
+    "media_id": "18177509008458087",
+    "type": "REELS",
+    "timestamp": "2026-12-09T09:58:20+0000",
+    "views": 36,
+    "reach": 30,
+    "likes": 2,
+    "comments": 0,
+    "saves": 0,
+    "shares": 0,
+    "skip_rate": 0.677
+   },
+   {
+    "media_id": "18130308565919986",
+    "type": "REELS",
+    "timestamp": "2026-12-09T07:03:24+0000",
+    "views": 120,
+    "reach": 103,
+    "likes": 1,
+    "comments": 0,
+    "saves": 1,
+    "shares": 1,
+    "skip_rate": 0.767
+   },
+   {
+    "media_id": "18199726537395543",
+    "type": "REELS",
+    "timestamp": "2026-12-09T06:49:52+0000",
+    "views": 59,
+    "reach": 54,
+    "likes": 0,
+    "comments": 0,
+    "saves": 0,
+    "shares": 0,
+    "skip_rate": 0.769
+   },
+   {
+    "media_id": "17887517562629149",
+    "type": "REELS",
+    "timestamp": "2026-12-09T03:50:13+0000",
+    "views": 16,
+    "reach": 14,
+    "likes": 0,
+    "comments": 0,
+    "saves": 0,
+    "shares": 0,
+    "skip_rate": 0.857
+   },
+   {
+    "media_id": "17911012902671547",
+    "type": "REELS",
+    "timestamp": "2026-12-09T00:22:10+0000",
+    "views": 48,
+    "reach": 41,
+    "likes": 1,
+    "comments": 0,
+    "saves": 0,
+    "shares": 0,
+    "skip_rate": 0.791
+   },
+   {
+    "media_id": "17975802393182946",
+    "type": "REELS",
+    "timestamp": "2026-12-10T11:43:31+0000",
+    "views": 192,
+    "reach": 127,
+    "likes": 0,
+    "comments": 0,
+    "saves": 5,
+    "shares": 0,
+    "skip_rate": 0.619
+   },
+   {
+    "media_id": "17912457105656467",
+    "type": "CAROUSEL_ALBUM",
+    "timestamp": "2026-12-10T07:28:16+0000",
+    "views": 6,
+    "reach": 2,
+    "likes": 1,
+    "comments": 0,
+    "saves": 0,
+    "shares": 0,
+    "skip_rate": null
+   },
+   {
+    "media_id": "18189736483423132",
+    "type": "REELS",
+    "timestamp": "2026-12-10T05:52:09+0000",
+    "views": 54,
+    "reach": 46,
+    "likes": 2,
+    "comments": 0,
+    "saves": 1,
+    "shares": 0,
+    "skip_rate": 0.72
+   },
+   {
+    "media_id": "17881107792651036",
+    "type": "REELS",
+    "timestamp": "2026-12-10T05:30:54+0000",
+    "views": 35,
+    "reach": 28,
+    "likes": 1,
+    "comments": 0,
+    "saves": 0,
+    "shares": 0,
+    "skip_rate": 0.75
+   },
+   {
+    "media_id": "18496866706110101",
+    "type": "REELS",
+    "timestamp": "2026-12-10T02:44:16+0000",
+    "views": 142,
+    "reach": 109,
+    "likes": 1,
+    "comments": 0,
+    "saves": 0,
+    "shares": 0,
+    "skip_rate": 0.676
+   }
+  ]
  }
 ]
