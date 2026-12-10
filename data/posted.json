@@ -210,5 +210,33 @@
   "headline": "8 FREE legendary guns most GTA 6 players walk past (fixed: a gun on every slide)",
   "carousel_media_id": "17912457105656467",
   "note": "the one kept; user deleted the duplicates at 18:30 (Windsor at 18:30 shows only this copy)"
+ },
+ {
+  "date": "2026-12-10",
+  "time": "19:50",
+  "slot": "19:40",
+  "type": "guide",
+  "series": "missables",
+  "part": 3,
+  "theme": "toxic",
+  "anim": "fill",
+  "bg_image": "data/screens/port-gellhorn-01.jpg",
+  "headline": "DON'T CHECK OUT YET: 10 GTA 6 Chapter 2 missables",
+  "topic": "Chapter 2 missables before Checking Out",
+  "file": "data/posts/2026-12-10/1940-reel.mp4",
+  "sources": [
+   "https://beebom.com/gta-6-chapter-2-missables-items/",
+   "https://www.ofzenandcomputing.com/gta-6-chapter-2-missables-and-items-to-get-before-it-ends/",
+   "https://gameriv.com/gta-6-all-points-of-no-return/",
+   "https://gurugamer.com/pc-console/gta-6-guide-missions-and-tasks-to-finish-before-each-point-of-no-return-27643"
+  ],
+  "evidence": [
+   "Windsor 2026-12-10 19:45: missables/finale checklist Reel 2,276 views, 29 saves, 53.6% skip (best on page); Chapter 1 missables 142 views; previous guide post was unlocks (carousel) so series switched",
+   "data/trends.md: 'Don't skip'/'Most players will finish GTA 6 without...' and chapter-choice hooks 0.9M-5.3M views",
+   "FORMULAS.md: sector7gaming 'Don't leave Chapter 3 yet' checklist 14.3K likes / 6.4K shares",
+   "Items kept only where Beebom and Of Zen agree (collectibles and necklace also GameRiv; $15K and manual save also GuruGamer)"
+  ],
+  "reel_media_id": "17975802393182946",
+  "story_media_id": "18122252396467913"
  }
 ]
