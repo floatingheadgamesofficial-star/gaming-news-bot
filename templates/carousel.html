@@ -65,7 +65,7 @@ window.renderSlide = async function (d, kind, i, total) {
   if (d.accent) root.setProperty("--a", d.accent); if (d.accent2) root.setProperty("--c", d.accent2);
   const sc = document.getElementById("scene");
   sc.innerHTML = d.svg || (window.SCENES[d.scene] || window.SCENES.stage)();
-  const v = VIEWS[i % VIEWS.length]; sc.style.setProperty("--z", v[0]); sc.style.setProperty("--ox", v[1]); sc.style.setProperty("--oy", v[2]);
+  const v = d.own_bg ? [1.0, "50%", "45%"] : VIEWS[i % VIEWS.length]; sc.style.setProperty("--z", v[0]); sc.style.setProperty("--ox", v[1]); sc.style.setProperty("--oy", v[2]);
   document.querySelectorAll(".cine").forEach(e => e.remove());
   window.addCinematic(document.getElementById("art"), {seed: 7 + i, dust: 30});
   document.getElementById("label").textContent = d.label || "";
