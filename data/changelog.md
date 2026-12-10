@@ -62,3 +62,6 @@
 
 ## 2026-12-10 (12:20)
 - User: don't use a connector. vidIQ removed from the evidence sources; no new connectors.
+
+## 2026-12-10 (12:20)
+- User: use vidIQ until the free 150 AI credits run out. Allowed in hot topic slots only, max 2 calls per run, free plan only, stop and log when credits are used up.
