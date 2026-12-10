@@ -129,6 +129,7 @@ window.setup = async function (d) {
   const TH = window.applyTheme(d.theme || "neon");
   if (d.accent) document.documentElement.style.setProperty("--a", d.accent);
   $("bgart").innerHTML = d.svg || window.SCENES[d.scene || TH.scene || "city"]();
+  if ($("bgart").querySelector("image.photo")) { $("bgart").style.opacity = 0.95; $("bgart").style.height = "1000px"; } // real screenshot: show it strongly
   window.addCinematic($("bgart"), {seed: 7, dust: 24});
   $("tag").textContent = d.tag; $("brand").textContent = d.brand || "GTA 6 Secrets & Tips";
   // hook: array of lines, the line index in hook_hl gets the accent colour

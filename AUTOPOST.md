@@ -68,6 +68,7 @@ All rules in section 0 still apply.
 ## V. Official Rockstar GTA 6 screenshots (user, 2026-12-10: "use these screenshots", rockstargames.com/VI/media/screenshots)
 Rockstar publishes these screenshots on its own site, and its fan policy (support.rockstargames.com, "Policy on posting copyrighted Rockstar Games material") does not object to fans using its materials for NON-COMMERCIAL, non-spoiling uses. Rules:
 - Use only the files in data/screens/ (listed in data/screens/index.json with their set and tags). Never fetch other images from the web, and never use leaked or pre-release material.
+- Never use an entry marked "avoid" in data/screens/index.json (suggestive or drug content that could get posts restricted on Instagram).
 - Pick the screenshot whose tags best fit the topic (place, vehicle, weapon, character, activity). Don't reuse one used in the last 10 posts (check "bg_image" in data/posted.json).
 - Set "bg_image": "data/screens/<file>.jpg" (and optionally "bg_focus" 0-100 to move the crop) in post.json, checklist.json or carousel.json, and remove "art". The templates crop it to fill, darken it under the text and keep the colour theme.
 - Don't alter what a screenshot shows (crop and darken only), don't present it as our own gameplay, and don't suggest Rockstar endorses the page. No spoilers: never use a screenshot for an ending or plot-twist topic in a way that reveals it.
