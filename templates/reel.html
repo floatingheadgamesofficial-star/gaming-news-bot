@@ -61,11 +61,11 @@ window.renderReel = async function (d) {
   const s = document.documentElement.style;
   if (d.theme) { const T = window.applyTheme(d.theme); s.setProperty("--a", T.a); s.setProperty("--b", T.b); }
   else { s.setProperty("--a", d.accent); s.setProperty("--b", d.accent2); }
-  const tk = document.getElementById("tickertext"); if (tk) { const one = `LIVE  •  ${(d.tag || "News").toUpperCase()}  •  ${d.source || ""}  •  DAILY GAMING NEWS  •  `; tk.textContent = one.repeat(6); }
+  const tk = document.getElementById("tickertext"); if (tk) { const one = `LIVE  •  ${(d.tag || "News").toUpperCase()}  •  ${d.source || ""}  •  ${(d.brand || "GTA 6 Secrets & Tips").toUpperCase()}  •  `; tk.textContent = one.repeat(6); }
   document.getElementById("scene").innerHTML = (d.svg || (window.SCENES[d.scene]||window.SCENES.stage)());
   if (d.cinematic !== false) window.addCinematic(document.getElementById("art"), {seed: 7});
   for (const k of ["tag", "brand", "kicker", "summary", "source"]) document.getElementById(k).textContent = d[k] || "";
-  document.getElementById("cta").textContent = "Follow for daily gaming news";
+  document.getElementById("cta").textContent = "Follow for GTA 6 news & secrets";
   // Headline: one span per word, highlighted words in accent colour, staggered rise
   const h = document.getElementById("headline");
   const hl = (d.highlight || "").toLowerCase().split(/\s+/).filter(Boolean);

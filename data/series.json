@@ -1,0 +1,10 @@
+{
+ "note": "GTA 6 guide series (AUTOPOST.md section S). next_part = the part number the next post in this series gets.",
+ "missables": {"name": "Don't miss these", "next_part": 3, "covered": ["Chapter 1: before Tourist Trap (2026-12-10)", "Chapter 3: before The Cartel Heist (2026-12-09)", "Finale: best ending checklist (2026-12-09, Anu's idea)"]},
+ "hidden_controls": {"name": "Hidden controls", "next_part": 2, "covered": ["8 shortcuts: road rage, flip off, engine running, hide in car, swap shoulder, radio, turn signals, rest (2026-12-09)"]},
+ "hidden_mechanics": {"name": "Mechanics the game never explains", "next_part": 1, "covered": []},
+ "money": {"name": "Legit money tips", "next_part": 1, "covered": ["Cancel the free GTA+ month before it renews (2026-12-09)"]},
+ "secrets": {"name": "Secrets and easter eggs", "next_part": 1, "covered": []},
+ "unlocks": {"name": "Permanent unlocks worth doing", "next_part": 1, "covered": []},
+ "first_things": {"name": "Do these first", "next_part": 1, "covered": []}
+}

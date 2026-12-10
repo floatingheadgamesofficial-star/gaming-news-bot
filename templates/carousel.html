@@ -80,7 +80,7 @@ window.renderSlide = async function (d, kind, i, total) {
   } else if (kind === "end") {
     el("kicker", d.end_kicker || "Don't lose this");
     el("title", d.end_title || "Save this post");
-    el("cta", "Follow for daily gaming tips & news");
+    el("cta", d.cta || "Follow for more GTA 6 secrets");
     el("src", "Sources: " + (d.sources || []).join(", "));
   } else {
     const it = d.items[i - 1], n = d.items.length;

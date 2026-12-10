@@ -130,7 +130,7 @@ window.setup = async function (d) {
   if (d.accent) document.documentElement.style.setProperty("--a", d.accent);
   $("bgart").innerHTML = d.svg || window.SCENES[d.scene || TH.scene || "city"]();
   window.addCinematic($("bgart"), {seed: 7, dust: 24});
-  $("tag").textContent = d.tag; $("brand").textContent = d.brand || "Daily Gaming News";
+  $("tag").textContent = d.tag; $("brand").textContent = d.brand || "GTA 6 Secrets & Tips";
   // hook: array of lines, the line index in hook_hl gets the accent colour
   const h = $("hook"); h.textContent = ""; h.className = "hook" + (d.hook_style === "slant" ? " slant" : "");
   d.hook.forEach((line, i) => { const isHl = i === (d.hook_hl ?? d.hook.length - 1);

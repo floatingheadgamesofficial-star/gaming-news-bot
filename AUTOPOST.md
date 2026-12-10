@@ -1,26 +1,32 @@
-# Autopost runbook (followed by the Claude scheduled task)
+# Autopost runbook (followed by the Claude scheduled tasks)
 
-Each run publishes ONE Reel and one story to Instagram (a news story or a tips Reel, see the content plan), @daily_gaming_news_fgh through the Windsor.ai connector.
-Runs 7 times a day, see the content plan.
+Each run publishes ONE post (Reel or carousel) and one story to Instagram, @daily_gaming_news_fgh (account 17841442134555638), through the Windsor.ai connector.
 
-## Content plan (user, 2026-12-10 12:21: "5 hot news and 2 hot topic daily"; Singapore time)
-- 06:38 HOT NEWS (news Reel)
-- 10:40 HOT NEWS (news Reel)
-- 13:40 HOT NEWS (news Reel)
-- 15:40 HOT NEWS (news Reel)
-- 17:50 HOT TOPIC (carousel, section H / H4c)
-- 19:40 HOT NEWS (news Reel)
-- 21:50 HOT TOPIC (checklist Reel, section H)
+## Content plan: GTA 6 GUIDE PAGE (since 2026-12-10 14:50; Singapore time)
+Why (user, 2026-12-10: "zero sub increase ... need to change strategies for gaming audience", then "decide on your own"): every GTA 6 guide beat every news Reel (best-ending checklist 2,271 views, missables 142, GTA+ tip 130, shortcuts 120; 11 news Reels 8-58 each), yet 0 follows. A viewer who liked a GTA 6 guide found a random-games news page and had no reason to follow. So EVERY post is now about GTA 6, built as numbered series with a reason to follow.
+- 11:40 GTA 6 GUIDE Reel (one-screen checklist, section H)
+- 13:10 GTA 6 BIG NEWS check (section BN): a news Reel ONLY if there is huge GTA 6 news; otherwise post nothing
+- 15:50 GTA 6 CAROUSEL (section H4c)
+- 19:40 GTA 6 GUIDE Reel (checklist or controls grid)
+- 21:50 GTA 6 GUIDE Reel (checklist or controls grid; the only run that may use vidIQ)
 Work out your slot from the current Singapore time and record it as "slot" in data/posted.json.
+No other games. No general gaming news. Brand text on posts: "GTA 6 Secrets & Tips" (the templates default to it).
 
-### Picking HOT news (every news slot)
-"Hot" means proven interest, not just "a site published it" (user: "is Astro Bot a hot topic?"). Choose the story from the last 24 hours with the strongest evidence, and record it in data/posted.json as "evidence":
-1. data/trends.md: what gamers are watching right now (currently GTA 6 by far). A news story about a game or platform that is trending there wins.
-2. Coverage: how many major outlets (IGN, GameSpot, Eurogamer, PC Gamer, VGC, Polygon, Kotaku, The Verge...) reported it in the last 24 hours. Prefer stories covered by 3 or more.
-3. This page's own numbers: which news topics got views here (data/metrics.json).
-4. Size: mega franchises and platforms (GTA 6, PlayStation, Xbox, Nintendo, Call of Duty, Fortnite, Minecraft, Pokemon) over small games.
-Skip small or niche stories (a minor PS Plus catalog, a small indie update) unless the evidence above says otherwise. Never repeat a story already in data/posted.json.
-Pick a "theme" for each news post (neon, vapor, ice, inferno, toxic, gold, military, royal) different from the last 3 posts, and set it in post.json; the news Reel shows a scrolling LIVE news ticker.
+### S. Series and the follow hook (every guide post)
+Followers come from people who want the NEXT post. Every guide belongs to a series in data/series.json:
+- Pick the series: never the same series as the previous guide post; prefer the series whose last part got the most views (data/metrics.json or Windsor); a series with nothing left to say is skipped.
+- Topic inside the series: something not in its "covered" list and not in data/tips.json from the last 14 days.
+- Part number = the series' "next_part". Show it: checklist "tag": "GTA 6 • Part N"; "cta": "Follow for Part N+1!"; carousel "label": "GTA 6 • Part N", "cta": "Follow for Part N+1"; caption first line ends with "(Part N)" and the caption has "Follow @daily_gaming_news_fgh for Part N+1 👆".
+- After posting: add the topic to the series' "covered", increase "next_part", record "series" and "part" in data/posted.json.
+Series: missables (what you lose forever before a point of no return, by chapter or mission), hidden_controls (button grids, section H4c grid style), hidden_mechanics (systems the game never explains), money (legit ways to earn or save cash, no glitches), secrets (easter eggs, hidden places and items), unlocks (permanent unlocks and upgrades worth doing), first_things (settings and things to do first).
+
+### First second
+54-86% of viewers swipe away in the first 3 seconds. The hook is 2 lines of max ~12 characters with a stake or warning ("DON'T START", "YOU MISSED", "FREE $250K"); every item is on screen from the first frame; thumb_offset 500. Never open with a calm or vague line.
+
+### BN. Big GTA 6 news (13:10 slot)
+Post only if, in the last 24 hours, there is huge GTA 6 news reported by 3 or more major outlets: an award result (e.g. Game of the Year at The Game Awards, which ends around 12:00 SGT on 2026-12-11: post the result and GTA 6's award count), a Rockstar announcement (trailer, DLC, online mode, PC version, release date), a major patch with new content, or official sales records. Use section N (news Reel), theme by mood, record "evidence". Never repeat a story already in data/posted.json.
+If there is no such news, publish nothing: add {"date", "time", "slot": "13:10", "type": "skipped", "reason": "no big GTA 6 news"} to data/posted.json, push, and stop. Rumors only when 3+ major outlets report them, labelled as unconfirmed.
+Pick a "theme" for each news post (neon, vapor, ice, inferno, toxic, gold, military, royal) different from the last 3 posts; the news Reel shows a scrolling LIVE ticker.
 
 ## N. News format (user, 2026-12-10: "why are you posting checklist as news, it's hot topic")
 News slots are NEWS and must look like news: post.json + art.svg, then newsbot.make_post, newsbot.make_story and newsbot.make_reel (sections 4 to 6), headline as the hook.
@@ -33,24 +39,24 @@ A topic is only "hot" if you can show numbers. Connectors: Windsor (this page's 
 3. data/trends.md (vidIQ Instagram + TikTok outlier data) and, in the 21:50 run only, one fresh vidIQ lookup.
 4. Public player and viewer numbers found through WebSearch (for example SteamDB charts for current players). Check the page's date; ignore stale copies.
 What is NOT available: Reddit is blocked for these runs, and other accounts' Instagram/Facebook engagement can't be read. Never claim numbers you didn't see.
-If nothing beats the GTA 6 checklist evidence from step 1, the topic is GTA 6. Never call a story "hot" just because news sites wrote about it.
+The game is always GTA 6; use this evidence to choose the series and topic. Never call a story "hot" just because news sites wrote about it.
 
-## H. Hot topic Reel (HOT TOPIC slots only)
-Always about video games (games, consoles, gaming platforms, gaming events, gaming charts); never a non-gaming topic, as the user asked. Not breaking news: the gaming topic people are talking about and searching for right now, turned into a list Reel people want to save and share. Any game or platform, not only GTA 6.
+## H. GTA 6 guide post (11:40, 15:50, 19:40, 21:50)
+GTA 6 only (since 2026-12-10, see the content plan and section S). Not breaking news: a GTA 6 guide people want to save and share, as part of a numbered series.
 H00. Read data/trends.md (real Instagram + TikTok breakout numbers) and FORMULAS.md first: viral posts the user collected, with numbers. Pick a topic and format that fit one of those formulas.
 H0. Goal is VIEWS (the user, 2026-12-09: "I just need views"). Before picking a topic, pull the last 14 days of the account's Reels with Windsor get_data (connector instagram, account 17841442134555638, fields timestamp, media_caption, media_product_type, media_views, media_reach, media_saved, media_shares, media_reel_skip_rate). Ignore Reels under 24 hours old. Note which topics and formats got the most views and the lowest skip rate, and prefer the same kind of topic and format this run (still a different topic from the last 7 days). Early data (2026-12-09): a GTA 6 controls/tips list Reel got ~3x the views of the best news Reel; skip rates were 70-79%, so the first 2 seconds of the intro need a strong, clear hook. Update (2026-12-09 review): the GTA 6 best-ending one-screen checklist (stakes: "Don't start the finale yet") got 1,886 views and 23 saves with a 54.7% skip rate, about 16x the shortcuts Reel and 60x+ the average news Reel; a no-stakes one-item-at-a-time list (TGA nominees) got only 21 views. Stakes + everything visible on the first frame is the pattern to repeat.
 H0b. Planned topic: if data/next-hot.json exists and its for_date and for_slot match this run, skip H1-H4: use its "checklist" as checklist.json (already verified with the user's approval; source_urls lists the pages), render it (H5) and publish (H6). In H7 record its topic and source_urls, then delete data/next-hot.json in the same commit. If for_date is in the past, delete the file and continue normally.
-H1. Find what's hot: search the web for this week's trending gaming topics (big launches, viral moments, charts, sales, free games, updates people are discussing). Pick the topic with the widest appeal that isn't in data/tips.json from the last 7 days.
+H1. Find the topic: pick the series (section S), then search the web for that kind of GTA 6 guide (e.g. "GTA 6 missables before <mission>", "GTA 6 hidden mechanics", "GTA 6 best money methods") and pick what players are searching for now, not in the series' "covered" list or data/tips.json from the last 14 days.
 H2. Good formats (pick the best fit): "X hidden tips/controls for <hot game>", "X things you missed in <trailer/update>", "Top X best-selling / most-played games this week" (from published charts or Steam player counts), "Free games you can claim this week" (Epic, PS Plus, Game Pass, Prime Gaming), "X biggest games releasing this month", "<game> vs <game>: the numbers", "X settings to change first in <game>", "X mistakes to avoid in <game>".
 H3. Facts only: read at least two reliable sources and include an item only if they agree (exact buttons, dates, prices, numbers). Rankings must come from published data (sales charts, player counts, review scores), never from opinion. If a list can't reach 5 solid items, pick a different topic.
 H4. Default format is the ONE-SCREEN CHECKLIST (the user, 2026-12-09: copy the style of viral "save this checklist" posts, e.g. @sector7gaming.official "Don't leave Chapter 3 yet - 12 things to do before moving on", 14.3K likes / 6.4K shares). Write checklist.json for newsbot/make_checklist_reel.py (see its docstring): 6 to 12 items, all visible at once. Hook = 2-3 short lines that trigger fear of missing out or curiosity ("Don't miss these", "Do this before Chapter 3", "Claim before Friday"); strip = "N things to ..."; optional warning line; cta "Save this checklist!". Items: "icon" one emoji, "title" max ~22 chars, "detail" max ~45 chars with the exact button, place, price or date. Topic must have STAKES (the user, 2026-12-09: "shortcut is not must do"; a viral post works because missing an item costs you something). Ranked: (1) missables before a point of no return (e.g. GTA 6 chapter cutoffs: Tourist Trap, Checking Out, The Cartel Heist, Sunset, Protective Custody) - say what is lost forever; (2) what decides the best ending / what to do before the finale; (3) free games or rewards with a deadline (claim before <date>); (4) things to do first that save money/time. Plain tips or shortcuts with nothing to lose are the last choice. Each item should say the payoff or the loss ($ amount, unique car/weapon, mission lost, ending affected). Pick the chapter/stage most players are at right now (recent release = early/mid chapters). Spoilers: name missions and rewards, never plot twists; add "(spoiler-light)" to the caption for ending topics. Copy the format only: no game logos, characters, key art or anyone else's images. Own words only. (The old one-item-at-a-time make_controls_reel.py is only a fallback.)
 H4c. FORMAT BY SLOT (the user, 2026-12-09: wants the style of viral "8 permanent unlocks in GTA 6" carousels, fully automatic):
-    - 17:50 slot = CAROUSEL. Same topic rules as H0-H3 (stakes, facts from 2+ sources). Write carousel.json for newsbot/make_carousel.py (see its docstring): cover hook with a number and stakes ("8 permanent unlocks in GTA 6 you should do"), 5 to 8 items, each with a short kicker (the reward or stake, e.g. "Max focus", "$250", "Lost forever"), a title and one or two sentences of detail with the exact place, action and payoff. Draw one original art.svg for the topic (section 4b rules); every slide shows a different crop of it. Render: python3 -m newsbot.make_carousel carousel.json data/posts/YYYY-MM-DD/HHMM-carousel/ and look at the cover, one item slide and the last slide. Story image: python3 -m newsbot.make_story data/posts/YYYY-MM-DD/HHMM-carousel/01.jpg data/posts/YYYY-MM-DD/HHMM-story.jpg.
+    - 15:50 slot = CAROUSEL. Same topic rules as H0-H3 (stakes, facts from 2+ sources). Write carousel.json for newsbot/make_carousel.py (see its docstring): cover hook with a number and stakes ("8 permanent unlocks in GTA 6 you should do"), 5 to 8 items, each with a short kicker (the reward or stake, e.g. "Max focus", "$250", "Lost forever"), a title and one or two sentences of detail with the exact place, action and payoff. Draw one original art.svg for the topic (section 4b rules); every slide shows a different crop of it. Render: python3 -m newsbot.make_carousel carousel.json data/posts/YYYY-MM-DD/HHMM-carousel/ and look at the cover, one item slide and the last slide. Story image: python3 -m newsbot.make_story data/posts/YYYY-MM-DD/HHMM-carousel/01.jpg data/posts/YYYY-MM-DD/HHMM-story.jpg.
       Publish with Windsor create_carousel_post: image_urls = the raw GitHub URLs of all slides in order, caption as in H6 (hook, items in short form, "Save this", a question, sources, hashtags). Then the story. Record "carousel_media_id" (and story_media_id) in data/posted.json.
-    - 21:50 slot = the one-screen checklist Reel (H4 to H6). For controls or how-to topics use the viral grid style from FORMULAS.md #1: "hook_style": "slant" with "hook_sub", 10 to 14 items with "buttons" glyphs, and a "bonus" row.
+    - 11:40, 19:40 and 21:50 slots = the one-screen checklist Reel (H4 to H6); the hidden_controls series always uses the grid style below. For controls or how-to topics use the viral grid style from FORMULAS.md #1: "hook_style": "slant" with "hook_sub", 10 to 14 items with "buttons" glyphs, and a "bonus" row.
 H4d. LOOK: VARY THE THEME AND ANIMATION (user feedback 2026-12-09: followers said every hot topic post had the same colours and animation).
     Set "theme" (checklist Reel and carousel) and "anim" (checklist Reel) in the json. Read the last 3 hot topic entries in data/posted.json and data/manual-posts.json ("theme", "anim") and never repeat a theme used in them; don't repeat the previous animation either.
-    Match the mood: crime / open world / GTA = neon or vapor; horror or war drama = inferno; sci-fi / space = ice; shooters / military = military; awards, charts, rankings, sales = gold or royal; free games, deals, deadlines = toxic; Nintendo / family / cozy = vapor or royal.
+    Match the mood (all GTA 6 now, so rotate by topic): missables / warnings = inferno; money = gold or toxic; secrets = royal or vapor; controls = neon or ice; weapons = military; anything else = neon or vapor; horror or war drama = inferno; sci-fi / space = ice; shooters / military = military; awards, charts, rankings, sales = gold or royal; free games, deals, deadlines = toxic; Nintendo / family / cozy = vapor or royal.
     Themes: neon, vapor, ice, inferno, toxic, gold, military, royal. Animations: tick, cascade, scan, stamp, fill, zoom.
     A custom "art" SVG (section 4b rules) as the background also helps each post look different. Record "theme" and "anim" in data/posted.json.
 H5. Render: python3 -m newsbot.make_checklist_reel checklist.json data/posts/YYYY-MM-DD/HHMM-reel.mp4 (it refuses layouts that are too tall: shorten text). Check 2 frames (0.1s and the last second) with ffmpeg and Read; every item must be readable on the first frame; fix cut-off text and render again.

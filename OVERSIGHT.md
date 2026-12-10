@@ -8,7 +8,8 @@ The user asked Claude to oversee the page every day and make its own decisions w
 - Never: delete posts, publish extra posts, comment, reply, DM, follow, like, or buy or fake engagement.
 - Never change payments or plans (Windsor, GitHub, Claude).
 - Never use game screenshots, key art, logos or characters; never invent facts. Keep every rule in AUTOPOST.md section 0.
-- Keep the user's plan: 7 posts a day, 5 HOT NEWS + 2 HOT TOPIC (around 18:00 and 22:00), between 06:00 and 23:00 Singapore time. Don't change that mix. Within it, improve topic choice, hooks, art style and themes from the numbers.
+- Keep the plan (2026-12-10 14:50, user: "decide on your own" after 0 follower growth): a GTA 6 GUIDE page. 4 GTA 6 guide posts a day (11:40, 15:50 carousel, 19:40, 21:50) plus the 13:10 big-GTA-6-news check that posts only for huge GTA 6 news. No other games. Within it, improve series choice, topics, hooks, art and themes from the numbers.
+- Main success measure is now FOLLOWERS (followers_count day to day), then views per post. Track which series and parts bring views; if a series stays far below the others for 3 posts, pause it in data/series.json ("paused": true) and say why in data/changelog.md.
 - At most 2 changes per day, so each change's effect can be measured. Prefer 1. Don't undo a change before it has run at least 3 days unless it clearly broke something.
 - If the data is too thin to tell (fewer than ~5 new posts since the last change, or near-zero numbers everywhere), make no change, or only an obvious quality fix.
 

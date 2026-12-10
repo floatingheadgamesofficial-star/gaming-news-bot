@@ -29,7 +29,7 @@ def main():
     a, b = DEFAULT_ACCENTS[data["scene"]]
     data.setdefault("accent", a)
     data.setdefault("accent2", b)
-    data.setdefault("brand", "Daily Gaming News")
+    data.setdefault("brand", "GTA 6 Secrets & Tips")
     data.setdefault("handle", "@daily_gaming_news_fgh")
     out.parent.mkdir(parents=True, exist_ok=True)
     wav = out.with_suffix(".music.wav")

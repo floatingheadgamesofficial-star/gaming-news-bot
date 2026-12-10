@@ -99,7 +99,7 @@ window.setup = async function (d) {
   document.documentElement.style.setProperty("--a", d.accent || "#FF3D7F");
   $("bgart").innerHTML = window.SCENES[d.scene || "city"]();
   window.addCinematic($("bgart"), {seed: 11, dust: 30});
-  $("tag").textContent = d.tag; $("brand").textContent = d.brand || "Daily Gaming News";
+  $("tag").textContent = d.tag; $("brand").textContent = d.brand || "GTA 6 Secrets & Tips";
   $("introTitle").innerHTML = ""; const t = document.createElement("span");
   $("introTitle").append(d.title_top + " "); t.textContent = d.title_hl; $("introTitle").append(t, " " + d.title_bottom);
   $("introSub").textContent = d.subtitle;
@@ -107,7 +107,7 @@ window.setup = async function (d) {
   if (d.outro) { d.outro.forEach((line, i) => { if (i) oT.append(document.createElement("br")); if (i === 1) { const s = document.createElement("span"); s.textContent = line; oT.append(s); } else oT.append(line); }); }
   else oT.innerHTML = "Save it.<br><span>Try it</span><br>tonight.";
   if (d.cta) $("cta").firstElementChild.textContent = d.cta;
-  $("outroSub").textContent = "Follow for daily gaming news and tips"; $("srcs").textContent = "Sources: " + d.sources.join(", ");
+  $("outroSub").textContent = "Follow for more GTA 6 secrets"; $("srcs").textContent = "Sources: " + d.sources.join(", ");
   await document.fonts.ready;
   window.DURATION = INTRO + d.items.length * PER + OUTRO;
   return window.DURATION;
