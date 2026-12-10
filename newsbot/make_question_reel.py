@@ -6,7 +6,7 @@ question.json:
   {"question": "Who's the better driver: Jason or Lucia?",   # max ~60 characters, ends with "?"
    "highlight": "Jason or Lucia",                            # optional phrase drawn in the accent colour
    "options": ["Jason", "Lucia"],                            # 2 to 4 short answers (max ~18 characters each), real names only
-   "theme": "vapor",                                         # neon | vapor | ice | inferno | toxic | gold | military | royal
+   "theme": "night",                                         # flat themes: night | crimson | ocean | sunset | violet | mint
    "bg_image": "data/screens/art-...-phone.jpg",             # AUTOPOST.md section V (9:16 "-phone" artwork fits best), + "bg_focus"
    "cta": "Comment A or B 👇",                               # optional, made from the options if left out
    "label": "Question", "sub": "Daily question", "music": "chill", "duration": 7}

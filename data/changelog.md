@@ -92,3 +92,4 @@
 - Change: none. Under 5 posts since the strategy change and screenshots arrived; the existing series rule (prefer the series whose last part had the most views) already favours missables.
 - Watch next: first question Reel comments (13:10), carousel at 15:50 without a block, Rockstar screenshot Reels vs original art, followers after missables posts.
 - 2026-12-10 23:10: user asked for the page review twice a day: now 10:52 and 21:52 (max 1 change per review).
+- 2026-12-10 23:20: user feedback "colours too bright, follow winning templates": added 6 FLAT themes (night, crimson, ocean, sunset, violet, mint) + templates/flat.css (dark base, white text, one accent, no glow) for checklist Reels, carousels and question Reels; AUTOPOST H4d now allows only flat themes.

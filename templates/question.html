@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><title>Question Reel</title>
 <link rel="stylesheet" href="cinematic.css">
+<link rel="stylesheet" href="flat.css">
 <style>
 @font-face{font-family:"Anton";src:url("fonts/Anton-Regular.ttf")}
 @font-face{font-family:"Archivo Black";src:url("fonts/ArchivoBlack-Regular.ttf")}
@@ -44,7 +45,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:var(--bg);font-f
 const $ = id => document.getElementById(id), ease = x => { x = Math.min(1, Math.max(0, x)); return 1 - Math.pow(1 - x, 3); };
 let D, T = 7, N = 0;
 window.setup = async function (d) {
-  D = d; const TH = window.applyTheme(d.theme || "vapor");
+  D = d; const TH = window.applyTheme(d.theme || "night");
   $("bg").innerHTML = d.svg || window.SCENES[d.scene || TH.scene || "city"]();
   const sv = $("bg").querySelector("svg"); if (sv) sv.setAttribute("preserveAspectRatio", (sv.getAttribute("preserveAspectRatio") || "xMidYMid slice"));
   const im = $("bg").querySelector("image.photo"); if (im) { const y = d.bg_y ?? 440; im.setAttribute("y", y); im.setAttribute("width", 1080); im.setAttribute("height", 1920); sv.setAttribute("viewBox", "0 0 1080 1920"); }

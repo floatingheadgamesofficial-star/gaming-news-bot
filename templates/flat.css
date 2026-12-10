@@ -1,0 +1,35 @@
+/* FLAT look (2026-12-10): applied when the theme has flat:true. Winning gaming pages (IGN, gta6.intel_, sector7gaming)
+   use a dark base, white text, one accent colour and the real game image; no neon glow. */
+.flat .bar{background:var(--a)}
+.flat .badge{background:var(--a);color:#0B0B0E;box-shadow:none}
+.flat .brand{background:rgba(0,0,0,.55)}
+.flat .hook{text-shadow:0 6px 24px rgba(0,0,0,.7)}
+.flat .hook span,.flat .hook.slant .hl.acc{color:var(--a);text-shadow:0 6px 24px rgba(0,0,0,.7)}
+.flat .hook.slant .hl,.flat .hook .sub{text-shadow:0 6px 24px rgba(0,0,0,.7)}
+.flat .strip{background:rgba(255,255,255,.07);box-shadow:none;border-left:12px solid var(--a);border-top:1px solid rgba(255,255,255,.10);border-bottom:1px solid rgba(255,255,255,.10)}
+.flat .strip .box{border-color:var(--a);color:var(--a)}
+.flat .strip .side{color:var(--mist)}
+.flat .cell{background:var(--cell);border:2px solid rgba(255,255,255,.10);box-shadow:none}
+.flat .cell .n{color:var(--a);text-shadow:none}
+.flat .cell .ic{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.10)}
+.flat .cell .ck{border-color:rgba(255,255,255,.35)}
+.flat .cell.done,.flat .cell.hot{border-color:rgba(255,255,255,.22);box-shadow:none}
+.flat .cell.done .ck{border-color:var(--a)}
+.flat .cell .fill{background:linear-gradient(90deg,rgba(255,255,255,.06),transparent)}
+.flat .btns .pill,.flat .btns .stick,.flat .btns .face{background:#1E1E24;border-color:#5A5A66}
+.flat .cell.hot .btns .g:not(.op):not(.x2){border-color:#FFFFFF;box-shadow:none}
+.flat .bonus{border:2px solid var(--a);box-shadow:none}
+.flat .scanbar{background:linear-gradient(90deg,transparent,rgba(255,255,255,.35),transparent);box-shadow:none}
+.flat .stamp{text-shadow:none}
+.flat .cta div{background:#FFFFFF;color:#0B0B0E;box-shadow:none}
+/* carousel */
+.flat .panel{background:linear-gradient(180deg,transparent 0,#121216 70px,#0B0B0E 100%)}
+.flat .cover .title span{color:var(--a);text-shadow:0 4px 0 rgba(0,0,0,.6),0 0 26px rgba(0,0,0,.8)}
+.flat .swipe{background:#FFFFFF;color:#0B0B0E;box-shadow:none}
+.flat .end .cta{background:#FFFFFF;color:#0B0B0E}
+/* question */
+.flat .pill{background:var(--a);color:#0B0B0E}
+.flat .opt{border:2px solid rgba(255,255,255,.14);background:rgba(11,11,14,.86)}
+.flat .opt .k{background:var(--a)}
+.flat .q .hl{color:var(--a)}
+.flat .cta{color:#FFFFFF}

@@ -35,7 +35,7 @@ Goal: COMMENTS (comments push a post to more people). It's a Reel, not an image 
 - Publish the Reel (create_video_post, share_to_feed true, thumb_offset 6000). Caption: the question with one emoji, the options as "A) ... B) ...", "Comment your letter 👇", "Follow @daily_gaming_news_fgh for daily GTA 6 secrets", the image credit, 5-7 hashtags. Then the story.
 - Record in data/posted.json: type "question", slot "13:10", theme, bg_image, reel_media_id, story_media_id; add the question to data/tips.json.
 
-Pick a "theme" for each news post (neon, vapor, ice, inferno, toxic, gold, military, royal) different from the last 3 posts; the news Reel shows a scrolling LIVE ticker.
+Pick a "theme" for each news post (flat themes only: night, crimson, ocean, sunset, violet, mint) different from the last 3 posts; the news Reel shows a scrolling LIVE ticker.
 
 ## N. News format (user, 2026-12-10: "why are you posting checklist as news, it's hot topic")
 News slots are NEWS and must look like news: post.json + art.svg, then newsbot.make_post, newsbot.make_story and newsbot.make_reel (sections 4 to 6), headline as the hook.
@@ -66,8 +66,9 @@ H4c. FORMAT BY SLOT (the user, 2026-12-09: wants the style of viral "8 permanent
     - 11:40, 19:40 and 21:50 slots = the one-screen checklist Reel (H4 to H6); the hidden_controls series always uses the grid style below. For controls or how-to topics use the viral grid style from FORMULAS.md #1: "hook_style": "slant" with "hook_sub", 10 to 14 items with "buttons" glyphs, and a "bonus" row.
 H4d. LOOK: VARY THE THEME AND ANIMATION (user feedback 2026-12-09: followers said every hot topic post had the same colours and animation).
     Set "theme" (checklist Reel and carousel) and "anim" (checklist Reel) in the json. Read the last 3 hot topic entries in data/posted.json and data/manual-posts.json ("theme", "anim") and never repeat a theme used in them; don't repeat the previous animation either.
-    Match the mood (all GTA 6 now, so rotate by topic): missables / warnings = inferno; money = gold or toxic; secrets = royal or vapor; controls = neon or ice; weapons = military; anything else = neon or vapor; horror or war drama = inferno; sci-fi / space = ice; shooters / military = military; awards, charts, rankings, sales = gold or royal; free games, deals, deadlines = toxic; Nintendo / family / cozy = vapor or royal.
-    Themes: neon, vapor, ice, inferno, toxic, gold, military, royal. Animations: tick, cascade, scan, stamp, fill, zoom.
+    FLAT THEMES ONLY (user, 2026-12-10 23:10: "colours too bright, follow winning templates"): night (yellow), crimson (red), ocean (blue), sunset (orange), violet (purple), mint (teal). They give the winning-page look: dark base, white text, ONE accent colour, the real game image, no neon glow. Never use the old bright themes (neon, vapor, ice, inferno, toxic, gold, military, royal) for new posts, and never add glow effects.
+    Match the mood (all GTA 6, so rotate by topic): missables / warnings = crimson; money = night or mint; secrets = violet; controls = ocean; weapons = sunset or crimson; questions and anything else = any flat theme not used in the last 3 posts; horror or war drama = inferno; sci-fi / space = ice; shooters / military = military; awards, charts, rankings, sales = gold or royal; free games, deals, deadlines = toxic; Nintendo / family / cozy = vapor or royal.
+    Themes: night, crimson, ocean, sunset, violet, mint (flat). Animations: tick, cascade, scan, stamp, fill, zoom.
     A custom "art" SVG (section 4b rules) as the background also helps each post look different. Record "theme" and "anim" in data/posted.json.
 H5. Render: python3 -m newsbot.make_checklist_reel checklist.json data/posts/YYYY-MM-DD/HHMM-reel.mp4 (it refuses layouts that are too tall: shorten text). Check 2 frames (0.1s and the last second) with ffmpeg and Read; every item must be readable on the first frame; fix cut-off text and render again.
     Story image: ffmpeg -sseof -0.5 -i HHMM-reel.mp4 -frames:v 1 -q:v 2 data/posts/YYYY-MM-DD/HHMM-story.jpg (all boxes ticked)

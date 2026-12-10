@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><title>Carousel slide</title>
 <link rel="stylesheet" href="cinematic.css">
+<link rel="stylesheet" href="flat.css">
 <style>
 @font-face{font-family:"Anton";src:url("fonts/Anton-Regular.ttf")}
 @font-face{font-family:"Archivo Black";src:url("fonts/ArchivoBlack-Regular.ttf")}
@@ -59,7 +60,7 @@ window.renderSlide = async function (d, kind, i, total) {
   const s = document.getElementById("slide"); s.className = "slide " + kind;
   const root = document.documentElement.style;
   if (d.theme) { const T = window.applyTheme(d.theme);
-    root.setProperty("--panel1", `color-mix(in srgb, ${T.a2} 55%, ${T.bg})`); root.setProperty("--panel2", T.bg);
+    root.setProperty("--panel1", T.flat ? "#121216" : `color-mix(in srgb, ${T.a2} 55%, ${T.bg})`); root.setProperty("--panel2", T.bg);
     root.setProperty("--mist", T.mist); if (!d.svg && !d.scene) d.scene = T.scene;
     if (T.hf !== "Anton") { document.querySelectorAll(".title").forEach(e => e.style.letterSpacing = "0"); } }
   if (d.accent) root.setProperty("--a", d.accent); if (d.accent2) root.setProperty("--c", d.accent2);
