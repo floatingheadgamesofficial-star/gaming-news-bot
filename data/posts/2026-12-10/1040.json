@@ -1,0 +1,73 @@
+{
+ "tag": "GTA 6 Guide",
+ "scene": "city",
+ "music": "tense",
+ "theme": "inferno",
+ "anim": "scan",
+ "hook": [
+  "Don't start",
+  "Tourist Trap"
+ ],
+ "hook_hl": 1,
+ "strip": "10 Chapter 1 missables",
+ "cta": "Save this checklist!",
+ "sources": [
+  "VGC",
+  "MetaForge",
+  "KeenGamer",
+  "GameRiv"
+ ],
+ "items": [
+  {
+   "icon": "💾",
+   "title": "Manual save first",
+   "detail": "Spare slot, before Recalibration"
+  },
+  {
+   "icon": "💰",
+   "title": "Bank $5,000 savings",
+   "detail": "BuckMe Family Savings is kept for good"
+  },
+  {
+   "icon": "🛒",
+   "title": "Spend the leftover",
+   "detail": "Cash outside savings doesn't carry over"
+  },
+  {
+   "icon": "🍹",
+   "title": "Shirley's Rum",
+   "detail": "Plus Steal the Scooter = her Penumbra"
+  },
+  {
+   "icon": "🔫",
+   "title": "Donnie's .38 revolver",
+   "detail": "Don Gone: check his car's trunk"
+  },
+  {
+   "icon": "📦",
+   "title": "Find the Lost Drugs",
+   "detail": "Sell to Donnie before Swamped"
+  },
+  {
+   "icon": "💐",
+   "title": "Lucia's errands",
+   "detail": "Do them all before Coming Home"
+  },
+  {
+   "icon": "🔨",
+   "title": "Fix Jason's house",
+   "detail": "Repairs boost Lucia, before Coming Home"
+  },
+  {
+   "icon": "📚",
+   "title": "House magazines",
+   "detail": "Grab them before you lose the house"
+  },
+  {
+   "icon": "🏍️",
+   "title": "Ultimate Ed. rides",
+   "detail": "Jason's UE vehicles are lost after Ch1"
+  }
+ ],
+ "strip_side": "Gone once Tourist Trap starts"
+}
