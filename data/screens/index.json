@@ -1387,5 +1387,570 @@
    "city lights",
    "panorama"
   ]
+ },
+ {
+  "file": "data/screens/art-ambrosia-postcard-phone.jpg",
+  "set": "artwork",
+  "kind": "official artwork (illustration)",
+  "shape": "9:16 phone",
+  "tags": [
+   "postcard",
+   "Ambrosia",
+   "sunset",
+   "factories",
+   "place name text"
+  ]
+ },
+ {
+  "file": "data/screens/art-ambrosia-postcard.jpg",
+  "set": "artwork",
+  "kind": "official artwork (illustration)",
+  "shape": "16:9",
+  "tags": [
+   "postcard",
+   "Ambrosia",
+   "sunset",
+   "factories",
+   "place name text"
+  ]
+ },
+ {
+  "file": "data/screens/art-boobie-ike-phone.jpg",
+  "set": "artwork",
+  "kind": "official artwork (illustration)",
+  "shape": "9:16 phone",
+  "tags": [
+   "illustration",
+   "nightclub boss",
+   "champagne",
+   "money",
+   "neon"
+  ]
+ },
+ {
+  "file": "data/screens/art-boobie-ike.jpg",
+  "set": "artwork",
+  "kind": "official artwork (illustration)",
+  "shape": "16:9",
+  "tags": [
+   "illustration",
+   "nightclub boss",
+   "champagne",
+   "money",
+   "neon"
+  ]
+ },
+ {
+  "file": "data/screens/art-brian-heder-phone.jpg",
+  "set": "artwork",
+  "kind": "official artwork (illustration)",
+  "shape": "9:16 phone",
+  "tags": [
+   "illustration",
+   "map table",
+   "planning",
+   "knife",
+   "beers",
+   "marina"
+  ]
+ },
+ {
+  "file": "data/screens/art-brian-heder.jpg",
+  "set": "artwork",
+  "kind": "official artwork (illustration)",
+  "shape": "16:9",
+  "tags": [
+   "illustration",
+   "map table",
+   "planning",
+   "knife",
+   "beers",
+   "marina"
+  ]
+ },
+ {
+  "file": "data/screens/art-cal-hampton-phone.jpg",
+  "set": "artwork",
+  "kind": "official artwork (illustration)",
+  "shape": "9:16 phone",
+  "tags": [
+   "illustration",
+   "boat",
+   "beer",
+   "chill",
+   "bridge"
+  ]
+ },
+ {
+  "file": "data/screens/art-cal-hampton.jpg",
+  "set": "artwork",
+  "kind": "official artwork (illustration)",
+  "shape": "16:9",
+  "tags": [
+   "illustration",
+   "boat",
+   "beer",
+   "chill",
+   "bridge"
+  ]
+ },
+ {
+  "file": "data/screens/art-cover-art-poster.jpg",
+  "set": "artwork",
+  "kind": "official artwork (illustration)",
+  "shape": "16:9",
+  "avoid": "official cover with the GTA logo / Rockstar R: looks like official branding",
+  "tags": []
+ },
+ {
+  "file": "data/screens/art-drequan-priest-phone.jpg",
+  "set": "artwork",
+  "kind": "official artwork (illustration)",
+  "shape": "9:16 phone",
+  "tags": [
+   "illustration",
+   "Jack of Hearts club",
+   "SUV",
+   "phone",
+   "music"
+  ]
+ },
+ {
+  "file": "data/screens/art-drequan-priest.jpg",
+  "set": "artwork",
+  "kind": "official artwork (illustration)",
+  "shape": "16:9",
+  "tags": [
+   "illustration",
+   "Jack of Hearts club",
+   "SUV",
+   "phone",
+   "music"
+  ]
+ },
+ {
+  "file": "data/screens/art-grassrivers-postcard-phone.jpg",
+  "set": "artwork",
+  "kind": "official artwork (illustration)",
+  "shape": "9:16 phone",
+  "tags": [
+   "postcard",
+   "Grassrivers",
+   "swamp",
+   "sunset",
+   "place name text"
+  ]
+ },
+ {
+  "file": "data/screens/art-grassrivers-postcard.jpg",
+  "set": "artwork",
+  "kind": "official artwork (illustration)",
+  "shape": "16:9",
+  "tags": [
+   "postcard",
+   "Grassrivers",
+   "swamp",
+   "sunset",
+   "place name text"
+  ]
+ },
+ {
+  "file": "data/screens/art-jason-and-lucia-01-phone.jpg",
+  "set": "artwork",
+  "kind": "official artwork (illustration)",
+  "shape": "9:16 phone",
+  "tags": [
+   "illustration",
+   "Jason",
+   "Lucia",
+   "muscle car",
+   "palm trees",
+   "pistol",
+   "duo"
+  ]
+ },
+ {
+  "file": "data/screens/art-jason-and-lucia-01.jpg",
+  "set": "artwork",
+  "kind": "official artwork (illustration)",
+  "shape": "16:9",
+  "tags": [
+   "illustration",
+   "Jason",
+   "Lucia",
+   "muscle car",
+   "palm trees",
+   "pistol",
+   "duo"
+  ]
+ },
+ {
+  "file": "data/screens/art-jason-and-lucia-02-phone.jpg",
+  "set": "artwork",
+  "kind": "official artwork (illustration)",
+  "shape": "9:16 phone",
+  "tags": [
+   "illustration",
+   "Jason",
+   "Lucia",
+   "pistols",
+   "dock",
+   "boat",
+   "action"
+  ]
+ },
+ {
+  "file": "data/screens/art-jason-and-lucia-02.jpg",
+  "set": "artwork",
+  "kind": "official artwork (illustration)",
+  "shape": "16:9",
+  "tags": [
+   "illustration",
+   "Jason",
+   "Lucia",
+   "pistols",
+   "dock",
+   "boat",
+   "action"
+  ]
+ },
+ {
+  "file": "data/screens/art-jason-and-lucia-beach-phone.jpg",
+  "set": "artwork",
+  "kind": "official artwork (illustration)",
+  "shape": "9:16 phone",
+  "tags": [
+   "illustration",
+   "Jason",
+   "Lucia",
+   "beach",
+   "sunset",
+   "pistol",
+   "couple"
+  ]
+ },
+ {
+  "file": "data/screens/art-jason-and-lucia-beach.jpg",
+  "set": "artwork",
+  "kind": "official artwork (illustration)",
+  "shape": "16:9",
+  "tags": [
+   "illustration",
+   "Jason",
+   "Lucia",
+   "beach",
+   "sunset",
+   "pistol",
+   "couple"
+  ]
+ },
+ {
+  "file": "data/screens/art-jason-and-lucia-lock-and-load-phone.jpg",
+  "set": "artwork",
+  "kind": "official artwork (illustration)",
+  "shape": "9:16 phone",
+  "tags": [
+   "illustration",
+   "Jason",
+   "Lucia",
+   "red car",
+   "pistols",
+   "duffel bag",
+   "getaway"
+  ]
+ },
+ {
+  "file": "data/screens/art-jason-and-lucia-lock-and-load.jpg",
+  "set": "artwork",
+  "kind": "official artwork (illustration)",
+  "shape": "16:9",
+  "tags": [
+   "illustration",
+   "Jason",
+   "Lucia",
+   "red car",
+   "pistols",
+   "duffel bag",
+   "getaway"
+  ]
+ },
+ {
+  "file": "data/screens/art-jason-and-lucia-motel-phone.jpg",
+  "set": "artwork",
+  "kind": "official artwork (illustration)",
+  "shape": "9:16 phone",
+  "tags": [
+   "illustration",
+   "Jason",
+   "Lucia",
+   "motel room",
+   "pistol",
+   "hideout"
+  ]
+ },
+ {
+  "file": "data/screens/art-jason-and-lucia-motel.jpg",
+  "set": "artwork",
+  "kind": "official artwork (illustration)",
+  "shape": "16:9",
+  "tags": [
+   "illustration",
+   "Jason",
+   "Lucia",
+   "motel room",
+   "pistol",
+   "hideout"
+  ]
+ },
+ {
+  "file": "data/screens/art-jason-and-lucia-robbery-phone.jpg",
+  "set": "artwork",
+  "kind": "official artwork (illustration)",
+  "shape": "9:16 phone",
+  "tags": [
+   "illustration",
+   "Jason",
+   "Lucia",
+   "robbery",
+   "bandanas",
+   "gas station",
+   "heist"
+  ]
+ },
+ {
+  "file": "data/screens/art-jason-and-lucia-robbery.jpg",
+  "set": "artwork",
+  "kind": "official artwork (illustration)",
+  "shape": "16:9",
+  "tags": [
+   "illustration",
+   "Jason",
+   "Lucia",
+   "robbery",
+   "bandanas",
+   "gas station",
+   "heist"
+  ]
+ },
+ {
+  "file": "data/screens/art-jason-and-lucia-rooftop-phone.jpg",
+  "set": "artwork",
+  "kind": "official artwork (illustration)",
+  "shape": "9:16 phone",
+  "tags": [
+   "illustration",
+   "Jason",
+   "Lucia",
+   "rooftop",
+   "shotgun",
+   "helicopter",
+   "city"
+  ]
+ },
+ {
+  "file": "data/screens/art-jason-and-lucia-rooftop.jpg",
+  "set": "artwork",
+  "kind": "official artwork (illustration)",
+  "shape": "16:9",
+  "tags": [
+   "illustration",
+   "Jason",
+   "Lucia",
+   "rooftop",
+   "shotgun",
+   "helicopter",
+   "city"
+  ]
+ },
+ {
+  "file": "data/screens/art-leonida-keys-postcard-phone.jpg",
+  "set": "artwork",
+  "kind": "official artwork (illustration)",
+  "shape": "9:16 phone",
+  "tags": [
+   "postcard",
+   "Leonida Keys",
+   "islands",
+   "aerial",
+   "place name text"
+  ]
+ },
+ {
+  "file": "data/screens/art-leonida-keys-postcard.jpg",
+  "set": "artwork",
+  "kind": "official artwork (illustration)",
+  "shape": "16:9",
+  "tags": [
+   "postcard",
+   "Leonida Keys",
+   "islands",
+   "aerial",
+   "place name text"
+  ]
+ },
+ {
+  "file": "data/screens/art-leonida-map-poster.jpg",
+  "set": "artwork",
+  "kind": "official artwork (illustration)",
+  "shape": "16:9",
+  "tags": [
+   "map",
+   "Leonida",
+   "whole state",
+   "locations",
+   "secrets"
+  ]
+ },
+ {
+  "file": "data/screens/art-mount-kalaga-national-park-postcard-phone.jpg",
+  "set": "artwork",
+  "kind": "official artwork (illustration)",
+  "shape": "9:16 phone",
+  "tags": [
+   "postcard",
+   "Mount Kalaga",
+   "forest",
+   "river",
+   "place name text"
+  ]
+ },
+ {
+  "file": "data/screens/art-mount-kalaga-national-park-postcard.jpg",
+  "set": "artwork",
+  "kind": "official artwork (illustration)",
+  "shape": "16:9",
+  "tags": [
+   "postcard",
+   "Mount Kalaga",
+   "forest",
+   "river",
+   "place name text"
+  ]
+ },
+ {
+  "file": "data/screens/art-official-cover-art-phone.jpg",
+  "set": "artwork",
+  "kind": "official artwork (illustration)",
+  "shape": "9:16 phone",
+  "avoid": "official cover with the GTA logo / Rockstar R: looks like official branding",
+  "tags": []
+ },
+ {
+  "file": "data/screens/art-official-cover-art.jpg",
+  "set": "artwork",
+  "kind": "official artwork (illustration)",
+  "shape": "16:9",
+  "avoid": "official cover with the GTA logo / Rockstar R: looks like official branding",
+  "tags": []
+ },
+ {
+  "file": "data/screens/art-port-gellhorn-postcard-phone.jpg",
+  "set": "artwork",
+  "kind": "official artwork (illustration)",
+  "shape": "9:16 phone",
+  "tags": [
+   "postcard",
+   "Port Gellhorn",
+   "night",
+   "town",
+   "place name text"
+  ]
+ },
+ {
+  "file": "data/screens/art-port-gellhorn-postcard.jpg",
+  "set": "artwork",
+  "kind": "official artwork (illustration)",
+  "shape": "16:9",
+  "tags": [
+   "postcard",
+   "Port Gellhorn",
+   "night",
+   "town",
+   "place name text"
+  ]
+ },
+ {
+  "file": "data/screens/art-raul-bautista-phone.jpg",
+  "set": "artwork",
+  "kind": "official artwork (illustration)",
+  "shape": "9:16 phone",
+  "tags": [
+   "illustration",
+   "white suit",
+   "gloves",
+   "money bag",
+   "mural"
+  ]
+ },
+ {
+  "file": "data/screens/art-raul-bautista.jpg",
+  "set": "artwork",
+  "kind": "official artwork (illustration)",
+  "shape": "16:9",
+  "tags": [
+   "illustration",
+   "white suit",
+   "gloves",
+   "money bag",
+   "mural"
+  ]
+ },
+ {
+  "file": "data/screens/art-real-dimez-phone.jpg",
+  "set": "artwork",
+  "kind": "official artwork (illustration)",
+  "shape": "9:16 phone",
+  "tags": [
+   "illustration",
+   "rap duo",
+   "Ocean Drive",
+   "hotel"
+  ]
+ },
+ {
+  "file": "data/screens/art-real-dimez.jpg",
+  "set": "artwork",
+  "kind": "official artwork (illustration)",
+  "shape": "16:9",
+  "tags": [
+   "illustration",
+   "rap duo",
+   "Ocean Drive",
+   "hotel"
+  ]
+ },
+ {
+  "file": "data/screens/art-the-album-cover-art.jpg",
+  "set": "artwork",
+  "kind": "official artwork (illustration)",
+  "shape": "16:9",
+  "avoid": "official cover with the GTA logo / Rockstar R: looks like official branding",
+  "tags": []
+ },
+ {
+  "file": "data/screens/art-vice-city-postcard-phone.jpg",
+  "set": "artwork",
+  "kind": "official artwork (illustration)",
+  "shape": "9:16 phone",
+  "tags": [
+   "postcard",
+   "Vice City",
+   "skyline",
+   "islands",
+   "place name text"
+  ]
+ },
+ {
+  "file": "data/screens/art-vice-city-postcard.jpg",
+  "set": "artwork",
+  "kind": "official artwork (illustration)",
+  "shape": "16:9",
+  "tags": [
+   "postcard",
+   "Vice City",
+   "skyline",
+   "islands",
+   "place name text"
+  ]
  }
 ]
