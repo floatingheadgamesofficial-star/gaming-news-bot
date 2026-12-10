@@ -1,0 +1,19 @@
+{"tag": "GTA 6 • Part 3", "music": "tense", "theme": "toxic", "anim": "fill",
+ "bg_image": "data/screens/port-gellhorn-01.jpg",
+ "hook": ["DON'T CHECK", "OUT YET"], "hook_hl": 1,
+ "strip": "10 Chapter 2 missables",
+ "strip_side": "Checking Out = no way back!",
+ "cta": "Follow for Part 4!",
+ "sources": ["Beebom", "Of Zen and Computing", "GameRiv", "GuruGamer"],
+ "items": [
+  {"icon": "💾", "title": "Manual save first", "detail": "Before Check Out McKittrick Farm (Kyle)"},
+  {"icon": "💰", "title": "Save $15,000", "detail": "Needed for Prepare for Vice City"},
+  {"icon": "🔫", "title": "Gutterball shotgun", "detail": "Moreland 850 on the motel bed"},
+  {"icon": "🚗", "title": "Wyman's Dominator", "detail": "Rev it while he adds racing fuel"},
+  {"icon": "💎", "title": "Pay Linda $900", "detail": "As Lucia, to get her necklace back"},
+  {"icon": "🎱", "title": "Win Delights pool", "detail": "After Afternoon Delight: side mission"},
+  {"icon": "🃏", "title": "3 motel cards", "detail": "Fridge, washing machine, office toilet"},
+  {"icon": "📖", "title": "2 motel magazines", "detail": "Reception desk + cafeteria counter"},
+  {"icon": "👕", "title": "Motel tasks", "detail": "Pick Up a Gun, New Look, How Do I Look?"},
+  {"icon": "⏳", "title": "Hourglass missions", "detail": "Timed jobs expire when you move on"}
+ ]}
