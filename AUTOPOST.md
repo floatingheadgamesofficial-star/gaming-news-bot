@@ -65,9 +65,20 @@ H6. Commit and push the Reel, story image and checklist.json (as HHMM.json). Pub
 H7. Record in data/posted.json (type "hot", slot, date, time, headline = the hook, topic, sources, reel_media_id, story_media_id) and add {date, game, topic} to data/tips.json. Commit and push.
 All rules in section 0 still apply.
 
+## V. Official Rockstar GTA 6 screenshots (user, 2026-12-10: "use these screenshots", rockstargames.com/VI/media/screenshots)
+Rockstar publishes these screenshots on its own site, and its fan policy (support.rockstargames.com, "Policy on posting copyrighted Rockstar Games material") does not object to fans using its materials for NON-COMMERCIAL, non-spoiling uses. Rules:
+- Use only the files in data/screens/ (listed in data/screens/index.json with their set and tags). Never fetch other images from the web, and never use leaked or pre-release material.
+- Pick the screenshot whose tags best fit the topic (place, vehicle, weapon, character, activity). Don't reuse one used in the last 10 posts (check "bg_image" in data/posted.json).
+- Set "bg_image": "data/screens/<file>.jpg" (and optionally "bg_focus" 0-100 to move the crop) in post.json, checklist.json or carousel.json, and remove "art". The templates crop it to fill, darken it under the text and keep the colour theme.
+- Don't alter what a screenshot shows (crop and darken only), don't present it as our own gameplay, and don't suggest Rockstar endorses the page. No spoilers: never use a screenshot for an ending or plot-twist topic in a way that reveals it.
+- Credit it: add "Screenshot: Rockstar Games" to the caption, after the sources.
+- Non-commercial only: no paid promotions, sponsorships or affiliate links on posts that use these. If the page ever earns money, stop using screenshots and tell the user.
+- If Instagram removes a post or warns about copyright, stop using screenshots (log it in data/changelog.md), go back to original artwork and notify the user.
+- If data/screens/ is empty, use original artwork (section 4b) as before.
+
 ## 0. Safety rules (always)
 - Post only to the Instagram account `daily_gaming_news_fgh` (renamed from floating_game_head on 2026-12-09; Windsor account id 17841442134555638, the id is what matters). No other account, no comments, no deletes, no DMs.
-- Original artwork only: use the scenes in templates/post2.html. Never add game screenshots, key art, logos or characters.
+- Visuals: an official Rockstar GTA 6 screenshot from data/screens/ (section V) when there are any, otherwise original artwork (section 4b). Never any other game image, key art, logo, fan art or anyone else's image.
 - Every fact on the post and in the caption must come from the source article you read in this run. Write in your own words; never copy sentences.
 - Unconfirmed reports get tag "Rumor" and the word "reportedly" or "unconfirmed".
 - Never post twice for the same slot: if data/posted.json already has an entry with today's date and this slot, stop without posting.

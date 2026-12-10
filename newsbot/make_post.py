@@ -28,7 +28,24 @@ SCENES = {"city", "space", "retro", "stage", "fantasy", "racing", "hardware", "a
 
 
 def load_custom_art(data, base):
-    """If post.json names an "art" SVG file, inline it as the scene (scripts and outside links removed)."""
+    """If post.json names an "art" SVG file, inline it as the scene (scripts and outside links removed).
+    If it names a "bg_image" (an official Rockstar GTA 6 screenshot from data/screens/, AUTOPOST.md section V),
+    that photo becomes the scene instead, cropped to fill; "bg_focus" (0-100, default 50) moves the crop left/right."""
+    img = data.get("bg_image")
+    if img:
+        import base64
+        path = Path(img) if Path(img).is_absolute() else (base / img)
+        if not path.exists():
+            path = ROOT / img
+        mime = "image/png" if path.suffix.lower() == ".png" else "image/jpeg"
+        b64 = base64.b64encode(path.read_bytes()).decode()
+        fx = max(0, min(100, int(data.get("bg_focus", 50))))
+        align = "xMinYMid" if fx < 34 else "xMaxYMid" if fx > 66 else "xMidYMid"
+        data["svg"] = ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 860" preserveAspectRatio="xMidYMid slice">'
+                       '<g class="far"></g><g class="mid">'
+                       f'<image class="photo" href="data:{mime};base64,{b64}" x="0" y="0" width="1080" height="860" preserveAspectRatio="{align} slice"/>'
+                       '</g><g class="near"></g></svg>')
+        return
     art = data.get("art")
     if not art:
         return

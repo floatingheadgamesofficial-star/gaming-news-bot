@@ -19,6 +19,9 @@ window.addCinematic = function (host, opts) {
     const dx = (rnd() * 80 - 40) + "px", dy = -(40 + rnd() * 140) + "px", o = 0.25 + rnd() * 0.6, blur = rnd() > 0.7 ? 2 : 0;
     dust += `<i style="left:${x}px;top:${y}px;width:${s}px;height:${s}px;opacity:${o};filter:blur(${blur}px);--dx:${dx};--dy:${dy};animation:drift ${7 + rnd() * 5}s linear both"></i>`;
   }
+  if (host.querySelector("image.photo")) { // a real screenshot: keep the colour grade, vignette and grain, skip fake light and dust
+    c.innerHTML = `<div class="grade"></div><div class="vig"></div><div class="grain"></div>`; host.appendChild(c); return;
+  }
   c.innerHTML = `<div class="bloom"></div><div class="glow"></div><div class="rays"></div><div class="haze"></div><div class="dust">${dust}</div><div class="grade"></div><div class="vig"></div><div class="grain"></div>`;
   host.appendChild(c);
 };
