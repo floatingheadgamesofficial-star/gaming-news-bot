@@ -273,8 +273,10 @@
   "time": "23:25",
   "slot": "manual-23:25",
   "type": "guide",
-  "status": "posting (user asked: make this content and post now)",
   "headline": "Build a GTA 6 clipping studio for free (20 open-source GitHub tools + Claude)",
-  "note": "user's reference: another page's 'I built a GTA 6 clipping studio with Claude' carousel. Made an honest version: no fake revenue/views, no real streamer's face, no logo; posted as a Reel (carousel reached 1 account)."
+  "note": "user's reference: another page's 'I built a GTA 6 clipping studio with Claude' carousel. Made an honest version: no fake revenue/views, no real streamer's face, no logo; posted as a Reel (carousel reached 1 account).",
+  "reel_media_id": "18133263013849863",
+  "story_media_id": "18008197265858105",
+  "theme": "explainer (black + pink, no glow)"
  }
 ]

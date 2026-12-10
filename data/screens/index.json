@@ -1497,10 +1497,16 @@
  {
   "file": "data/screens/art-cover-art-poster.jpg",
   "set": "artwork",
-  "kind": "official artwork (illustration)",
+  "kind": "official cover art (GTA VI logo / Rockstar R)",
   "shape": "16:9",
-  "avoid": "official cover with the GTA logo / Rockstar R: looks like official branding",
-  "tags": []
+  "tags": [
+   "cover art",
+   "GTA VI logo",
+   "Jason",
+   "Lucia",
+   "iconic"
+  ],
+  "logo": true
  },
  {
   "file": "data/screens/art-drequan-priest-phone.jpg",
@@ -1830,18 +1836,30 @@
  {
   "file": "data/screens/art-official-cover-art-phone.jpg",
   "set": "artwork",
-  "kind": "official artwork (illustration)",
+  "kind": "official cover art (GTA VI logo / Rockstar R)",
   "shape": "9:16 phone",
-  "avoid": "official cover with the GTA logo / Rockstar R: looks like official branding",
-  "tags": []
+  "tags": [
+   "cover art",
+   "GTA VI logo",
+   "Jason",
+   "Lucia",
+   "iconic"
+  ],
+  "logo": true
  },
  {
   "file": "data/screens/art-official-cover-art.jpg",
   "set": "artwork",
-  "kind": "official artwork (illustration)",
+  "kind": "official cover art (GTA VI logo / Rockstar R)",
   "shape": "16:9",
-  "avoid": "official cover with the GTA logo / Rockstar R: looks like official branding",
-  "tags": []
+  "tags": [
+   "cover art",
+   "GTA VI logo",
+   "Jason",
+   "Lucia",
+   "iconic"
+  ],
+  "logo": true
  },
  {
   "file": "data/screens/art-port-gellhorn-postcard-phone.jpg",
@@ -1922,10 +1940,14 @@
  {
   "file": "data/screens/art-the-album-cover-art.jpg",
   "set": "artwork",
-  "kind": "official artwork (illustration)",
+  "kind": "official cover art (GTA VI logo / Rockstar R)",
   "shape": "16:9",
-  "avoid": "official cover with the GTA logo / Rockstar R: looks like official branding",
-  "tags": []
+  "tags": [
+   "album cover",
+   "music",
+   "Rockstar logo"
+  ],
+  "logo": true
  },
  {
   "file": "data/screens/art-vice-city-postcard-phone.jpg",
@@ -1951,6 +1973,210 @@
    "skyline",
    "islands",
    "place name text"
+  ]
+ },
+ {
+  "file": "data/screens/art-jason-and-lucia-01-with-logos-portrait.jpg",
+  "set": "artwork",
+  "kind": "official artwork WITH the GTA VI logo",
+  "shape": "9:16 phone",
+  "logo": true,
+  "tags": [
+   "illustration",
+   "GTA VI logo",
+   "Jason",
+   "Lucia",
+   "muscle car",
+   "palm trees",
+   "pistol",
+   "duo"
+  ]
+ },
+ {
+  "file": "data/screens/art-jason-and-lucia-01-with-logos.jpg",
+  "set": "artwork",
+  "kind": "official artwork WITH the GTA VI logo",
+  "shape": "16:9",
+  "logo": true,
+  "tags": [
+   "illustration",
+   "GTA VI logo",
+   "Jason",
+   "Lucia",
+   "muscle car",
+   "palm trees",
+   "pistol",
+   "duo"
+  ]
+ },
+ {
+  "file": "data/screens/art-jason-and-lucia-02-with-logos-portrait.jpg",
+  "set": "artwork",
+  "kind": "official artwork WITH the GTA VI logo",
+  "shape": "9:16 phone",
+  "logo": true,
+  "tags": [
+   "illustration",
+   "GTA VI logo",
+   "Jason",
+   "Lucia",
+   "pistols",
+   "dock",
+   "boat",
+   "action"
+  ]
+ },
+ {
+  "file": "data/screens/art-jason-and-lucia-02-with-logos.jpg",
+  "set": "artwork",
+  "kind": "official artwork WITH the GTA VI logo",
+  "shape": "16:9",
+  "logo": true,
+  "tags": [
+   "illustration",
+   "GTA VI logo",
+   "Jason",
+   "Lucia",
+   "pistols",
+   "dock",
+   "boat",
+   "action"
+  ]
+ },
+ {
+  "file": "data/screens/art-jason-and-lucia-beach-with-logos-portrait.jpg",
+  "set": "artwork",
+  "kind": "official artwork WITH the GTA VI logo",
+  "shape": "9:16 phone",
+  "logo": true,
+  "tags": [
+   "illustration",
+   "GTA VI logo",
+   "Jason",
+   "Lucia",
+   "beach",
+   "sunset",
+   "pistol",
+   "couple"
+  ]
+ },
+ {
+  "file": "data/screens/art-jason-and-lucia-beach-with-logos.jpg",
+  "set": "artwork",
+  "kind": "official artwork WITH the GTA VI logo",
+  "shape": "16:9",
+  "logo": true,
+  "tags": [
+   "illustration",
+   "GTA VI logo",
+   "Jason",
+   "Lucia",
+   "beach",
+   "sunset",
+   "pistol",
+   "couple"
+  ]
+ },
+ {
+  "file": "data/screens/art-jason-and-lucia-lock-and-load-with-logos-portrait.jpg",
+  "set": "artwork",
+  "kind": "official artwork WITH the GTA VI logo",
+  "shape": "9:16 phone",
+  "logo": true,
+  "tags": [
+   "illustration",
+   "GTA VI logo",
+   "Jason",
+   "Lucia",
+   "red car",
+   "pistols",
+   "duffel bag",
+   "getaway"
+  ]
+ },
+ {
+  "file": "data/screens/art-jason-and-lucia-lock-and-load-with-logos.jpg",
+  "set": "artwork",
+  "kind": "official artwork WITH the GTA VI logo",
+  "shape": "16:9",
+  "logo": true,
+  "tags": [
+   "illustration",
+   "GTA VI logo",
+   "Jason",
+   "Lucia",
+   "red car",
+   "pistols",
+   "duffel bag",
+   "getaway"
+  ]
+ },
+ {
+  "file": "data/screens/art-jason-and-lucia-robbery-with-logo-portrait.jpg",
+  "set": "artwork",
+  "kind": "official artwork WITH the GTA VI logo",
+  "shape": "9:16 phone",
+  "logo": true,
+  "tags": [
+   "illustration",
+   "GTA VI logo",
+   "Jason",
+   "Lucia",
+   "robbery",
+   "bandanas",
+   "gas station",
+   "heist"
+  ]
+ },
+ {
+  "file": "data/screens/art-jason-and-lucia-robbery-with-logo.jpg",
+  "set": "artwork",
+  "kind": "official artwork WITH the GTA VI logo",
+  "shape": "16:9",
+  "logo": true,
+  "tags": [
+   "illustration",
+   "GTA VI logo",
+   "Jason",
+   "Lucia",
+   "robbery",
+   "bandanas",
+   "gas station",
+   "heist"
+  ]
+ },
+ {
+  "file": "data/screens/art-jason-and-lucia-rooftop-with-logos-portrait.jpg",
+  "set": "artwork",
+  "kind": "official artwork WITH the GTA VI logo",
+  "shape": "9:16 phone",
+  "logo": true,
+  "tags": [
+   "illustration",
+   "GTA VI logo",
+   "Jason",
+   "Lucia",
+   "rooftop",
+   "shotgun",
+   "helicopter",
+   "city"
+  ]
+ },
+ {
+  "file": "data/screens/art-jason-and-lucia-rooftop-with-logos.jpg",
+  "set": "artwork",
+  "kind": "official artwork WITH the GTA VI logo",
+  "shape": "16:9",
+  "logo": true,
+  "tags": [
+   "illustration",
+   "GTA VI logo",
+   "Jason",
+   "Lucia",
+   "rooftop",
+   "shotgun",
+   "helicopter",
+   "city"
   ]
  }
 ]
