@@ -65,3 +65,6 @@
 
 ## 2026-12-10 (12:20)
 - User: use vidIQ until the free 150 AI credits run out. Allowed in hot topic slots only, max 2 calls per run, free plan only, stop and log when credits are used up.
+
+## 2026-12-10 (12:30)
+- First vidIQ lookup (5 of 150 credits): all 20 top IG + TikTok gaming breakouts this month are GTA 6 secrets, free items, money spots, side missions, mechanics and choices (75K to 6.2M views). Saved to data/trends.md. Budget: 1 vidIQ lookup a day (21:50 run); everyone else reads data/trends.md.

@@ -1,0 +1,33 @@
+# Engagement evidence (vidIQ Instagram + TikTok outlier search)
+Every hot topic / utility run reads this first. vidIQ is limited (150 free credits a month, 5 per lookup), so most runs reuse these findings.
+Only ONE vidIQ lookup a day (the 21:50 run), and it appends a new dated block here.
+
+## 2026-12-10 (posts from 1-10 Dec, min 50K views, sorted by outlier score = views vs the creator's usual)
+Result: all 20 top breakout gaming posts (10 Instagram, 10 TikTok) were GTA 6. Zero news posts. Zero other games.
+
+| Theme | Example hooks (theirs, paraphrased) | Views (x creator's median) |
+|---|---|---|
+| Hidden encounter / "never ignore" | "Never ignore this furry in GTA 6" | 6.2M IG (637x) |
+| Secret side missions | "Don't skip these 3 secret side missions" / "Most players will finish GTA 6 without finding these" | 5.3M IG (248x), 924K TikTok (128x) |
+| Free rare item | "FREE legendary sniper in GTA 6" | 3.0M TikTok (586x) |
+| Mechanics / tips series | "Unexplained mechanics Pt. 3" (8 numbered tips, "save this") | 1.8M IG (189x) |
+| Which chapter to stay in | "STOP! You're in the wrong GTA 6 chapter" | 1.7M TikTok (151x) |
+| Focus mode / NPC tips | "GTA 6 focus mode tips" | 1.3M TikTok (1847x) |
+| "Only the smartest noticed" secrets | two hidden locations with items | 978K TikTok (96x) |
+| Free money + car | "$120,000 free loot and a custom Corvette at an abandoned house" | 683K TikTok (159x) |
+| Hidden safe with code | "Beached yacht hiding a $2,000,000 watch (safe code)" | 494K TikTok (132x) |
+| Mystery / easter egg | "Bronze door nobody has opened" | 361K TikTok (96x) |
+| Story choice | "Should you shoot Mattia or Giorgio?" | 252K TikTok (525x) |
+| Money locations | "4 secret legendary locations and $91,000" | 212K IG (63x) |
+| Hidden secrets & facts | "Hidden secrets and facts in GTA 6 Part 1" | 197K IG (78x) |
+| Secret area | "Step into the gap in this fountain: a hidden gallery" | 180K IG (119x) |
+| Hidden car features | "3 GTA 6 cars with hidden features nobody tells you" | 165K IG (33x) |
+| Secret car spots | "3 insane secret car spots" | 163K IG (67x) |
+| Free daily car | "Best daily car, free in a junkyard" | 112K IG (83x) |
+| Happy ending checklist | "6 things to check before the finale" | 75K IG (100x) (same idea as our 1,886-view Reel) |
+Skipped on purpose: "god mode / no cops glitch" (255K): exploits and cheats are against our rules.
+
+What wins: GTA 6 + a concrete reward (FREE item, $ amount, rare car) or a "don't miss this" secret, an exact place, and numbers in the hook.
+Hooks that work: "Never ignore...", "Don't skip...", "Most players will finish GTA 6 without...", "FREE ... in GTA 6", "$X just sitting at...", "Only the smartest noticed...", "STOP! You're doing X wrong", "Did you know...".
+They all use real gameplay footage + voiceover; we can't. Our legal equivalent: the one-screen checklist / carousel with exact place + action + reward, big numbers in the hook.
+Facts: these videos are NOT sources. Every item we post still needs 2 reliable written guides that agree (some viral claims are wrong or fake).
