@@ -80,3 +80,4 @@
 - 2026-12-10 15:35: posted the 15:50 carousel early at the user's request: GTA 6 Part 1 (unlocks) '8 FREE legendary guns', each slide its own Rockstar screenshot. Carousels now support a per-slide bg_image.
 - 2026-12-10 15:45: user idea (IGN question post): new QUESTION Reel format (templates/question.html, newsbot/make_question_reel.py) for comments; posts at 13:10 when there is no big GTA 6 news (section Q).
 - 2026-12-10 16:05: Instagram blocks publishing through Windsor ("Application request limit reached ... we restrict certain activity") at 15:28 and 16:04. Not retrying in a loop; one retry ~17:30. Scheduled runs that hit it notify the user.
+- 2026-12-10 17:31: third attempt also blocked ("Application request limit reached"). Stopped retrying; the fixed gun carousel goes up in tomorrow's 15:50 slot (data/next-carousel.json, AUTOPOST H0c).

@@ -193,6 +193,6 @@
   "story_media_id": "18128753935899175",
   "note": "posted manually at the user's request, before the scheduled 15:50 run",
   "deleted_by_user": "2026-12-10 15:27 (slides showed places, not guns); fixed version 1550v2-carousel to repost",
-  "repost_status": "pending: Instagram \"Application request limit reached\" at 15:28 and 16:04; next single retry ~17:30"
+  "repost_status": "blocked by Instagram at 15:28, 16:04 and 17:30; moved to 2026-12-11 15:50 via data/next-carousel.json"
  }
 ]
