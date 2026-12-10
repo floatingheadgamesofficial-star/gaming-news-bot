@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Explainer slide</title>
+<style>
+@font-face{font-family:"Montserrat";src:url("fonts/Montserrat-Italic-VF.ttf");font-style:italic;font-weight:100 900}
+@font-face{font-family:"Anton";src:url("fonts/Anton-Regular.ttf")}
+@font-face{font-family:"Fira Sans";src:url("fonts/FiraSans-Regular.ttf");font-weight:400}
+@font-face{font-family:"Fira Sans";src:url("fonts/FiraSans-SemiBold.ttf");font-weight:600}
+:root{--pk:#FF3E8A;--bg:#0B0B0E;--card:#141418;--line:#2A2A33;--mist:#B9B9C3}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1350px;overflow:hidden;background:var(--bg);color:#fff;font-family:"Fira Sans",sans-serif}
+.s{position:relative;width:1080px;height:1350px;padding:70px 56px 60px;display:flex;flex-direction:column}
+.lab{font-family:"Fira Sans";font-weight:600;font-size:26px;letter-spacing:6px;color:var(--mist);text-transform:uppercase;text-align:center}
+.lab b{color:var(--pk)}
+.h1{margin-top:18px;font-family:"Montserrat";font-style:italic;font-weight:900;font-size:92px;line-height:.98;text-transform:uppercase;text-align:center;letter-spacing:-1px}
+.h1 .pk{color:var(--pk)}
+.swoosh{display:block;margin:14px auto 0;width:560px;height:26px}
+.sub{margin-top:16px;text-align:center;font-weight:600;font-size:34px;color:#E8E8EE;line-height:1.25}
+.win{margin-top:34px;border:2px solid var(--line);border-radius:28px;background:#101014;overflow:hidden}
+.bar{display:flex;align-items:center;gap:12px;padding:16px 22px;border-bottom:2px solid var(--line)}
+.dot{width:16px;height:16px;border-radius:50%}
+.bar .t{margin-left:14px;font-weight:600;font-size:30px}
+.bar .r{margin-left:auto;font-weight:600;font-size:24px;color:var(--mist)}
+.player{position:relative;margin:20px;border-radius:16px;overflow:hidden;height:380px;background:#000}
+.player img{width:100%;height:100%;object-fit:cover;display:block}
+.tag{position:absolute;top:14px;left:14px;background:rgba(0,0,0,.7);border-radius:10px;padding:6px 14px;font-weight:600;font-size:22px}
+.tag.pk{background:var(--pk);color:#0B0B0E}
+.tl{margin:0 20px 22px;display:flex;flex-direction:column;gap:10px}
+.track{display:flex;gap:8px;height:64px}
+.track div{flex:1;border-radius:10px;background-size:cover;background-position:center;border:2px solid var(--line)}
+.caps{display:flex;gap:8px;height:24px}
+.caps i{display:block;border-radius:8px;background:#6D4AE0}
+.wave{height:46px;display:flex;align-items:center;gap:3px}
+.wave i{display:block;width:6px;border-radius:3px;background:var(--pk)}
+.cards{margin-top:30px;display:grid;gap:18px}
+.cards.c2{grid-template-columns:1fr 1fr}
+.card{border:2px solid var(--line);background:var(--card);border-radius:22px;padding:22px 24px}
+.card .n{font-family:"Anton";font-size:44px;line-height:1;color:#fff}
+.card .n span{color:var(--pk)}
+.card .d{margin-top:8px;font-size:27px;line-height:1.25;color:#D9D9E0}
+.note{margin-top:22px;border-left:10px solid var(--pk);background:#141418;border-radius:12px;padding:16px 22px;font-size:27px;font-weight:600;line-height:1.3}
+.list{margin-top:26px;display:grid;grid-template-columns:1fr 1fr;gap:10px 22px}
+.row{display:flex;gap:14px;align-items:baseline;border-bottom:1px solid var(--line);padding:8px 0}
+.row .k{font-family:"Anton";font-size:34px;min-width:44px;color:var(--pk)}
+.row .nm{font-weight:600;font-size:29px;white-space:nowrap}
+.row .ds{font-size:22px;color:var(--mist);margin-left:auto;text-align:right}
+.flow{margin-top:34px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px}
+.flow .card{text-align:center;padding:22px 14px}
+.flow .card .n{font-size:40px}
+.cta{margin-top:30px;text-align:center}
+.cta .b{display:inline-block;background:#fff;color:#0B0B0E;font-family:"Anton";font-size:52px;text-transform:uppercase;border-radius:999px;padding:14px 52px 18px}
+.cta .q{margin-top:22px;font-size:34px;font-weight:600}
+.foot{margin-top:auto;display:flex;justify-content:space-between;font-size:24px;color:var(--mist);font-weight:600}
+.split{margin-top:30px;display:flex;align-items:center;gap:26px}
+.split .wide{flex:1.75;height:420px;border-radius:18px;overflow:hidden;border:2px solid var(--line);position:relative}
+.split .tall{flex:none;width:236px;height:420px;border-radius:18px;overflow:hidden;border:4px solid var(--pk);position:relative}
+.split img{width:100%;height:100%;object-fit:cover;display:block}
+.split .arrow{font-family:"Anton";font-size:80px;color:var(--pk)}
+.box{position:absolute;border:4px solid var(--pk);border-radius:8px}
+.capover{position:absolute;left:10px;right:10px;bottom:70px;text-align:center;font-family:"Montserrat";font-style:italic;font-weight:900;font-size:40px;line-height:1;text-transform:uppercase;text-shadow:0 4px 10px rgba(0,0,0,.8)}
+.capover span{color:var(--pk)}
+</style></head>
+<body><div class="s" id="s"></div>
+<script>
+const S = document.getElementById("s");
+const sw = '<svg class="swoosh" viewBox="0 0 560 26"><path d="M8 18 C 140 4, 380 2, 552 12" stroke="#FF3E8A" stroke-width="12" fill="none" stroke-linecap="round"/></svg>';
+function head(lab, h, sub) { return `<div class="lab">${lab}</div><div class="h1">${h}</div>${sw}` + (sub ? `<div class="sub">${sub}</div>` : ""); }
+function cards(items, cls) { return `<div class="cards ${cls||""}">` + items.map(([n, d]) => `<div class="card"><div class="n">${n}</div><div class="d">${d}</div></div>`).join("") + `</div>`; }
+function wave(n, hi) { let s = '<div class="wave">'; for (let i = 0; i < n; i++) { const h = 8 + Math.abs(Math.sin(i * 0.9) * 30) + (i * 7 % 11); s += `<i style="height:${h}px;opacity:${hi && hi.some(([a,b]) => i>=a && i<=b) ? 1 : .35}"></i>`; } return s + '</div>'; }
+function foot(i, n) { return `<div class="foot"><span>@daily_gaming_news_fgh</span><span>Screenshots: Rockstar Games • ${i}/${n}</span></div>`; }
+window.render = async function (d) {
+  const i = d.i, n = d.n, im = d.img;
+  const win = (title, body) => `<div class="win"><div class="bar"><span class="dot" style="background:#FF5F57"></span><span class="dot" style="background:#FEBC2E"></span><span class="dot" style="background:#28C840"></span><span class="t">${title}</span><span class="r">built with Claude + GitHub</span></div>${body}</div>`;
+  let h = "";
+  if (d.kind === "cover") {
+    h = head("GTA 6 • <b>Creator guide</b>", 'Build a GTA 6<br>clipping studio<br><span class="pk">for free.</span>', "20 open-source GitHub tools + Claude to glue them together")
+      + win("GTA 6 Clip Studio", `<div class="player"><img src="${im[0]}"><div class="tag">16:9 footage</div></div>
+        <div class="tl"><div class="track"><div style="background-image:url(${im[1]})"></div><div style="background-image:url(${im[2]})"></div><div style="background-image:url(${im[3]})"></div><div style="background-image:url(${im[4]})"></div></div>
+        <div class="caps"><i style="width:22%;margin-left:6%"></i><i style="width:26%;margin-left:8%"></i><i style="width:18%;margin-left:10%"></i></div>${wave(120)}</div>`);
+  } else if (d.kind === "step") {
+    h = head(d.lab, d.h) + (d.visual || "") + cards(d.cards, d.cls) + (d.note ? `<div class="note">${d.note}</div>` : "");
+  } else if (d.kind === "list") {
+    h = head(d.lab, d.h) + `<div class="list">` + d.rows.map((r, k) => `<div class="row"><span class="k">${String(k+1).padStart(2,"0")}</span><span class="nm">${r[0]}</span><span class="ds">${r[1]}</span></div>`).join("") + `</div>`;
+  } else if (d.kind === "end") {
+    h = head(d.lab, d.h) + `<div class="flow">` + d.flow.map(([a, b]) => `<div class="card"><div class="n">${a}</div><div class="d">${b}</div></div>`).join("") + `</div>`
+      + `<div class="note">${d.note}</div><div class="cta"><span class="b">${d.cta}</span><div class="q">${d.q}</div></div>`;
+  }
+  S.innerHTML = h + foot(i, n);
+  // visuals that need the images
+  S.querySelectorAll("[data-img]").forEach(e => e.src = im[+e.dataset.img]);
+  await document.fonts.ready;
+  await Promise.all([...document.images].map(x => x.complete ? 0 : new Promise(r => { x.onload = x.onerror = r; })));
+  return S.scrollHeight;
+};
+window.WAVE = wave;
+</script></body></html>
