@@ -170,5 +170,12 @@
   "story_media_id": "18172754764484692",
   "evidence": "Mega platform (PlayStation), live in the last 24h (Dec 9-10 rollout); covered by 7+ outlets (TechRadar, Push Square, PlayStation LifeStyle, Insider Gaming, KitGuru, Yahoo, Notebookcheck, VGTimes). No GTA 6 news in last 24h left: Dec 8 patch already posted, snow/Christmas claim is days-old leak-based rumor, TGA GTA music posted 13:38. Witcher 4 TGA tease dates from Dec 4.",
   "commit": "be5203b56f7dea6dd9aca466c8962848427d5950"
+ },
+ {
+  "date": "2026-12-10",
+  "time": "15:15",
+  "slot": "15:50",
+  "type": "guide",
+  "status": "posting (manual, user asked to post the 15:50 carousel now)"
  }
 ]
