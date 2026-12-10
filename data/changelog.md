@@ -72,3 +72,4 @@
 ## 2026-12-10 (12:35)
 - User: 5 hot news + 2 hot topic daily. News at 06:38, 10:40, 13:40, 15:40, 19:40 (news Reels); hot topics at 17:50 (carousel) and 21:50 (checklist Reel). 'Hot news' must have evidence: trends.md, 3+ outlets, own numbers, mega franchise.
 - News Reels now rotate the 8 themes and show a scrolling LIVE ticker; the user allowed art-style changes.
+- 2026-12-10 13:38: user deleted the 06:38 Astro Bot post (not hot news) and asked for one catchy news post instead -> posted GTA 6 Game Awards live music Reel + story (slot 06:38-replacement).

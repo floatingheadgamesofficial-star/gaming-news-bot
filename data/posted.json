@@ -132,16 +132,22 @@
  },
  {
   "date": "2026-12-10",
-  "time": "13:30",
+  "time": "13:38",
   "slot": "06:38-replacement",
   "type": "news",
-  "status": "posting",
   "replaces": "Astro Bot post deleted by user",
   "headline": "GTA 6's music goes LIVE at The Game Awards",
   "story": "Game Awards 2026 (Dec 10, 7:30 PM ET): one-night-only 'Music of Grand Theft Auto VI' live performance announced by Geoff Keighley; GTA 6 leads nominations",
   "sources": [
    "https://beebom.com/justice-to-perform-gta-6-soundtrack-live-at-the-game-awards-2026/",
-   "https://finalweapon.net/2026/12/04/the-game-awards-2026-grand-theft-auto-vi-performance/"
-  ]
+   "https://finalweapon.net/2026/12/04/the-game-awards-2026-grand-theft-auto-vi-performance/",
+   "https://www.shacknews.com/article/151383/gta-6-the-game-awards-2026-nominations"
+  ],
+  "theme": "gold",
+  "tag": "Update",
+  "reel_media_id": "17881107792651036",
+  "story_media_id": "17921816649513731",
+  "evidence": "GTA 6 = all top-20 IG/TikTok outliers in data/trends.md (vidIQ, 1-10 Dec); performance covered by 6+ outlets (Final Weapon, Beebom, games.gg, Instant Gaming, Multiplayer.it, Khel Now); TGA airs Dec 10 7:30 PM ET; GTA 6 most nominated (8, Shacknews)",
+  "source": "Final Weapon / Beebom / Shacknews"
  }
 ]
