@@ -149,5 +149,26 @@
   "story_media_id": "17921816649513731",
   "evidence": "GTA 6 = all top-20 IG/TikTok outliers in data/trends.md (vidIQ, 1-10 Dec); performance covered by 6+ outlets (Final Weapon, Beebom, games.gg, Instant Gaming, Multiplayer.it, Khel Now); TGA airs Dec 10 7:30 PM ET; GTA 6 most nominated (8, Shacknews)",
   "source": "Final Weapon / Beebom / Shacknews"
+ },
+ {
+  "date": "2026-12-10",
+  "time": "13:52",
+  "slot": "13:40",
+  "type": "news",
+  "headline": "PlayStation Wrap-Up 2026 is rolling out now",
+  "story": "PlayStation Wrap-Up 2026 rolls out by region Dec 9-10 (Americas Dec 10 9am PT) on PS5/PS4: top games, hours, trophies, new library-growth and community stats, Top Games Hall of Fame (back to 2019), free 'It Happens on PS5' avatar; open until Jan 8, 2027",
+  "source": "TechRadar",
+  "url": "https://www.techradar.com/gaming/your-year-in-gaming-all-wrapped-up-playstation-2026-wrap-up-will-roll-out-across-the-next-few-days-to-avoid-going-down-like-last-year",
+  "sources": [
+   "https://www.techradar.com/gaming/your-year-in-gaming-all-wrapped-up-playstation-2026-wrap-up-will-roll-out-across-the-next-few-days-to-avoid-going-down-like-last-year",
+   "https://www.pushsquare.com/news/2026/12/playstation-wrap-up-2026-available-this-week-share-your-year-in-gaming",
+   "https://www.playstationlifestyle.net/2026/12/08/playstation-wrap-up-reward-ps-store-download-code"
+  ],
+  "theme": "royal",
+  "tag": "Update",
+  "reel_media_id": "18189736483423132",
+  "story_media_id": "18172754764484692",
+  "evidence": "Mega platform (PlayStation), live in the last 24h (Dec 9-10 rollout); covered by 7+ outlets (TechRadar, Push Square, PlayStation LifeStyle, Insider Gaming, KitGuru, Yahoo, Notebookcheck, VGTimes). No GTA 6 news in last 24h left: Dec 8 patch already posted, snow/Christmas claim is days-old leak-based rumor, TGA GTA music posted 13:38. Witcher 4 TGA tease dates from Dec 4.",
+  "commit": "be5203b56f7dea6dd9aca466c8962848427d5950"
  }
 ]
