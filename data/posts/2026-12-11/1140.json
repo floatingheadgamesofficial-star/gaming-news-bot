@@ -1,0 +1,20 @@
+{"tag": "GTA 6 • Part 4", "music": "tense", "theme": "crimson", "anim": "tick",
+ "bg_image": "data/screens/vice-city-11.jpg",
+ "hook": ["DON'T START", "SUNSET YET"], "hook_hl": 1,
+ "strip": "11 Chapter 4 missables",
+ "strip_side": "Sunset = no free roam till Ch 5!",
+ "cta": "Follow for Part 5!",
+ "sources": ["Beebom", "MetaForge", "GameRiv", "GuruGamer", "MMOSO"],
+ "items": [
+  {"icon": "💾", "title": "Manual save first", "detail": "Spare slot before the Y Hotel desk note"},
+  {"icon": "🚗", "title": "Finish Bad Driver!", "detail": "Find Felipe in Millport before Power Play"},
+  {"icon": "💰", "title": "Felipe: cash or car", "detail": "Kill = $20K from Andrea, spare = his car"},
+  {"icon": "⏳", "title": "Pick Up Shayna", "detail": "Lucia-only timed job: don't let it expire"},
+  {"icon": "🔫", "title": "Francisco's LMG 6", "detail": "VCIA Takedown: grab it before the van"},
+  {"icon": "✈️", "title": "Pete's KZ-59", "detail": "Hangar back room, Sundown Airfield"},
+  {"icon": "🔐", "title": "Hangar safe", "detail": "Same room as the KZ-59: code 3718"},
+  {"icon": "📦", "title": "Pete's deliveries", "detail": "Timed Jason flights: beat the deadline"},
+  {"icon": "🏎️", "title": "Free company cars", "detail": "Claim them from Status Auto Imports"},
+  {"icon": "🚤", "title": "Ultimate Ed. boat", "detail": "Washington Beach (Ultimate Edition only)"},
+  {"icon": "❌", "title": "Say no to Eddie", "detail": "Heathcliff Heights roof: refuse his pitch"}
+ ]}
