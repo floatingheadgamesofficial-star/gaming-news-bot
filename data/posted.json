@@ -344,5 +344,27 @@
   ],
   "reel_media_id": "18235206367328003",
   "story_media_id": "17998923414111496"
+ },
+ {
+  "date": "2026-12-11",
+  "time": "15:52",
+  "slot": "15:50",
+  "type": "guide",
+  "format": "slideshow",
+  "series": "unlocks",
+  "part": 1,
+  "theme": "sunset",
+  "headline": "8 FREE legendary guns (slideshow Reel)",
+  "topic": "8 free legendary guns (repost of the 2026-12-10 carousel topic as a slideshow Reel)",
+  "file": "data/posts/2026-12-11/1550-reel.mp4",
+  "commit": "9dc9b3461d4e392d9f72fda45be20542845c6492",
+  "is_ai_generated": true,
+  "evidence": [
+   "data/trends.md 2026-12-10: 'FREE legendary sniper in GTA 6' 3.0M TikTok views (586x)",
+   "same topic as a carousel reached only 3 accounts; first slideshow-format test (ready post from data/next-post.json)"
+  ],
+  "note": "ready post from data/next-post.json; series_update: none (part 1 already counted)",
+  "reel_media_id": "18106714814662474",
+  "story_media_id": "18134962250489674"
  }
 ]
