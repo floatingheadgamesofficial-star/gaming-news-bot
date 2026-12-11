@@ -366,5 +366,33 @@
   "note": "ready post from data/next-post.json; series_update: none (part 1 already counted)",
   "reel_media_id": "18106714814662474",
   "story_media_id": "18134962250489674"
+ },
+ {
+  "date": "2026-12-11",
+  "time": "19:45",
+  "slot": "19:40",
+  "type": "guide",
+  "format": "checklist",
+  "series": "money",
+  "part": 2,
+  "theme": "mint",
+  "anim": "fill",
+  "bg_image": "data/screens/boobie-ike-01.jpg",
+  "headline": "FREE CASH IN THESE SAFES: 12 GTA 6 safe codes",
+  "topic": "12 fixed safe codes (Watson Bay Safehouse, Brooks Boatworks, Kingpin Bowling, La Cascara Motel, Sunrise RV Park, Nova Auto Junkyard, Thirsty Wolf, Janjak's Garage, Casa Guardia, Saber Shipping Facility, Marbelle Hotel, abandoned laundromat)",
+  "sources": [
+   "https://www.keengamer.com/articles/guides/gta-6-all-safe-codes-and-locations/",
+   "https://www.dexerto.com/wikis/gta-6/safe-codes-and-locations/",
+   "https://beebom.com/gta-6-watson-bay-safehouse-safe-code/",
+   "https://metaforge.app/gta-6/gta-6-watson-bay-safehouse-la-polilla-negra"
+  ],
+  "evidence": [
+   "Windsor last 7 days: best-ending checklist 2,291 views/29 saves; missables Parts 2-4 142-198 views; money Part 1 131 views; unlocks slideshow (previous guide) 108 views",
+   "data/trends.md 2026-12-10: '$ amount + FREE + exact place' strongest hook; hidden safe with code 494K TikTok (132x); money locations 212K IG (63x)",
+   "FORMULAS.md: number in hook, exact action + payoff, save/follow CTA",
+   "Series choice: previous guide was unlocks; money chosen over missables because trends.md rates money hooks strongest and no Chapter 5 missables source was in hand; codes kept only where KeenGamer and Dexerto agree (Watson Bay also Beebom + MetaForge); Pelican Valley 0072 skipped (Part 1), Belpoint and Palmer skipped (sources disagree), meth-lab safe skipped (content risk)"
+  ],
+  "reel_media_id": "18119204630269035",
+  "story_media_id": "17880108504582154"
  }
 ]
