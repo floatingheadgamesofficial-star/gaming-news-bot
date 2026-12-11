@@ -94,3 +94,4 @@
 - 2026-12-10 23:10: user asked for the page review twice a day: now 10:52 and 21:52 (max 1 change per review).
 - 2026-12-10 23:20: user feedback "colours too bright, follow winning templates": added 6 FLAT themes (night, crimson, ocean, sunset, violet, mint) + templates/flat.css (dark base, white text, one accent, no glow) for checklist Reels, carousels and question Reels; AUTOPOST H4d now allows only flat themes.
 - 2026-12-10 23:30: posted the user-requested 'Build a GTA 6 clipping studio for free' explainer Reel (honest version of a reference carousel: no fake revenue, no real streamer, 20 real open-source tools). User OK'd the GTA VI logo: added the 6 'With Logos' artworks (16:9 + 9:16) and un-blocked the official cover/album art (logo: true), with limits in AUTOPOST section V.
+- 2026-12-11 08:27: user OK'd timing changes for the channel's interest; morning 06:38 slot stays removed for now; reviews may move slots on data (OVERSIGHT.md).
