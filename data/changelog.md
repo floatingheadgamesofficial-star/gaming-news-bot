@@ -118,3 +118,4 @@
 - Change: none. Only 3 posts since the 13:05 new plan (slideshow format, 08:40 slot, comment replies), the morning review also made none, and 08:40 has not run once; changing now would muddy the first fair checklist-vs-slideshow and slot comparison.
 - Noted, not changed: the 13:10 task's stop-if-Windsor-ends step still names the old task "GTA 6 carousel + night Reel" instead of "GTA 6 slideshow Reels" (only matters if the Windsor plan ends).
 - Watch next: 21:50 slideshow and 08:40 first run; if slideshows keep a skip rate ~8+ points above checklists after 3 posts each, shift slots to checklists. Followers vs views is the real problem (~1,000 views today for +2 follows).
+- 2026-12-11 21:55: 21:50 slideshow Reel posted (secrets Part 1: 8 free hidden cars, violet, AI cover ai-car-neon-street, labelled). vidIQ outlier lookup done (5 credits, ~27 left).

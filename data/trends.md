@@ -49,3 +49,26 @@ Result: again every breakout is GTA 6. Money/free loot and "where to find" guide
 | Which chapter to stay in | "STOP! You're in the wrong chapter" | 1.7M TikTok (151x) |
 | Free legendary sniper | "FREE legendary sniper" | 3.0M TikTok (586x) |
 Takeaway: "$ amount + FREE + exact place" is the strongest hook (money series). Next candidates: hidden free cars (secrets/unlocks), the Professional/Psycho profile (hidden_mechanics), wanted level escape (hidden_mechanics). Skip anything called a glitch.
+
+## 2026-12-11 21:50 run (vidIQ outlier search "GTA 6 tips, secrets, missables, money and hidden guides", posts since 4 Dec, min 50K views, sorted by outlier score; 5 credits, ~27 left until 2027-01-10)
+Result: every breakout is GTA 6 again. Free cars and "how to get X" walkthroughs keep winning; chapter guides still huge on TikTok.
+
+| Theme | Example hooks (theirs, paraphrased) | Views (x creator's median) |
+|---|---|---|
+| Chapter missables | "Don't leave Chapter 3 before this" | 961K TikTok (1156x) |
+| Free rare item | "FREE legendary sniper" | 3.3M TikTok (633x) |
+| Heist walkthrough | "I robbed $1,000,000 undetected" | 398K TikTok (304x) |
+| Mechanics list | "40+ secret mechanics I wish I knew sooner" | 105K TikTok (258x) |
+| Car restoration quest | "3 wrecks -> 1 classic, don't miss step 1" ('67 Transgressor) | 77K TikTok (235x) |
+| Which chapter to stay in | "STOP! You're in the wrong chapter" | 2.6M TikTok (219x) |
+| Free property + car | "Hot dog stand gets you a free mansion and gold G-Wagon" | 111K TikTok (170x) |
+| Easter egg mystery | "These symbols don't mean anything... so why the same pyramid" | 3.2M TikTok (153x) |
+| Free luxury car how-to | "Free trackerless Maybach" | 570K IG (148x) |
+| Secret location | "Secret prison blueprint / hidden tunnel" | 164K IG (113x) |
+| Relationship boost | "Permanent relationship boost for Jason and Lucia" | 196K IG (104x) |
+| Happy ending checklist | "6 things to check before the finale" | 75K IG (100x) |
+| Collectible watch | "Watch at Ocean Beach on Koko Boulevard" | 64K IG (99x) |
+| Self-driving car | "This car drives itself" | 1.2M IG (76x) |
+| Money + legendary spots | "4 secret legendary locations & $91,000" | 217K IG (64x) |
+| Money glitch (SKIP: exploit) | "New money glitch after the patch" | 1.3M IG (40x) |
+Takeaway: next candidates: hidden_mechanics Part 1 ("secret mechanics" 105K, relationship boost 196K, wanted level), secrets Part 2 (easter egg mysteries 3.2M, secret locations), first_things ("wrong chapter" 2.6M), Wyman car restorations (unlocks). Skip glitches.

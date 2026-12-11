@@ -394,5 +394,45 @@
   ],
   "reel_media_id": "18119204630269035",
   "story_media_id": "17880108504582154"
+ },
+ {
+  "date": "2026-12-11",
+  "time": "21:55",
+  "slot": "21:50",
+  "type": "guide",
+  "format": "slideshow",
+  "series": "secrets",
+  "part": 1,
+  "theme": "violet",
+  "headline": "8 FREE CARS MOST MISS",
+  "topic": "8 free hidden cars: Purple Drank Emerus (Waxman Island container), Royal Ruby Emerus (Vespucci Mansion), '97 Penumbra FF (Vespucci Island garage), Devil's Rope Gauntlet (Hog Stars Garage, Ambrosia), Enforcer Coquette (Capri Police Station), Tsunami Zorrusso (Peacock Estates), Drift car (Gellhorn Raceway back garage), '96 Infernus (Crosstown Police garage L7)",
+  "cover": "data/ai/ai-car-neon-street.jpg",
+  "is_ai_generated": true,
+  "images": [
+   "data/screens/jason-and-lucia-20.jpg",
+   "data/screens/jason-and-lucia-11.jpg",
+   "data/screens/lucia-caminos-10.jpg",
+   "data/screens/vice-city-24.jpg",
+   "data/screens/jason-and-lucia-19.jpg",
+   "data/screens/jason-and-lucia-03.jpg",
+   "data/screens/raul-bautista-02.jpg",
+   "data/screens/jason-duval-19.jpg",
+   "data/screens/art-jason-and-lucia-01-phone.jpg"
+  ],
+  "sources": [
+   "https://fandomwire.com/rarest-cars-in-gta-6-you-can-get-for-free-ranked/",
+   "https://timesaver.gg/blog/gta-6-free-cars",
+   "https://thetab.com/2026/11/30/the-10-best-hidden-cars-you-can-get-for-free-in-gta-6-and-where-to-find-them",
+   "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-secret-car-locations-urus-drift-car-zorrusso/",
+   "https://prodigygamers.com/2026/11/27/8-rare-vehicles-in-gta-6-exact-locations-costs-how-to-keep-them/"
+  ],
+  "evidence": [
+   "Windsor 7d: missables Parts 3/4 198/156 views; money Part 1/2 131/118; unlocks slideshow 108 (previous guide was money, so not money)",
+   "vidIQ 2026-12-11 (21:50 lookup): free car Reels break out: free trackerless Maybach 570K IG (148x), secret car 84.5K TikTok (119x), free mansion + gold G-Wagon 111K TikTok (170x), '67 Transgressor 76.7K TikTok (235x)",
+   "data/trends.md 2026-12-10: hidden car spots 137K/78K/151K IG (67-161x), free daily car 112K IG",
+   "Only cars placed the same by 2+ guides kept; dropped Gold Rush Tempesta, '32 Hustler, Toros, Thrax (guides disagree)"
+  ],
+  "reel_media_id": "18002727720109822",
+  "story_media_id": "18351416920259729"
  }
 ]
