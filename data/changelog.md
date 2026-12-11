@@ -103,3 +103,4 @@
 - Quality: money Part 1 first frame and story readable, nothing overlaps, Part 1 / Follow for Part 2 visible. Captions have sources, Rockstar credit and the follow line. No missed runs.
 - Change: none. Only 3 scheduled guide posts since the switch (under ~5), no question Reel or flat-theme post has run yet, and the user changed themes and timing rules last night; changing more now would make today's results unreadable.
 - Watch tonight: first 13:10 slot (The Game Awards results may count as big GTA 6 news), first flat-theme posts, 15:50 carousel without a block, missables vs money vs other series.
+- 2026-12-11 12:40: posted the user's It Takes Another Two trailer (Hazelight, TGA 2026) as a Reel with our headline overlay + Hazelight credit.

@@ -313,7 +313,6 @@
   "time": "12:40",
   "slot": "manual-12:40",
   "type": "news",
-  "status": "posting (user sent Hazelight's trailer and asked to post it)",
   "headline": "It Takes Two sequel revealed: It Takes Another Two (2028)",
   "sources": [
    "https://www.videogameschronicle.com/news/it-takes-another-two-announced-at-the-game-awards/",
@@ -321,6 +320,8 @@
    "https://gamesbeat.com/hazelight-reveals-it-takes-another-two-at-the-game-awards-2026/",
    "https://www.cgmagonline.com/news/tga-2026-hazelight-studios-debuts-it-takes-another-two/"
   ],
-  "note": "official Hazelight trailer (their @hazelightgames watermark kept) + our headline overlay; credited in caption"
+  "note": "official Hazelight trailer (their @hazelightgames watermark kept) + our headline overlay; credited in caption",
+  "reel_media_id": "18022873025956859",
+  "story_media_id": "18038275745885110"
  }
 ]
