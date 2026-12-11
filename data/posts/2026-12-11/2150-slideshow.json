@@ -1,0 +1,65 @@
+{
+ "label": "GTA 6 • Part 1",
+ "hook_top": "8 FREE CARS",
+ "hook_hl": "MOST MISS",
+ "hook_sub": "Hidden GTA 6 rides you can just take",
+ "cover": "data/ai/ai-car-neon-street.jpg",
+ "cover_focus": 50,
+ "cover_poster": false,
+ "items": [
+  {
+   "title": "Purple Drank Emerus",
+   "detail": "Shipping container by the water, Chatfield Storage, Waxman Island",
+   "img": "data/screens/jason-and-lucia-20.jpg",
+   "focus": 20
+  },
+  {
+   "title": "Royal Ruby Emerus",
+   "detail": "Vespucci Mansion: skip the guards, hop the hedge to the garage",
+   "img": "data/screens/jason-and-lucia-11.jpg",
+   "focus": 35
+  },
+  {
+   "title": "'97 Penumbra FF",
+   "detail": "Vespucci Island garage: side door, then the wall control",
+   "img": "data/screens/lucia-caminos-10.jpg",
+   "focus": 25
+  },
+  {
+   "title": "Devil's Rope Gauntlet",
+   "detail": "Hog Stars Garage biker compound, Ambrosia",
+   "img": "data/screens/vice-city-24.jpg",
+   "focus": 0
+  },
+  {
+   "title": "Enforcer Coquette",
+   "detail": "On display outside Capri Police Station",
+   "img": "data/screens/jason-and-lucia-19.jpg",
+   "focus": 25
+  },
+  {
+   "title": "Tsunami Zorrusso",
+   "detail": "Mansion garage in Peacock Estates",
+   "img": "data/screens/jason-and-lucia-03.jpg",
+   "focus": 75
+  },
+  {
+   "title": "Raceway drift car",
+   "detail": "Back garage behind Gellhorn Raceway, Port Gellhorn",
+   "img": "data/screens/raul-bautista-02.jpg",
+   "focus": 60
+  },
+  {
+   "title": "'96 Infernus",
+   "detail": "Crosstown Police garage, level 7. Needs Key Cloner (Ch. 3)",
+   "img": "data/screens/jason-duval-19.jpg",
+   "focus": 40
+  }
+ ],
+ "cta": "Follow for Part 2",
+ "end_title": "Save this",
+ "end_img": "data/screens/art-jason-and-lucia-01-phone.jpg",
+ "theme": "violet",
+ "credit": "Screenshots: Rockstar Games",
+ "music": "drive"
+}
