@@ -278,5 +278,34 @@
   "reel_media_id": "18133263013849863",
   "story_media_id": "18008197265858105",
   "theme": "explainer (black + pink, no glow)"
+ },
+ {
+  "date": "2026-12-11",
+  "time": "11:44",
+  "slot": "11:40",
+  "type": "guide",
+  "series": "missables",
+  "part": 4,
+  "theme": "crimson",
+  "anim": "tick",
+  "bg_image": "data/screens/vice-city-11.jpg",
+  "headline": "DON'T START SUNSET YET: 11 GTA 6 Chapter 4 missables",
+  "topic": "Chapter 4 missables before Sunset (Y Hotel front desk note)",
+  "sources": [
+   "https://beebom.com/gta-6-chapter-4-missables-items/",
+   "https://metaforge.app/gta-6/gta-6-chapter-4-missables-point-of-no-return",
+   "https://gameriv.com/gta-6-all-points-of-no-return/",
+   "https://gurugamer.com/pc-console/critical-mistakes-to-avoid-in-gta-6-chapter-4-27609",
+   "https://www.mmoso.com/news/gta-6-chapter-4-missables-guide"
+  ],
+  "evidence": [
+   "Windsor 2026-12-11 11:41 SGT (last 7 days): missables Part 3 (Ch 2) 196 views / 5 saves / 61.4% skip, best guide since the switch; money Part 1 131 views / 0 saves / 76.6% skip (previous guide post was money, so not money)",
+   "All-time best: best-ending checklist (missables) 2,285 views / 29 saves / 53.6% skip",
+   "data/trends.md 2026-12-10: 'Don't leave Chapter 3 before this' 961K TikTok (1156x); 'STOP! You're in the wrong chapter' 1.7M TikTok (151x)",
+   "FORMULAS.md: sector7gaming 'Don't leave Chapter 3 yet' checklist format",
+   "Only items 2+ of 5 guides agree on; amounts that disagreed (Eddie's price, Abe's fee) left out"
+  ],
+  "reel_media_id": "18118965526848744",
+  "story_media_id": "18094590509705764"
  }
 ]
