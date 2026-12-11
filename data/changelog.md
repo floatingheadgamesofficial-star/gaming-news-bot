@@ -105,3 +105,4 @@
 - Watch tonight: first 13:10 slot (The Game Awards results may count as big GTA 6 news), first flat-theme posts, 15:50 carousel without a block, missables vs money vs other series.
 - 2026-12-11 12:40: posted the user's It Takes Another Two trailer (Hazelight, TGA 2026) as a Reel with our headline overlay + Hazelight credit.
 - 2026-12-11 13:05: NEW PLAN (user: 100% freedom, target 20k followers by 2026-12-31): Reels only (carousels paused: reach 1-7), new fast SLIDESHOW format (templates/slideshow.html, newsbot/make_slideshow_reel.py) alternating with checklists, 08:40 slot added (US prime time), hourly comment replies (section CR). Today's 15:50 = the 8 free guns as a slideshow Reel (data/next-post.json).
+- 2026-12-11 14:55: first AI cover test (vidIQ image, 12 credits, 128 left): opening frame + grid cover of the 15:50 guns slideshow Reel, labelled AI. AUTOPOST section AI.

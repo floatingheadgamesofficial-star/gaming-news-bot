@@ -31,7 +31,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#000;color:#fff;
 .src{position:absolute;left:56px;bottom:70px;font-size:24px;color:rgba(255,255,255,.7);font-weight:600}
 </style></head>
 <body><div class="reel" id="reel">
- <div id="phs"></div><div class="shade"></div><div class="hookbg" id="hookbg"></div>
+ <div id="phs"></div><div class="shade" id="shade"></div><div class="hookbg" id="hookbg"></div>
  <div class="prog" id="prog"></div><div class="pill" id="pill"></div>
  <div class="hook" id="hook"><div class="l1" id="l1"></div><div class="l2" id="l2"></div><div class="l3" id="l3"></div></div>
  <div id="items"></div>
@@ -53,6 +53,7 @@ window.setup = async function (d) {
   d.items.forEach((it, i) => { if (it.focus != null) SC[i + 1].el.style.backgroundPosition = `${it.focus}% 50%`; });
   if (d.cover_focus != null) SC[0].el.style.backgroundPosition = `${d.cover_focus}% 50%`;
   $("pill").textContent = d.label || "GTA 6";
+  window.POSTER = !!d.cover_poster; // the cover image already carries its own hook text (AI poster): show it clean
   $("l1").textContent = d.hook_top; $("l2").textContent = d.hook_hl; $("l3").textContent = d.hook_sub || "";
   d.items.forEach((it, i) => { const e = document.createElement("div"); e.className = "item";
     e.innerHTML = '<div class="n"></div><div class="t"></div><div class="d"></div>';
@@ -72,11 +73,12 @@ window.frame = function (t) {
   SC.forEach((s, j) => {
     const lt = t - s.t0, on = j === cur;
     s.el.style.opacity = on ? 1 : 0;
-    if (on) { const p = lt / s.len, z = 1.06 + 0.10 * p, x = s.dir * 22 * p; s.el.style.transform = `scale(${z}) translateX(${x}px)`; }
+    if (on) { const p = lt / s.len, poster = j === 0 && window.POSTER, z = poster ? 1 + 0.025 * p : 1.06 + 0.10 * p, x = poster ? 0 : s.dir * 22 * p; s.el.style.transform = `scale(${z}) translateX(${x}px)`; s.el.style.transformOrigin = poster ? "50% 60%" : "50% 50%"; }
     if (s.txt) { const e = ease((lt - 0.05) / 0.28); s.txt.style.opacity = on ? e : 0; s.txt.style.transform = `translateY(${(1 - e) * 60}px)`; }
   });
   const s = SC[cur], lt = t - s.t0;
-  const eh = ease(t / 0.25); $("hook").style.opacity = cur === 0 ? 1 : 0; $("hookbg").style.opacity = cur === 0 ? 1 : 0; $("hook").style.transform = cur === 0 ? `scale(${1.04 - 0.04 * eh})` : "none";
+  const eh = ease(t / 0.25); $("hook").style.opacity = cur === 0 && !window.POSTER ? 1 : 0; $("hookbg").style.opacity = cur === 0 && !window.POSTER ? 1 : 0; $("pill").style.opacity = cur === 0 && window.POSTER ? 0 : 1; $("hook").style.transform = cur === 0 ? `scale(${1.04 - 0.04 * eh})` : "none";
+  $("shade").style.opacity = cur === 0 && window.POSTER ? 0 : 1;
   $("end").style.opacity = s.k === "end" ? ease(lt / 0.3) : 0;
   $("flash").style.opacity = cur > 0 && lt < XF ? 0.35 * (1 - lt / XF) : 0;
   [...$("prog").children].forEach((b, i) => b.classList.toggle("on", s.k === "end" || (s.k === "item" && i <= s.i)));

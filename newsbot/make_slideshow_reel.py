@@ -9,6 +9,7 @@ slideshow.json:
    "hook_top": "DON'T SELL", "hook_hl": "THESE CARS",  # 2 short hook lines (max ~12 characters each)
    "hook_sub": "8 rides worth keeping in GTA 6",      # optional, one line
    "cover": "data/screens/vice-city-24.jpg",         # image behind the hook (+ "cover_focus" 0-100)
+   "cover_poster": false,                             # true when the cover is an AI poster that already has the hook text (data/ai/)
    "items": [{"title": "Max 3 short words", "detail": "One line, max ~70 characters", "img": "data/screens/....jpg", "focus": 50}, ...],  # 5 to 10
    "cta": "Follow for Part 3", "end_title": "Save this", "end_img": "...optional...",
    "theme": "night",                                  # flat themes: night | crimson | ocean | sunset | violet | mint
