@@ -1,0 +1,104 @@
+[
+ {
+  "file": "data/ai/2026-12-11-guns-cover.jpg",
+  "poster": true,
+  "tags": [
+   "guns",
+   "weapons",
+   "8 free legendary guns",
+   "has its own text: use only for that post"
+  ],
+  "used": "2026-12-11 15:50"
+ },
+ {
+  "file": "data/ai/ai-money-penthouse.jpg",
+  "tags": [
+   "money",
+   "cash",
+   "watches",
+   "penthouse",
+   "skyline",
+   "night",
+   "rich"
+  ]
+ },
+ {
+  "file": "data/ai/ai-car-neon-street.jpg",
+  "tags": [
+   "cars",
+   "supercar",
+   "neon",
+   "street",
+   "night",
+   "vehicles"
+  ]
+ },
+ {
+  "file": "data/ai/ai-motel-warning.jpg",
+  "tags": [
+   "missables",
+   "warning",
+   "don't start",
+   "motel",
+   "red",
+   "night",
+   "danger"
+  ]
+ },
+ {
+  "file": "data/ai/ai-swamp-secret-chest.jpg",
+  "tags": [
+   "secrets",
+   "hidden",
+   "treasure",
+   "swamp",
+   "airboat",
+   "easter eggs",
+   "collectibles"
+  ]
+ },
+ {
+  "file": "data/ai/ai-controller-desk.jpg",
+  "tags": [
+   "controls",
+   "shortcuts",
+   "settings",
+   "controller",
+   "first things",
+   "tips"
+  ]
+ },
+ {
+  "file": "data/ai/ai-vault-heist.jpg",
+  "tags": [
+   "heist",
+   "vault",
+   "gold",
+   "money",
+   "robbery",
+   "red"
+  ]
+ },
+ {
+  "file": "data/ai/ai-weapon-case-sunset.jpg",
+  "tags": [
+   "guns",
+   "weapons",
+   "weapon case",
+   "sunset",
+   "skyline"
+  ]
+ },
+ {
+  "file": "data/ai/ai-islands-seaplane.jpg",
+  "tags": [
+   "keys",
+   "islands",
+   "boats",
+   "seaplane",
+   "travel",
+   "exploration",
+   "diving"
+  ]
+ }
+]

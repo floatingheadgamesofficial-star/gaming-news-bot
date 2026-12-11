@@ -107,3 +107,4 @@
 - 2026-12-11 13:05: NEW PLAN (user: 100% freedom, target 20k followers by 2026-12-31): Reels only (carousels paused: reach 1-7), new fast SLIDESHOW format (templates/slideshow.html, newsbot/make_slideshow_reel.py) alternating with checklists, 08:40 slot added (US prime time), hourly comment replies (section CR). Today's 15:50 = the 8 free guns as a slideshow Reel (data/next-post.json).
 - 2026-12-11 14:55: first AI cover test (vidIQ image, 12 credits, 128 left): opening frame + grid cover of the 15:50 guns slideshow Reel, labelled AI. AUTOPOST section AI.
 - 2026-12-11 14:50: user: no questions, decide on your own (OVERSIGHT.md).
+- 2026-12-11 15:10: 8 AI backgrounds made with free vidIQ credits (96 credits; 32 left until 2027-01-10) added to data/ai/ with tags (money, cars, missables, secrets, controls, heist, guns, keys). Section AI says how runs use them.
