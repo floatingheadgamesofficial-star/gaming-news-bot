@@ -1,0 +1,12 @@
+{"label": "GTA 6 • Weapons", "hook_top": "8 FREE", "hook_hl": "LEGENDARY GUNS", "hook_sub": "most GTA 6 players walk right past",
+ "cover": "data/screens/art-jason-and-lucia-lock-and-load-phone.jpg", "cover_focus": 50,
+ "items": [
+  {"title": "Gun Nut SMS-01", "detail": "Free sniper: beach house, SE Key Lento", "img": "data/screens/jason-duval-17.jpg", "focus": 55},
+  {"title": "Cruel Huntsman SM-69", "detail": "Sniper on the swamp cabin boardwalk, Pelican Valley", "img": "data/screens/grassrivers-01.jpg", "focus": 70},
+  {"title": "Assassin Nipper .38", "detail": "Silenced pistol: derelict boat off Permit Keys", "img": "data/screens/lucia-caminos-13.jpg", "focus": 60},
+  {"title": "Crabshack VF5", "detail": "SMG: Pelican Valley outpost, code 0212", "img": "data/screens/jason-and-lucia-15.jpg", "focus": 40},
+  {"title": "Cold War 556", "detail": "Secret bunker near Big Pine, code 085355", "img": "data/screens/jason-duval-05.jpg", "focus": 45},
+  {"title": "Drug Mule KZ-59", "detail": "Sunken speedboat off Riquezas Keys (scuba)", "img": "data/screens/vice-city-12.jpg", "focus": 35},
+  {"title": "Conspiracist Type 9", "detail": "SMG under a trailer floor hatch, Balsero", "img": "data/screens/jason-and-lucia-02.jpg", "focus": 55},
+  {"title": "Mercenary LMG 6", "detail": "Yellow Scoop container, Port Vice City", "img": "data/screens/jason-duval-16.jpg", "focus": 40}],
+ "cta": "Follow for Part 2", "end_title": "Save this", "theme": "sunset", "credit": "Screenshots: Rockstar Games", "music": "drive"}
