@@ -323,5 +323,26 @@
   "note": "official Hazelight trailer (their @hazelightgames watermark kept) + our headline overlay; credited in caption",
   "reel_media_id": "18022873025956859",
   "story_media_id": "18038275745885110"
+ },
+ {
+  "date": "2026-12-11",
+  "time": "13:20",
+  "slot": "13:10",
+  "type": "news",
+  "format": "news",
+  "theme": "night",
+  "headline": "GTA 6 WINS GAME OF THE YEAR",
+  "story": "The Game Awards 2026: GTA 6 won Game of the Year plus Best Game Direction, Narrative, Score & Music, Audio Design, Performance (Manni L. Perez) and Action/Adventure; lost Best Art Direction to Zelda: Ocarina of Time remake.",
+  "source": "VGC / CGMagazine / Beebom",
+  "url": "https://www.videogameschronicle.com/news/the-game-awards-2026-complete-list-of-winners-as-gta-6-wins-game-of-the-year-and-7-more-awards/",
+  "bg_image": "data/screens/art-official-cover-art.jpg",
+  "evidence": [
+   "VGC (2026-12-11 04:11 UTC): GTA 6 won GOTY, 'took home 8 awards' (list shows 7 categories)",
+   "CGMagazine (2026-12-11 04:49 UTC): GOTY 'along with six other awards' (7)",
+   "Beebom (2026-12-11 04:13 UTC): GOTY, 8 of 9 nominations incl. Player's Voice; Rockstar's first GOTY at the show",
+   "Also headlined by Variety ('10 wins', not readable), Deadline, Yahoo; counts disagree (7/8/10), so the post names only the 7 categories two outlets list"
+  ],
+  "reel_media_id": "18235206367328003",
+  "story_media_id": "17998923414111496"
  }
 ]
