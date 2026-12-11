@@ -1,0 +1,21 @@
+{"tag": "GTA 6 • Part 2", "music": "drive", "theme": "mint", "anim": "fill",
+ "bg_image": "data/screens/boobie-ike-01.jpg",
+ "hook": ["FREE CASH IN", "THESE SAFES"], "hook_hl": 1,
+ "strip": "12 GTA 6 safe codes",
+ "strip_side": "Skip the code hunt!",
+ "cta": "Follow for Part 3!",
+ "sources": ["KeenGamer", "Dexerto", "Beebom", "MetaForge"],
+ "items": [
+  {"icon": "🏠", "title": "Watson Bay Safehouse", "detail": "Kitchen safe under the microwave: 1819"},
+  {"icon": "⚓", "title": "Brooks Boatworks", "detail": "Port Gellhorn warehouse safe: 6823"},
+  {"icon": "🎳", "title": "Kingpin Bowling", "detail": "Port Gellhorn office safe: 0300"},
+  {"icon": "🏨", "title": "La Cascara Motel", "detail": "Port Gellhorn, top-floor room: 6969"},
+  {"icon": "🚐", "title": "Sunrise RV Park", "detail": "Pelican Valley dock warehouse: 6769"},
+  {"icon": "🚗", "title": "Nova Auto Junkyard", "detail": "Hamlet, garage office safe: 7777"},
+  {"icon": "🏍️", "title": "The Thirsty Wolf", "detail": "Biker hideout near Belville: 1982"},
+  {"icon": "🔧", "title": "Janjak's Garage", "detail": "La Perle, room by the office: 4444"},
+  {"icon": "🌴", "title": "Casa Guardia", "detail": "Little Cuba hideout safe: 1965"},
+  {"icon": "🚢", "title": "Saber Shipping", "detail": "Balsero facility safe: 1122"},
+  {"icon": "👻", "title": "Marbelle Hotel", "detail": "Crosstown abandoned hotel: 955214"},
+  {"icon": "🧺", "title": "Old laundromat", "detail": "Belville, in through the roof: 62412"}
+ ]}
