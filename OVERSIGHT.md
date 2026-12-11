@@ -47,3 +47,5 @@ Only make changes the evidence supports. Write the reason down.
 - Question Reels (13:10) are judged on COMMENTS first (media_comments_count), then views. Read the comments on them (Windsor comments table: comment_text) to find what people want; you may turn a popular answer into the next guide topic.
 
 - Posting times (user, 2026-12-11: "I'm OK that you change timing for the channel's interest"): you may move the guide slots to the hours that get the most views, based on at least 3 days of numbers per slot. One idea to test then: a slot around 08:40 SGT (US prime time, 7:40 PM New York). Keep 4 guide posts + the 13:10 slot, at least ~1.5 hours apart, update the "Post cross-check" times and AUTOPOST.md to match, and say what moved in the notification.
+
+- User, 2026-12-11 14:50: "Don't ask me questions, decide on your own." Never ask the user to choose; decide, act, and report what you did. Only mention something they must do themselves (e.g. edit the profile) when it matters, and at most once a day.
