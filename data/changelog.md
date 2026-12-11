@@ -95,3 +95,11 @@
 - 2026-12-10 23:20: user feedback "colours too bright, follow winning templates": added 6 FLAT themes (night, crimson, ocean, sunset, violet, mint) + templates/flat.css (dark base, white text, one accent, no glow) for checklist Reels, carousels and question Reels; AUTOPOST H4d now allows only flat themes.
 - 2026-12-10 23:30: posted the user-requested 'Build a GTA 6 clipping studio for free' explainer Reel (honest version of a reference carousel: no fake revenue, no real streamer, 20 real open-source tools). User OK'd the GTA VI logo: added the 6 'With Logos' artworks (16:9 + 9:16) and un-blocked the official cover/album art (logo: true), with limits in AUTOPOST section V.
 - 2026-12-11 08:27: user OK'd timing changes for the channel's interest; morning 06:38 slot stays removed for now; reviews may move slots on data (OVERSIGHT.md).
+
+## 2026-12-11 (10:55, morning review)
+- Numbers (Windsor, no cache): 3 followers (+1 since the 21:55 review, first follow after the guide-page switch), 17 media. No posts yet today.
+- Guide posts since the switch: missables Part 3 (Chapter 2, Rockstar screenshot) 196 views / 128 reach / 5 saves / 61.4% skip; money Part 1 ($30K stashes, screenshot, ~13 h old) 131 views / 107 reach / 0 saves / 76.6% skip; gun carousel Part 1 9 views (posted during the IG block, not a fair test); clipping-studio explainer (manual) 27 views. All-time best still the best-ending checklist, 2,285 views / 29 saves / 53.6% skip. Every post still has 0 comments.
+- Pattern so far: missables beat money on views, saves and skip rate (61% vs 77%), and both screenshot Reels beat the original-art missables Part 1 (142). The series rule already prefers the series with the most views (missables), so no rule change is needed for that.
+- Quality: money Part 1 first frame and story readable, nothing overlaps, Part 1 / Follow for Part 2 visible. Captions have sources, Rockstar credit and the follow line. No missed runs.
+- Change: none. Only 3 scheduled guide posts since the switch (under ~5), no question Reel or flat-theme post has run yet, and the user changed themes and timing rules last night; changing more now would make today's results unreadable.
+- Watch tonight: first 13:10 slot (The Game Awards results may count as big GTA 6 news), first flat-theme posts, 15:50 carousel without a block, missables vs money vs other series.
