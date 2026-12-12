@@ -1,0 +1,8 @@
+{"question": "Who's your favorite GTA 6 lead: Jason or Lucia?",
+ "highlight": "Jason or Lucia",
+ "options": ["Jason Duval", "Lucia Caminos"],
+ "theme": "sunset",
+ "bg_image": "data/screens/jason-and-lucia-03.jpg",
+ "bg_focus": 45,
+ "cta": "Comment A or B 👇",
+ "label": "Question", "sub": "Daily question", "music": "chill", "duration": 7}
