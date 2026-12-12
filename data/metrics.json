@@ -1082,5 +1082,220 @@
     "skip_rate": null
    }
   ]
+ },
+ {
+  "date": "2026-12-12",
+  "taken_sgt": "21:55",
+  "review": "night",
+  "followers": 4,
+  "media_count": 30,
+  "cache_age": null,
+  "note": "last_3dT pull; 19:40 first_things checklist only ~2 h old; 21:50 slideshow still being made",
+  "posts": [
+   {
+    "media_id": "18119025818462620",
+    "type": "REELS",
+    "timestamp": "2026-12-12T11:45:15+0000",
+    "views": 165,
+    "reach": 124,
+    "likes": 2,
+    "comments": 0,
+    "saves": 0,
+    "shares": 0,
+    "skip_rate": 0.71
+   },
+   {
+    "media_id": "18138535012751695",
+    "type": "REELS",
+    "timestamp": "2026-12-12T07:56:33+0000",
+    "views": 112,
+    "reach": 104,
+    "likes": 1,
+    "comments": 0,
+    "saves": 0,
+    "shares": 1,
+    "skip_rate": 0.644
+   },
+   {
+    "media_id": "18110518082307109",
+    "type": "REELS",
+    "timestamp": "2026-12-12T05:12:49+0000",
+    "views": 118,
+    "reach": 107,
+    "likes": 1,
+    "comments": 0,
+    "saves": 0,
+    "shares": 0,
+    "skip_rate": 0.738
+   },
+   {
+    "media_id": "18113585642219096",
+    "type": "REELS",
+    "timestamp": "2026-12-12T03:47:22+0000",
+    "views": 119,
+    "reach": 107,
+    "likes": 0,
+    "comments": 0,
+    "saves": 0,
+    "shares": 0,
+    "skip_rate": 0.617
+   },
+   {
+    "media_id": "18003128217037675",
+    "type": "REELS",
+    "timestamp": "2026-12-12T00:46:11+0000",
+    "views": 240,
+    "reach": 117,
+    "likes": 0,
+    "comments": 0,
+    "saves": 0,
+    "shares": 0,
+    "skip_rate": 0.452
+   },
+   {
+    "media_id": "18002727720109822",
+    "type": "REELS",
+    "timestamp": "2026-12-11T13:58:27+0000",
+    "views": 114,
+    "reach": 104,
+    "likes": 0,
+    "comments": 0,
+    "saves": 3,
+    "shares": 2,
+    "skip_rate": 0.577
+   },
+   {
+    "media_id": "18119204630269035",
+    "type": "REELS",
+    "timestamp": "2026-12-11T11:44:31+0000",
+    "views": 122,
+    "reach": 110,
+    "likes": 0,
+    "comments": 0,
+    "saves": 2,
+    "shares": 0,
+    "skip_rate": 0.736
+   },
+   {
+    "media_id": "18106714814662474",
+    "type": "REELS",
+    "timestamp": "2026-12-11T07:51:29+0000",
+    "views": 110,
+    "reach": 106,
+    "likes": 0,
+    "comments": 0,
+    "saves": 3,
+    "shares": 0,
+    "skip_rate": 0.79
+   },
+   {
+    "media_id": "18235206367328003",
+    "type": "REELS",
+    "timestamp": "2026-12-11T05:13:43+0000",
+    "views": 121,
+    "reach": 106,
+    "likes": 0,
+    "comments": 0,
+    "saves": 0,
+    "shares": 0,
+    "skip_rate": 0.705
+   },
+   {
+    "media_id": "18118965526848744",
+    "type": "REELS",
+    "timestamp": "2026-12-11T03:44:11+0000",
+    "views": 156,
+    "reach": 108,
+    "likes": 0,
+    "comments": 0,
+    "saves": 2,
+    "shares": 0,
+    "skip_rate": 0.509
+   },
+   {
+    "media_id": "18105741551539849",
+    "type": "REELS",
+    "timestamp": "2026-12-10T13:54:01+0000",
+    "views": 133,
+    "reach": 108,
+    "likes": 1,
+    "comments": 0,
+    "saves": 0,
+    "shares": 0,
+    "skip_rate": 0.769
+   },
+   {
+    "media_id": "17975802393182946",
+    "type": "REELS",
+    "timestamp": "2026-12-10T11:43:31+0000",
+    "views": 200,
+    "reach": 129,
+    "likes": 0,
+    "comments": 0,
+    "saves": 5,
+    "shares": 0,
+    "skip_rate": 0.615
+   },
+   {
+    "media_id": "18496866706110101",
+    "type": "REELS",
+    "timestamp": "2026-12-10T02:44:16+0000",
+    "views": 145,
+    "reach": 110,
+    "likes": 1,
+    "comments": 0,
+    "saves": 0,
+    "shares": 0,
+    "skip_rate": 0.67
+   },
+   {
+    "media_id": "18133263013849863",
+    "type": "REELS",
+    "timestamp": "2026-12-10T15:22:17+0000",
+    "views": 48,
+    "reach": 35,
+    "likes": 1,
+    "comments": 0,
+    "saves": 0,
+    "shares": 0,
+    "skip_rate": 0.73
+   },
+   {
+    "media_id": "18189736483423132",
+    "type": "REELS",
+    "timestamp": "2026-12-10T05:52:09+0000",
+    "views": 115,
+    "reach": 96,
+    "likes": 2,
+    "comments": 0,
+    "saves": 1,
+    "shares": 0,
+    "skip_rate": 0.72
+   },
+   {
+    "media_id": "17881107792651036",
+    "type": "REELS",
+    "timestamp": "2026-12-10T05:30:54+0000",
+    "views": 44,
+    "reach": 35,
+    "likes": 1,
+    "comments": 0,
+    "saves": 0,
+    "shares": 0,
+    "skip_rate": 0.806
+   },
+   {
+    "media_id": "17912457105656467",
+    "type": "CAROUSEL_ALBUM",
+    "timestamp": "2026-12-10T07:28:16+0000",
+    "views": 16,
+    "reach": 4,
+    "likes": 1,
+    "comments": 0,
+    "saves": 0,
+    "shares": 0,
+    "skip_rate": null
+   }
+  ]
  }
 ]
