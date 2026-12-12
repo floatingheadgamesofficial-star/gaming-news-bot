@@ -1,0 +1,19 @@
+{"tag": "GTA 6 • Part 1", "music": "drive", "theme": "mint", "anim": "tick",
+ "bg_image": "data/screens/leonida-keys-03.jpg",
+ "hook": ["STOP! DO", "THESE FIRST"], "hook_hl": 1,
+ "strip": "10 things to do first",
+ "strip_side": "Free Focus, safer cash",
+ "cta": "Follow for Part 2!",
+ "sources": ["KeenGamer", "Den of Geek", "FandomWire", "ConsolePulse", "GamerBlurb", "GamesFuze"],
+ "items": [
+  {"icon": "💾", "title": "Manual save", "detail": "Spare slot after the prologue: no replays"},
+  {"icon": "💵", "title": "Floorboard stash", "detail": "Hide cash under the boards by Jason's bed"},
+  {"icon": "🐍", "title": "Feed Dolores", "detail": "Jason's snake: Focus boost once a day"},
+  {"icon": "🏀", "title": "Shoot hoops", "detail": "Hoop at Jason's house: +2% Focus a basket"},
+  {"icon": "🏋️", "title": "Lift weights", "detail": "Weights at home build your Health stat"},
+  {"icon": "🔫", "title": "Buy a suppressor", "detail": "Cheap at the Key Lento Ammu-Nation"},
+  {"icon": "👕", "title": "Car = inventory", "detail": "Trunk holds long guns and spare outfits"},
+  {"icon": "🔧", "title": "Call Joey", "detail": "After Just a Scratch he fixes your car"},
+  {"icon": "👁️", "title": "Focus colours", "detail": "White = door you can use, red = alarm"},
+  {"icon": "🗺️", "title": "Dark-blue buildings", "detail": "Zoom the map: dark blue = you can enter"}
+ ]}
