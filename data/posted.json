@@ -464,5 +464,35 @@
   ],
   "reel_media_id": "18003128217037675",
   "story_media_id": "17897786697621514"
+ },
+ {
+  "date": "2026-12-12",
+  "time": "11:40",
+  "slot": "11:40",
+  "type": "guide",
+  "format": "slideshow",
+  "series": "money",
+  "part": 3,
+  "theme": "night",
+  "anim": null,
+  "headline": "UP TO $200K PER ROBBERY: 8 legit GTA 6 money methods, by chapter",
+  "topic": "8 money methods by chapter: gang hideouts, Moses car sales, store stickups, jewelry stores, Randy's Wish List, Payday Loans/small banks, Pilot Pete flights, bank vaults",
+  "bg_image": "data/screens/art-jason-and-lucia-robbery-phone.jpg (cover) + ambrosia-03, jason-and-lucia-06, jason-duval-13, jason-and-lucia-04, jason-and-lucia-17, lucia-caminos-08, jason-duval-08, art-raul-bautista",
+  "sources": [
+   "https://www.keengamer.com/articles/guides/gta-vi-best-ways-to-make-money-fast/",
+   "https://www.dexerto.com/wikis/gta-6/how-to-make-money-fast/",
+   "https://www.gameleap.com/articles/gta-6-make-money-fast-early",
+   "https://fandomwire.com/best-ways-to-make-money-quickly-in-gta-6-ranked/",
+   "https://dotesports.com/gta/guides/best-ways-to-make-money-early-in-gta-6",
+   "https://www.gtabase.com/articles/gta-6/how-to-make-money-in-gta-6-full-money-making-guide"
+  ],
+  "evidence": [
+   "Windsor last 7d: missables Part 4 156 views (best last part) but Chapter 5 has no missables left (PlayDay, FandomWire, FinalBoss), so skipped; money Part 2 122 views > secrets Part 1 112, unlocks Part 1 110; previous guide was hidden_mechanics",
+   "data/trends.md: '$ amount + FREE + exact place' strongest hook; 'I robbed $1,000,000 undetected' 398K TikTok (304x); '$120K free loot' 683K TikTok",
+   "FORMULAS.md: number in the hook, exact action + payoff"
+  ],
+  "commit": "530e13938ef68c7ba2d6958ad41767d4b74111e7",
+  "reel_media_id": "18113585642219096",
+  "story_media_id": "18134539624847419"
  }
 ]
