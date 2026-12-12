@@ -1,0 +1,24 @@
+{
+ "label": "GTA 6 • Part 3",
+ "hook_top": "UP TO $200K",
+ "hook_hl": "PER ROBBERY",
+ "hook_sub": "8 legit GTA 6 money methods, by chapter",
+ "cover": "data/screens/art-jason-and-lucia-robbery-phone.jpg",
+ "cover_focus": 50,
+ "cover_poster": false,
+ "items": [
+  {"title": "Gang hideouts", "detail": "Ch. 1+: raid Illegal Operations, sell the loot to Brian or Donnie", "img": "data/screens/ambrosia-03.jpg", "focus": 40},
+  {"title": "Cars to Moses", "detail": "Ch. 2: no-tracker cars to his Port Gellhorn garage, $1K+ each", "img": "data/screens/jason-and-lucia-06.jpg", "focus": 60},
+  {"title": "Store stickups", "detail": "Aim at the cashier, grab the register: a couple of grand max", "img": "data/screens/jason-duval-13.jpg", "focus": 50},
+  {"title": "Jewelry stores", "detail": "Ch. 3: Yasmani's jewelry jobs pay $10K-$25K per robbery", "img": "data/screens/jason-and-lucia-04.jpg", "focus": 35},
+  {"title": "Randy's Wish List", "detail": "Ch. 3: steal high-end cars with the Key Cloner, $30K+ each", "img": "data/screens/jason-and-lucia-17.jpg", "focus": 50},
+  {"title": "Payday Loans", "detail": "Ch. 3, after Credit Check: rob Payday Loan shops and small banks", "img": "data/screens/lucia-caminos-08.jpg", "focus": 70},
+  {"title": "Pilot Pete flights", "detail": "Pete's delivery runs pay up to $20K each", "img": "data/screens/jason-duval-08.jpg", "focus": 30},
+  {"title": "Bank vaults", "detail": "Ch. 4, after That's Where The Money Is: up to $200K, 4 stars", "img": "data/screens/art-raul-bautista.jpg", "focus": 50}
+ ],
+ "cta": "Follow for Part 4",
+ "end_title": "Save this",
+ "theme": "night",
+ "credit": "Screenshots & artwork: Rockstar Games",
+ "music": "drive"
+}
