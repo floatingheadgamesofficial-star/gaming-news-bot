@@ -72,3 +72,21 @@ Result: every breakout is GTA 6 again. Free cars and "how to get X" walkthroughs
 | Money + legendary spots | "4 secret legendary locations & $91,000" | 217K IG (64x) |
 | Money glitch (SKIP: exploit) | "New money glitch after the patch" | 1.3M IG (40x) |
 Takeaway: next candidates: hidden_mechanics Part 1 ("secret mechanics" 105K, relationship boost 196K, wanted level), secrets Part 2 (easter egg mysteries 3.2M, secret locations), first_things ("wrong chapter" 2.6M), Wyman car restorations (unlocks). Skip glitches.
+
+## 2026-12-12 21:50 run (vidIQ outlier search "GTA 6 tips, secrets, missables, money, easter eggs and hidden guides", posts since 5 Dec, min 50K views, sorted by outlier score; 5 credits, ~22 left until 2027-01-10)
+Result: all GTA 6 again. Secret side missions and free-item locations lead on Instagram; chapter missables and secret locations lead on TikTok.
+
+| Theme | Example hooks (theirs, paraphrased) | Views (x creator's median) |
+|---|---|---|
+| Secret side missions | "Don't skip these 3 secret side missions" (map + listicle) | 912K IG (118x) |
+| Secret location | "Secret prison blueprint / hidden tunnel" | 164K IG (113x) |
+| Collectible watch | "Watch at Ocean Beach on Koko Boulevard" | 65K IG (102x) |
+| Chapter missables | "5 things to do before you leave Chapter 3" | 73K IG (87x) / 961K TikTok (1156x) |
+| Haunted easter egg | "Never visit this woman at midnight" | 959K IG (72x) |
+| Unique vehicle | "The ONLY bulletproof car" (relies on a glitch: SKIP) | 159K IG (67x) |
+| Money + legendary spots | "4 secret legendary locations & $91,000" | 218K IG (65x) |
+| Restricted area | "Enter the military base with zero stars" | 2.9M TikTok (1131x) |
+| Free legendary | "FREE legendary sniper" | 3.5M TikTok (638x) |
+| Free property | "Hot dog stand gets you a free mansion" | 111K TikTok (170x) |
+| Car location | "Where to find the pink Banshee" | 300K TikTok (132x) |
+Takeaway: secret side quests (used for secrets Part 2 tonight), secret locations/restricted areas, collectibles, chapter missables. Skip glitches.

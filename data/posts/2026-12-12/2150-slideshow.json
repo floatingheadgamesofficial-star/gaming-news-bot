@@ -1,0 +1,22 @@
+{
+ "label": "GTA 6 • Part 2",
+ "hook_top": "DON'T SKIP",
+ "hook_hl": "THESE QUESTS",
+ "hook_sub": "6 secret side quests most GTA 6 players miss",
+ "cover": "data/screens/art-leonida-map-poster.jpg",
+ "cover_focus": 45,
+ "cover_poster": false,
+ "items": [
+  {"title": "The UFO car", "detail": "Ch. 2, at night: abandoned car with flashing lights = max Health, Stamina, Focus", "img": "data/screens/ambrosia-02.jpg", "focus": 50},
+  {"title": "No Flushers", "detail": "Scan the No Flushers poster with WAiNK: permanent Stamina boost", "img": "data/screens/jason-duval-04.jpg", "focus": 50},
+  {"title": "Skunk Ape hunt", "detail": "Kirk's flyer at Skeeter's, Hamlet: night hunts that pay $10K", "img": "data/screens/grassrivers-06.jpg", "focus": 50},
+  {"title": "Missing posters", "detail": "Posters at the Starlet Motel start a hidden mystery (Ch. 2)", "img": "data/screens/port-gellhorn-01.jpg", "focus": 50},
+  {"title": "Dodos Rising", "detail": "Purple protest marker: free the animals, earn $5,000", "img": "data/screens/leonida-keys-04.jpg", "focus": 50},
+  {"title": "Race Yago", "detail": "Timed race in Salton, Ch. 3: miss the deadline and it's gone", "img": "data/screens/jason-duval-02.jpg", "focus": 50}
+ ],
+ "cta": "Follow for Part 3",
+ "end_title": "Save this",
+ "theme": "violet",
+ "credit": "Screenshots and artwork: Rockstar Games",
+ "music": "chill"
+}
