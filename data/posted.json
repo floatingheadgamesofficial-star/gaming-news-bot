@@ -574,5 +574,30 @@
   ],
   "reel_media_id": "18119025818462620",
   "story_media_id": "18136196983776040"
+ },
+ {
+  "date": "2026-12-12",
+  "time": "21:55",
+  "slot": "21:50",
+  "type": "guide",
+  "format": "slideshow",
+  "series": "secrets",
+  "part": 2,
+  "theme": "violet",
+  "music": "chill",
+  "headline": "DON'T SKIP THESE QUESTS: 6 secret side quests most GTA 6 players miss",
+  "topic": "6 secret side quests: UFO car (Alien Dreams), No Flushers / The Final Flush, Kirk's Skunk Ape, Starlet Motel missing posters, Dodos Rising, Race Against Yago",
+  "sources": [
+   "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
+   "https://www.bgr.com/2327465/gta-6-missable-side-quests-explained/",
+   "https://fandomwire.com/gta-6-secret-side-missions-for-max-health-stamina-focus/",
+   "https://finalboss.io/gta-6-strangers-and-freaks",
+   "https://playday.one/2026/12/01/gta-6-easter-eggs-secrets-hidden-quests/",
+   "https://www.exitlag.com/blog/gta-6-secret-missions/"
+  ],
+  "evidence": "vidIQ 2026-12-12: 'Don't skip these 3 secret side missions' 912K IG views (118x creator median), secret location 164K IG (113x); Windsor last 7d: secrets Part 1 114 views, 57.7% skip, 2 shares (only guide shares); previous guide was first_things so secrets eligible; every item agreed by 2+ guides (Circles of Hell, Freddie, Project Rumba, Scarface egg dropped as single-source)",
+  "bg_image": "data/screens/art-leonida-map-poster.jpg (cover) + ambrosia-02, jason-duval-04, grassrivers-06, port-gellhorn-01, leonida-keys-04, jason-duval-02",
+  "reel_media_id": "17972890497199819",
+  "story_media_id": "18134860162842044"
  }
 ]
