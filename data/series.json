@@ -20,8 +20,10 @@
  },
  "hidden_mechanics": {
   "name": "Mechanics the game never explains",
-  "next_part": 1,
-  "covered": []
+  "next_part": 2,
+  "covered": [
+   "Part 1: 10 things never explained: wallet cash lost on death/bust, bank at ATM, yellow X, separate Criminal Profiles, Focus from non-lethal, Pay 'n' Spray heat, cloud CCTV, register tracked cars, WAiNK car scan, Key Cloner (2026-12-12)"
+  ]
  },
  "money": {
   "name": "Legit money tips",

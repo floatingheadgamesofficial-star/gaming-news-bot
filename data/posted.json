@@ -434,5 +434,35 @@
   ],
   "reel_media_id": "18002727720109822",
   "story_media_id": "18351416920259729"
+ },
+ {
+  "date": "2026-12-12",
+  "time": "08:46",
+  "slot": "08:40",
+  "type": "guide",
+  "format": "checklist",
+  "series": "hidden_mechanics",
+  "part": 1,
+  "theme": "ocean",
+  "anim": "scan",
+  "bg_image": "data/screens/vice-city-22.jpg",
+  "headline": "STOP LOSING YOUR CASH: 10 things GTA 6 never explains",
+  "topic": "10 unexplained mechanics: wallet cash lost on Wasted/Busted, bank at ATM, yellow X = downed, separate Criminal Profiles, Professional earns Focus from takedowns, Pay 'n' Spray clears vehicle heat, cloud CCTV can't be wiped, register tracked cars at Pay 'n' Spray, WAiNK car scan, Key Cloner for keyless cars",
+  "file": "data/posts/2026-12-12/0840-reel.mp4",
+  "commit": "384f6b27f51a4e81ad8afd37abdfb79fd7b6a1eb",
+  "sources": [
+   "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-guide-20-things-game-doesnt-tell-you/",
+   "https://gameriv.com/gta-6-complete-beginners-guide/",
+   "https://pushsquare.com/guides/gta-6-tips-and-tricks-you-need-to-know",
+   "https://ixbt.games/en/articles/2026/11/24/bolee-40-neocevidnyx-funkcii-gta-vi-o-kotoryx-vy-mogli-ne-znat-poleznye-sovety-sekrety-i-xitrosti.html"
+  ],
+  "evidence": [
+   "Windsor 7d: missables Parts 3/4 200/156 views (best skip 51-62%), money Parts 1/2 133/120, secrets Part 1 (previous guide) 112 views / 57.8% skip in ~19h, so not secrets",
+   "Missables Part 5 skipped: MetaForge and PlayDay say Chapter 5 has nothing permanently missable, and the finale checklist is already covered",
+   "data/trends.md 2026-12-11: '40+ secret mechanics' 105K TikTok (258x), wanted level 326K TikTok (415x), Psycho-to-Professional profile 188K TikTok (1372x): hidden_mechanics Part 1 named as next candidate",
+   "FORMULAS.md: number in hook, 'you didn't know' curiosity + stake; each item kept only where 2+ of games.gg, GameRiv, Push Square, iXBT agree"
+  ],
+  "reel_media_id": "18003128217037675",
+  "story_media_id": "17897786697621514"
  }
 ]
