@@ -545,5 +545,34 @@
   "commit": "9a24d9d842583678b7f174982ec9b7b17a171746",
   "reel_media_id": "18138535012751695",
   "story_media_id": "18124442168518392"
+ },
+ {
+  "date": "2026-12-12",
+  "time": "19:40",
+  "slot": "19:40",
+  "type": "guide",
+  "format": "checklist",
+  "series": "first_things",
+  "part": 1,
+  "theme": "mint",
+  "anim": "tick",
+  "bg_image": "data/screens/leonida-keys-03.jpg",
+  "headline": "STOP! DO THESE FIRST: 10 things to do first in GTA 6",
+  "topic": "10 things to do first: manual save, floorboard stash, feed Dolores, basketball Focus, home weights, suppressor at Key Lento Ammu-Nation, car trunk inventory, call Joey, Focus Mode colours, dark-blue map buildings",
+  "sources": [
+   "https://www.keengamer.com/articles/guides/gta-6-first-things-to-do-when-starting-the-game/",
+   "https://www.denofgeek.com/games/grand-theft-auto-vi-things-you-should-do-first/",
+   "https://fandomwire.com/gta-6-best-beginner-tips-for-a-head-start-ranked/",
+   "https://consolepulse.com/playstation/gta/guides/gta-6-beginner-tips",
+   "https://gamerblurb.com/articles/gta-6-tips-and-tricks-17-things-you-should-know",
+   "https://gamesfuze.com/guides/how-to-have-the-perfect-start-in-gta-6/"
+  ],
+  "evidence": [
+   "Windsor last 7d: previous guide was hidden_mechanics (excluded); first_things never posted; hidden_mechanics Part 1 checklist 240 views / 45.2% skip (best skip rate this week), best-ending checklist 2,298 views",
+   "data/trends.md 2026-12-11: 'STOP! You're in the wrong chapter' 2.6M TikTok (219x) listed as a first_things candidate; 'Focus mode tips' 1.3M TikTok (1847x)",
+   "FORMULAS.md: number in hook + save CTA; no vidIQ call this run"
+  ],
+  "reel_media_id": "18119025818462620",
+  "story_media_id": "18136196983776040"
  }
 ]
