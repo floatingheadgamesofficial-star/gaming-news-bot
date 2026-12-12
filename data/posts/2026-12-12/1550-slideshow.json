@@ -1,0 +1,24 @@
+{
+ "label": "GTA 6 • Part 2",
+ "hook_top": "STOP GETTING",
+ "hook_hl": "BUSTED",
+ "hook_sub": "8 wanted-level rules GTA 6 never explains",
+ "cover": "data/screens/jason-duval-07.jpg",
+ "cover_focus": 50,
+ "cover_poster": false,
+ "items": [
+  {"title": "Hollow stars", "detail": "Reported, not identified yet: leave before police arrive", "img": "data/screens/lucia-caminos-14.jpg", "focus": 50},
+  {"title": "Flashing stars", "detail": "They lost sight and search your last spot: leave the area", "img": "data/screens/lucia-caminos-04.jpg", "focus": 40},
+  {"title": "Red stars", "detail": "You escaped, but return looking the same and the chase restarts", "img": "data/screens/vice-city-17.jpg", "focus": 50},
+  {"title": "Six stars", "detail": "The Hot Area covers the whole map of Leonida", "img": "data/screens/grassrivers-04.jpg", "focus": 50},
+  {"title": "Mask up first", "detail": "Cover your face BEFORE the crime, not after", "img": "data/screens/jason-and-lucia-15.jpg", "focus": 40},
+  {"title": "Change your look", "detail": "New outfit, hat or hair, once you break line of sight", "img": "data/screens/jason-duval-10.jpg", "focus": 40},
+  {"title": "Split up", "detail": "Couple icon? Send Jason and Lucia different ways", "img": "data/screens/jason-and-lucia-19.jpg", "focus": 55},
+  {"title": "Stash the gun", "detail": "Weapon icon? Put away the gun you used", "img": "data/screens/jason-duval-09.jpg", "focus": 60}
+ ],
+ "cta": "Follow for Part 3",
+ "end_title": "Save this",
+ "theme": "crimson",
+ "credit": "Screenshots: Rockstar Games",
+ "music": "tense"
+}
