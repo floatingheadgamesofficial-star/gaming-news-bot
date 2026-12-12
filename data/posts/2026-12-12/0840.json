@@ -1,0 +1,18 @@
+{"tag": "GTA 6 • Part 1", "music": "tense", "theme": "ocean", "anim": "scan",
+ "bg_image": "data/screens/vice-city-22.jpg",
+ "hook": ["STOP LOSING", "YOUR CASH"], "hook_hl": 1,
+ "strip": "10 things GTA 6 never explains",
+ "cta": "Follow for Part 2!",
+ "sources": ["games.gg", "GameRiv", "Push Square", "iXBT"],
+ "items": [
+  {"icon": "💀", "title": "Death = wallet gone", "detail": "Wasted or Busted loses wallet cash"},
+  {"icon": "🏧", "title": "Bank it first", "detail": "Deposit at an ATM (phone: BuckMe ATM Finder)"},
+  {"icon": "🎯", "title": "Yellow X = down", "detail": "Keep hitting a yellow target and it's a kill"},
+  {"icon": "🧠", "title": "Criminal Profile", "detail": "Separate for Jason and Lucia; kills push it"},
+  {"icon": "😴", "title": "Non-lethal pays", "detail": "Professional earns Focus from takedowns"},
+  {"icon": "🎨", "title": "Hot car? Respray", "detail": "Pay 'n' Spray clears vehicle heat"},
+  {"icon": "📹", "title": "Cloud CCTV stays", "detail": "Can't be wiped at a terminal: leave the area"},
+  {"icon": "🔒", "title": "Tracked cars", "detail": "Register at Pay 'n' Spray to keep them"},
+  {"icon": "📱", "title": "WAiNK car scan", "detail": "Shows tracker, sell value, cost to register"},
+  {"icon": "🗝️", "title": "Keyless cars", "detail": "Need the Key Cloner (Chapter 3)"}
+ ]}
