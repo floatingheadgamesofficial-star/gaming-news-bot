@@ -1,0 +1,73 @@
+{
+ "tag": "GTA 6 • Part 3",
+ "music": "tense",
+ "theme": "crimson",
+ "anim": "stamp",
+ "bg_image": "data/screens/jason-and-lucia-13.jpg",
+ "hook": [
+  "DON'T IGNORE",
+  "LUCIA"
+ ],
+ "hook_hl": 1,
+ "strip": "10 bond rules",
+ "strip_side": "Low bond can lock an ending",
+ "cta": "Part 4: Stat boosts • Follow",
+ "sources": [
+  "VGC",
+  "KeenGamer",
+  "games.gg",
+  "GamesFuze"
+ ],
+ "items": [
+  {
+   "icon": "💔",
+   "title": "4 bond levels",
+   "detail": "Running on Empty 1/4 to Hot Together 4/4"
+  },
+  {
+   "icon": "🎮",
+   "title": "Check it fast",
+   "detail": "Hold D-pad Right to see your level"
+  },
+  {
+   "icon": "🤝",
+   "title": "Hold hands: R2",
+   "detail": "R2 / RT while walking together"
+  },
+  {
+   "icon": "📱",
+   "title": "Answer every text",
+   "detail": "Ignored texts and calls lower it"
+  },
+  {
+   "icon": "💰",
+   "title": "Rob stores together",
+   "detail": "Joint robberies + escaping cops raise it"
+  },
+  {
+   "icon": "🏀",
+   "title": "Gym, hoops, pool",
+   "detail": "Do activities as a pair for hearts"
+  },
+  {
+   "icon": "🛏️",
+   "title": "Go to bed together",
+   "detail": "Sleep at the safehouse at the same time"
+  },
+  {
+   "icon": "🍔",
+   "title": "Buy food or drinks",
+   "detail": "Hand them over to your partner"
+  },
+  {
+   "icon": "🔄",
+   "title": "Play as Lucia too",
+   "detail": "Both should act: switch often"
+  },
+  {
+   "icon": "🚗",
+   "title": "Never run them over",
+   "detail": "Hitting your partner with a car drops it"
+  }
+ ]
+}
