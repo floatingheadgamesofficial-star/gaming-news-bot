@@ -1297,5 +1297,160 @@
     "skip_rate": null
    }
   ]
+ },
+ {
+  "date": "2026-12-13",
+  "taken_sgt": "10:55",
+  "review": "morning",
+  "followers": 3,
+  "media_count": 32,
+  "cache_age": null,
+  "note": "last_3dT pull; 08:40 first_things Part 2 checklist only ~2 h old",
+  "posts": [
+   {
+    "media_id": "18107775242355486",
+    "type": "REELS",
+    "timestamp": "2026-12-13T00:46:09+0000",
+    "views": 158,
+    "reach": 107,
+    "likes": 1,
+    "comments": 0,
+    "saves": 3,
+    "shares": 0,
+    "skip_rate": 0.57
+   },
+   {
+    "media_id": "17972890497199819",
+    "type": "REELS",
+    "timestamp": "2026-12-12T13:55:40+0000",
+    "views": 155,
+    "reach": 119,
+    "likes": 2,
+    "comments": 0,
+    "saves": 6,
+    "shares": 0,
+    "skip_rate": 0.513
+   },
+   {
+    "media_id": "18119025818462620",
+    "type": "REELS",
+    "timestamp": "2026-12-12T11:45:15+0000",
+    "views": 167,
+    "reach": 125,
+    "likes": 2,
+    "comments": 0,
+    "saves": 0,
+    "shares": 0,
+    "skip_rate": 0.712
+   },
+   {
+    "media_id": "18138535012751695",
+    "type": "REELS",
+    "timestamp": "2026-12-12T07:56:33+0000",
+    "views": 114,
+    "reach": 106,
+    "likes": 1,
+    "comments": 0,
+    "saves": 0,
+    "shares": 1,
+    "skip_rate": 0.642
+   },
+   {
+    "media_id": "18110518082307109",
+    "type": "REELS",
+    "timestamp": "2026-12-12T05:12:49+0000",
+    "views": 118,
+    "reach": 107,
+    "likes": 1,
+    "comments": 0,
+    "saves": 0,
+    "shares": 0,
+    "skip_rate": 0.738
+   },
+   {
+    "media_id": "18113585642219096",
+    "type": "REELS",
+    "timestamp": "2026-12-12T03:47:22+0000",
+    "views": 119,
+    "reach": 107,
+    "likes": 0,
+    "comments": 0,
+    "saves": 0,
+    "shares": 0,
+    "skip_rate": 0.617
+   },
+   {
+    "media_id": "18003128217037675",
+    "type": "REELS",
+    "timestamp": "2026-12-12T00:46:11+0000",
+    "views": 240,
+    "reach": 117,
+    "likes": 0,
+    "comments": 0,
+    "saves": 0,
+    "shares": 0,
+    "skip_rate": 0.452
+   },
+   {
+    "media_id": "18002727720109822",
+    "type": "REELS",
+    "timestamp": "2026-12-11T13:58:27+0000",
+    "views": 114,
+    "reach": 104,
+    "likes": 0,
+    "comments": 0,
+    "saves": 3,
+    "shares": 2,
+    "skip_rate": 0.577
+   },
+   {
+    "media_id": "18119204630269035",
+    "type": "REELS",
+    "timestamp": "2026-12-11T11:44:31+0000",
+    "views": 123,
+    "reach": 110,
+    "likes": 0,
+    "comments": 0,
+    "saves": 2,
+    "shares": 0,
+    "skip_rate": 0.739
+   },
+   {
+    "media_id": "18106714814662474",
+    "type": "REELS",
+    "timestamp": "2026-12-11T07:51:29+0000",
+    "views": 111,
+    "reach": 107,
+    "likes": 0,
+    "comments": 0,
+    "saves": 3,
+    "shares": 0,
+    "skip_rate": 0.783
+   },
+   {
+    "media_id": "18235206367328003",
+    "type": "REELS",
+    "timestamp": "2026-12-11T05:13:43+0000",
+    "views": 121,
+    "reach": 106,
+    "likes": 0,
+    "comments": 0,
+    "saves": 0,
+    "shares": 0,
+    "skip_rate": 0.705
+   },
+   {
+    "media_id": "18118965526848744",
+    "type": "REELS",
+    "timestamp": "2026-12-11T03:44:11+0000",
+    "views": 156,
+    "reach": 108,
+    "likes": 0,
+    "comments": 0,
+    "saves": 2,
+    "shares": 0,
+    "skip_rate": 0.509
+   }
+  ]
  }
 ]

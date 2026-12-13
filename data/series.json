@@ -1,5 +1,5 @@
 {
- "note": "GTA 6 guide series (AUTOPOST.md section S). next_part = the part number the next post in this series gets.",
+ "note": "GTA 6 guide series (AUTOPOST.md section S). next_part = the part number the next post in this series gets. next_topic = the topic already announced on the previous part's end card and caption (\"Part N+1: <topic>\"); the next post in this series must deliver it (AUTOPOST.md section S).",
  "missables": {
   "name": "Don't miss these",
   "next_part": 5,
@@ -10,14 +10,16 @@
    "Chapter 2: before Checking Out (2026-12-10)",
    "Chapter 4: before Sunset (2026-12-11)",
    "Chapter 5: no permanent missables per PlayDay/FandomWire/FinalBoss (checked 2026-12-12); finale prep already in best ending checklist"
-  ]
+  ],
+  "next_topic": ""
  },
  "hidden_controls": {
   "name": "Hidden controls",
   "next_part": 2,
   "covered": [
    "8 shortcuts: road rage, flip off, engine running, hide in car, swap shoulder, radio, turn signals, rest (2026-12-09)"
-  ]
+  ],
+  "next_topic": ""
  },
  "hidden_mechanics": {
   "name": "Mechanics the game never explains",
@@ -25,7 +27,8 @@
   "covered": [
    "Part 1: 10 things never explained: wallet cash lost on death/bust, bank at ATM, yellow X, separate Criminal Profiles, Focus from non-lethal, Pay 'n' Spray heat, cloud CCTV, register tracked cars, WAiNK car scan, Key Cloner (2026-12-12)",
    "Part 2: wanted level: hollow/flashing/red/six stars, mask before crime, change look, split up, stash weapon (2026-12-12)"
-  ]
+  ],
+  "next_topic": ""
  },
  "money": {
   "name": "Legit money tips",
@@ -35,7 +38,8 @@
    "Part 1: 8 hidden money stashes: Vice-Dale warehouse, Leroy Rook card, crab outpost bag + safe, exotic animal front, tiger motel, Kenton dives, broken-down cars (2026-12-10)",
    "Part 2: 12 safe codes: Watson Bay Safehouse 1819, Brooks Boatworks 6823, Kingpin Bowling 0300, La Cascara 6969, Sunrise RV Park 6769, Nova Auto 7777, Thirsty Wolf 1982, Janjak's 4444, Casa Guardia 1965, Saber Shipping 1122, Marbelle 955214, laundromat 62412 (2026-12-11)",
    "Part 3: 8 money methods by chapter: gang hideouts, Moses cars, store stickups, jewelry stores, Randy's Wish List, Payday Loans, Pilot Pete flights, bank vaults (2026-12-12)"
-  ]
+  ],
+  "next_topic": ""
  },
  "secrets": {
   "name": "Secrets and easter eggs",
@@ -43,14 +47,16 @@
   "covered": [
    "Part 1: 8 free hidden cars: Purple Drank Emerus (Waxman Island container), Royal Ruby Emerus (Vespucci Mansion), '97 Penumbra FF (Vespucci Island garage), Devil's Rope Gauntlet (Hog Stars Garage, Ambrosia), Enforcer Coquette (Capri Police Station), Tsunami Zorrusso (Peacock Estates), Drift car (Gellhorn Raceway back garage), '96 Infernus (Crosstown Police garage L7) (2026-12-11)",
    "Part 2: 6 secret side quests: UFO car (Alien Dreams), No Flushers / The Final Flush, Kirk's Skunk Ape, Starlet Motel missing posters, Dodos Rising, Race Against Yago (2026-12-12)"
-  ]
+  ],
+  "next_topic": ""
  },
  "unlocks": {
   "name": "Permanent unlocks worth doing",
   "next_part": 2,
   "covered": [
    "8 free legendary guns: Gun Nut SMS-01, Cruel Huntsman SM-69, Assassin Nipper .38, Crabshack VF5, Cold War 556, Drug Mule KZ-59, Conspiracist Type 9, Mercenary LMG 6 (2026-12-10)"
-  ]
+  ],
+  "next_topic": ""
  },
  "first_things": {
   "name": "Do these first",
@@ -58,6 +64,7 @@
   "covered": [
    "Part 1: 10 do-first tips: manual save, floorboard stash, feed Dolores, hoops +2% Focus, home weights, suppressor, trunk inventory, call Joey, Focus colours, dark-blue map buildings (2026-12-12)",
    "Part 2: 10 settings to change: Motion Blur 0, Camera Shake Off, Camera Bob 3, Movement Run, Targeting Partial + Aim Assist 4, Drive-By Assist On, vehicle camera High, crash cam lowest, Subtitles On, TV Game Mode (2026-12-13)"
-  ]
+  ],
+  "next_topic": ""
  }
 }

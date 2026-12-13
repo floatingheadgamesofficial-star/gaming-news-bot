@@ -38,6 +38,12 @@ Followers come from people who want the NEXT post. Every guide belongs to a seri
 - Topic inside the series: something not in its "covered" list and not in data/tips.json from the last 14 days.
 - Part number = the series' "next_part". Show it: checklist "tag": "GTA 6 • Part N"; "cta": "Follow for Part N+1!"; carousel "label": "GTA 6 • Part N", "cta": "Follow for Part N+1"; caption first line ends with "(Part N)" and the caption has "Follow @daily_gaming_news_fgh for Part N+1 👆".
 - After posting: add the topic to the series' "covered", increase "next_part", record "series" and "part" in data/posted.json.
+- NAME THE NEXT PART (2026-12-13 morning review; this OVERRIDES the plain "Follow for Part N+1" wording above and in the task prompts). Why: ~3,000 guide views since 2026-12-11 with "Follow for Part N+1" brought 0 net follows (4 -> 3), so the follow line must promise something concrete.
+  1. If the series has a non-empty "next_topic" in data/series.json, THIS post must deliver that topic (it was promised on the last part). Only if it fails the 2-source fact check, pick the closest verifiable topic and say "(swapped: <reason>)" in data/posted.json.
+  2. Before rendering, pick the topic for Part N+1 of the same series: something real players search for (data/trends.md, FORMULAS.md, a quick web search), not in "covered". Write it as a short stake-driven label, max 16 characters ("Free hidden cars", "$50K safe codes", "Chapter 5 traps").
+  3. On screen: checklist "cta" and slideshow "cta" = "Part N+1: <label> • Follow" (max ~29 characters; tested 2026-12-13, fits both templates). Keep slideshow "end_title" "Save this".
+  4. Caption: replace "Follow @daily_gaming_news_fgh for Part N+1 👆" with "Part N+1: <label, a few words more if useful>. Follow @daily_gaming_news_fgh so it lands in your feed 👆".
+  5. Save the label as the series' "next_topic" in data/series.json in the record commit (clear it when that part is posted and set the new one).
 Series: missables (what you lose forever before a point of no return, by chapter or mission), hidden_controls (button grids, section H4c grid style), hidden_mechanics (systems the game never explains), money (legit ways to earn or save cash, no glitches), secrets (easter eggs, hidden places and items), unlocks (permanent unlocks and upgrades worth doing), first_things (settings and things to do first).
 
 ### First second
