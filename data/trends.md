@@ -90,3 +90,23 @@ Result: all GTA 6 again. Secret side missions and free-item locations lead on In
 | Free property | "Hot dog stand gets you a free mansion" | 111K TikTok (170x) |
 | Car location | "Where to find the pink Banshee" | 300K TikTok (132x) |
 Takeaway: secret side quests (used for secrets Part 2 tonight), secret locations/restricted areas, collectibles, chapter missables. Skip glitches.
+
+## 2026-12-13 21:50 run (vidIQ outlier search "GTA 6 tips, secrets, mistakes, money, missables and hidden guides", posts since 6 Dec, min 50K views, sorted by outlier score; 5 credits, ~17 left until 2027-01-10)
+Result: all GTA 6 again. Chapter/free-roam advice and step-by-step "where to find X" guides lead.
+
+| Theme | Example hooks (theirs, paraphrased) | Views (x creator's median) |
+|---|---|---|
+| Which chapter to free roam | "Best free roam chapter is Chapter 4" | 160K IG (522x) |
+| Secret location | "Secret prison blueprint / hidden tunnel" | 171K IG (118x) |
+| Collectible watch | "Watch at Ocean Beach on Koko Boulevard" | 67K IG (105x) |
+| Chapter missables | "5 things to do before you leave Chapter 3" | 73K IG (87x) |
+| Mechanics series | "Unexplained Mechanics Pt. 3" (numbered parts) | 1.9M IG (69x) |
+| Unique vehicle (glitch: SKIP) | "The ONLY bulletproof car" | 159K IG (67x) |
+| Money + legendary spots | "4 secret legendary locations & $91,000" | 218K IG (65x) |
+| Ultimate Edition warning | "Grab #2 before it's gone" | 122K IG (55x) |
+| Restricted area | "Enter the military airbase with zero stars" | 3.2M TikTok (1232x) |
+| Car restoration quest | "3 wrecks -> 1 classic, don't miss step 1" | 259K TikTok (485x) |
+| Heist walkthrough | "I robbed $1,000,000 undetected" | 404K TikTok (287x) |
+| Robbery vehicles | "5 best vehicles to rob the biggest banks" | 241K TikTok (254x) |
+| Which chapter to stay in | "STOP! You're in the wrong chapter" | 2.6M TikTok (219x) |
+Takeaway: a numbered "Unexplained Mechanics Pt. N" series hit 1.9M on IG, so our numbered parts match a proven pattern. Next candidates: watches (used for secrets Part 4 tonight), best chapter to free roam (first_things), Ultimate Edition chapter-limited perks, restricted areas, Wyman car restorations (unlocks). Skip glitches.

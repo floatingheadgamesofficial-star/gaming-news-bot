@@ -739,5 +739,35 @@
   "reel_media_id": "18118880648171592",
   "story_media_id": "17949553836368641",
   "note": "Caption typo: 'Dexterto' should read 'Dexerto'. Iguana wager amount left out (GameRiv $250 vs MetaForge $1,000)."
+ },
+ {
+  "date": "2026-12-13",
+  "time": "21:55",
+  "slot": "21:50",
+  "type": "guide",
+  "format": "slideshow",
+  "series": "secrets",
+  "part": 4,
+  "theme": "sunset",
+  "bg_image": "data/ai/ai-money-penthouse.jpg (AI cover) + vice-city-15, vice-city-11, vice-city-02, vice-city-26, leonida-keys-02, mount-kalaga-national-park-06",
+  "headline": "YOU MISSED RARE WATCHES: 6 spots for GTA 6's hidden luxury watches",
+  "topic": "6 luxury watch spots: Belpoint capsized yacht (safe 731997), Luxx Artemis Heights penthouse (Koko Blvd), Coconut Cove Court 2 villas (Capri), Ocean Sound Road mansion (Catalan Key), VR gamer house safe (Key Lento Marina), Lake Tallaloko cabin. Delivers the 'Rare watches' topic promised on Part 3",
+  "next_topic": "Ghost spots",
+  "is_ai_generated": true,
+  "evidence": [
+   "Windsor last 7 days: previous guide post was hidden_mechanics (19:40), so a different series; secrets had next_topic 'Rare watches' promised on Part 3 (129 views / 4 saves / 52% skip); first_things Part 3 considered but 'beginner mistakes' items mostly overlapped covered parts or had only one source",
+   "vidIQ outlier search 2026-12-13 (5 credits): 'watch at Ocean Beach on Koko Boulevard' 67K IG (105x), plus chapter/free-roam and secret-location guides leading",
+   "data/trends.md: collectible watch 64-65K IG (~100x) on 2026-12-11 and 2026-12-12; '$1.4M watch on a wrecked yacht' 142K TikTok (94x) on 2026-12-10",
+   "FORMULAS.md: exact place + payoff, number in the hook"
+  ],
+  "sources": [
+   "https://www.keengamer.com/articles/guides/gta-6-all-34-luxury-watches-locations/",
+   "https://beebom.com/gta-6-luxury-watches-locations/",
+   "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/",
+   "https://gamesfuze.com/locations/gta-6-how-to-get-a-luxury-watch-locations/"
+  ],
+  "reel_media_id": "18121712393609216",
+  "story_media_id": "17996895924078598",
+  "note": "Items kept only where KeenGamer and Beebom agree on place; penthouse, roof-balcony and VR-safe items also match PowerPyx/GamesFuze. Images show the place type (marina yachts, tower, villa, pool mansion, Keys town, river forest), not the exact spot."
  }
 ]
