@@ -1,0 +1,24 @@
+{
+ "label": "GTA 6 • Part 3",
+ "hook_top": "YOU MISSED",
+ "hook_hl": "8 SECRETS",
+ "hook_sub": "Hidden easter eggs in GTA 6, some pay out",
+ "cover": "data/screens/art-jason-and-lucia-beach-phone.jpg",
+ "cover_focus": 45,
+ "cover_poster": false,
+ "items": [
+  {"title": "Old Vice City", "detail": "Hit 12 power stations: a 2002 Vice City + Tommy's shirt", "img": "data/screens/vice-city-01.jpg", "focus": 50},
+  {"title": "Silent Hill hotel", "detail": "Marbelle Hotel, south Crosstown: fog, then a safe with cash + a watch", "img": "data/screens/vice-city-27.jpg", "focus": 50},
+  {"title": "Dexter's kit", "detail": "Trinity Apartments roof, Washington Island: knife, rope, tape", "img": "data/screens/jason-and-lucia-10.jpg", "focus": 50},
+  {"title": "Arthur's hat", "detail": "Yard sale, south Port Gellhorn: buy his cowboy hat for $35", "img": "data/screens/port-gellhorn-06.jpg", "focus": 50},
+  {"title": "Brian's Eclipse", "detail": "Villa garage on Vespucci Island: take the car and keep it", "img": "data/screens/vice-city-24.jpg", "focus": 50},
+  {"title": "Jet ski dog", "detail": "Get stranded at sea: a dog on a jet ski saves you, about $1,200", "img": "data/screens/leonida-keys-05.jpg", "focus": 50},
+  {"title": "Michael's boat", "detail": "By Jason's Key Lento house: its GPS still shows Los Santos", "img": "data/screens/jason-duval-03.jpg", "focus": 50},
+  {"title": "A real Easter egg", "detail": "Radio tower north of Hamlet: grab the egg at the top, throw it", "img": "data/screens/ambrosia-04.jpg", "focus": 50}
+ ],
+ "cta": "Part 4: Rare watches • Follow",
+ "end_title": "Save this",
+ "theme": "violet",
+ "credit": "Screenshots and artwork: Rockstar Games",
+ "music": "chill"
+}
