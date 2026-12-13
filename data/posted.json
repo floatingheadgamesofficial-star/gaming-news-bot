@@ -623,5 +623,35 @@
   "evidence": "Windsor last 7d: hidden_mechanics Part 1 checklist 240 views, first_things Part 1 checklist 167 views/125 reach (highest last part among eligible series; secrets was the previous guide, missables has no chapters left), missables Part 4 156; checklists avg ~171 vs slideshows ~114 (2026-12-12 review). FORMULAS.md: 'settings to change first'/'STOP' hook + number. data/trends.md: 'STOP! You're in the wrong chapter' 2.6M TikTok (first_things-style hook). No vidIQ call (not the 21:50 run).",
   "reel_media_id": "18107775242355486",
   "story_media_id": "18158937400534491"
+ },
+ {
+  "date": "2026-12-13",
+  "time": "11:50",
+  "slot": "11:40",
+  "type": "guide",
+  "format": "checklist",
+  "series": "hidden_mechanics",
+  "part": 3,
+  "theme": "crimson",
+  "anim": "stamp",
+  "bg_image": "data/screens/jason-and-lucia-13.jpg",
+  "headline": "DON'T IGNORE LUCIA",
+  "topic": "10 bond rules: 4 levels, D-pad Right check, R2 hold hands, answer texts, joint robberies, activities, bed together, food, play both, never run them over",
+  "sources": [
+   "https://www.videogameschronicle.com/guide/gta-6-jason-lucia-relationship-levels-explained-how-to-improve-jason-and-lucias-relationship/",
+   "https://www.keengamer.com/articles/guides/gta-6-relationship-guide-how-to-raise-jason-and-lucias-bond/",
+   "https://games.gg/grand-theft-auto-vi/guides/how-to-build-jason-and-lucia-bond-in-gta-6/",
+   "https://gamesfuze.com/guides/how-to-stop-lucia-and-jasons-relationship-from-decreasing-in-gta-6/"
+  ],
+  "evidence": [
+   "Windsor last 7d: hidden_mechanics Part 1 checklist 240 views / 45.2% skip (best since best-ending Reel); checklists avg ~169 vs slideshows ~123",
+   "data/trends.md 2026-12-11: 'Permanent relationship boost for Jason and Lucia' 196K IG (104x median)",
+   "FORMULAS.md: one-screen list with a number + 'never explains' curiosity hook",
+   "Previous guide post was first_things (08:40), so a different series"
+  ],
+  "next_part_label": "Stat boosts",
+  "commit": "14d88048e2ff9c851b75ce818cbd60535d82a989",
+  "reel_media_id": "18185420122432018",
+  "story_media_id": "18008925447040865"
  }
 ]
