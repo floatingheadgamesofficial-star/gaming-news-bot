@@ -1,0 +1,74 @@
+{
+ "tag": "GTA 6 • Part 4",
+ "music": "drive",
+ "theme": "mint",
+ "anim": "scan",
+ "bg_image": "data/screens/jason-duval-15.jpg",
+ "hook": [
+  "DON'T MISS",
+  "THESE BOOSTS"
+ ],
+ "hook_hl": 1,
+ "strip": "10 stat boosts",
+ "strip_side": "One is missable in Ch. 1",
+ "cta": "Part 5: Pro vs Psycho • Follow",
+ "sources": [
+  "Beebom",
+  "MetaForge",
+  "GameRiv",
+  "Push Square",
+  "VGC"
+ ],
+ "items": [
+  {
+   "icon": "👽",
+   "title": "UFO quest: ALL 3",
+   "detail": "Ch. 2: flashing car near Starlet Motel"
+  },
+  {
+   "icon": "😈",
+   "title": "Circles of Hell: HP",
+   "detail": "N. Port Gellhorn, 12-4 AM, alone"
+  },
+  {
+   "icon": "🚽",
+   "title": "Final Flush: Stamina",
+   "detail": "Scan No Flushers poster, reply TRUTH"
+  },
+  {
+   "icon": "🍄",
+   "title": "Mushrooms: Stamina",
+   "detail": "??? box by east Lake Tallaloko"
+  },
+  {
+   "icon": "🍓",
+   "title": "Kyle's berry: Stamina",
+   "detail": "Collect Chemicals for Kyle: Eat it"
+  },
+  {
+   "icon": "🥃",
+   "title": "Shirley's Rum: Focus",
+   "detail": "Ch. 1 Key Lento, before Tourist Trap"
+  },
+  {
+   "icon": "🦎",
+   "title": "Iguana bet: Focus",
+   "detail": "Woods east of Port Gellhorn: win"
+  },
+  {
+   "icon": "🧠",
+   "title": "Project Rumba: Focus",
+   "detail": "Ch. 3, IAA Black Site bunker"
+  },
+  {
+   "icon": "🎯",
+   "title": "Shooting ranges",
+   "detail": "Range challenges raise Focus"
+  },
+  {
+   "icon": "🎣",
+   "title": "Fish + meditate",
+   "detail": "Both build max Focus"
+  }
+ ]
+}
