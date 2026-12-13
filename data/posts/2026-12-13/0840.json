@@ -1,0 +1,74 @@
+{
+ "tag": "GTA 6 • Part 2",
+ "music": "drive",
+ "theme": "ocean",
+ "anim": "fill",
+ "bg_image": "data/screens/jason-duval-19.jpg",
+ "hook": [
+  "STOP PLAYING",
+  "ON DEFAULTS"
+ ],
+ "hook_hl": 1,
+ "strip": "10 settings to fix",
+ "strip_side": "Smoother aim, no blur",
+ "cta": "Follow for Part 3!",
+ "sources": [
+  "KeenGamer",
+  "MetaForge",
+  "Dexerto",
+  "Red Bull",
+  "GamesFuze"
+ ],
+ "items": [
+  {
+   "icon": "🌀",
+   "title": "Motion Blur: 0",
+   "detail": "Display tab: no smear on fast turns"
+  },
+  {
+   "icon": "📷",
+   "title": "Camera Shake: Off",
+   "detail": "Steadier aim, less motion sickness"
+  },
+  {
+   "icon": "🎥",
+   "title": "Camera Bob: 3",
+   "detail": "Default 10: drop to 3 or lower"
+  },
+  {
+   "icon": "🏃",
+   "title": "Movement: Run",
+   "detail": "Default Walk: no more L3 to sprint"
+  },
+  {
+   "icon": "🎯",
+   "title": "Targeting: Partial",
+   "detail": "Aim Assist Strength at 4"
+  },
+  {
+   "icon": "🚗",
+   "title": "Drive-By Assist: On",
+   "detail": "Easier shots from the car"
+  },
+  {
+   "icon": "⬆️",
+   "title": "Vehicle camera: High",
+   "detail": "All Vehicles: see more road"
+  },
+  {
+   "icon": "💥",
+   "title": "Crash cam: lowest",
+   "detail": "No cinematic cuts mid-chase"
+  },
+  {
+   "icon": "💬",
+   "title": "Subtitles: On",
+   "detail": "Default Mission Only: hear it all"
+  },
+  {
+   "icon": "📺",
+   "title": "TV: Game Mode",
+   "detail": "Motion smoothing off: less lag"
+  }
+ ]
+}
