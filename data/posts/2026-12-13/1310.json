@@ -1,0 +1,8 @@
+{"question": "Which GTA 6 region would you explore first?",
+ "highlight": "explore first",
+ "options": ["Vice City", "Leonida Keys", "Grassrivers", "Mount Kalaga"],
+ "theme": "night",
+ "bg_image": "data/screens/art-vice-city-postcard-phone.jpg",
+ "bg_y": -250,
+ "cta": "Comment A, B, C or D 👇",
+ "label": "Question", "sub": "Daily question", "music": "chill", "duration": 7}
