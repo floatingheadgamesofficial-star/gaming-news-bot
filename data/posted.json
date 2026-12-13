@@ -653,5 +653,28 @@
   "commit": "14d88048e2ff9c851b75ce818cbd60535d82a989",
   "reel_media_id": "18185420122432018",
   "story_media_id": "18008925447040865"
+ },
+ {
+  "date": "2026-12-13",
+  "time": "13:15",
+  "slot": "13:10",
+  "type": "question",
+  "format": "question",
+  "headline": "Which GTA 6 region would you explore first?",
+  "options": [
+   "Vice City",
+   "Leonida Keys",
+   "Grassrivers",
+   "Mount Kalaga"
+  ],
+  "theme": "night",
+  "bg_image": "data/screens/art-vice-city-postcard-phone.jpg",
+  "note": "No big GTA 6 news in last 24h: latest patch is bug fixes only (no new content); 60M sales is a third-party estimate, not official; online/DLC talk is rumor.",
+  "sources": [
+   "https://www.pcgamer.com/games/grand-theft-auto/gta6-map",
+   "https://www.gamesradar.com/games/grand-theft-auto/gta-6-locations"
+  ],
+  "reel_media_id": "18139654489778831",
+  "story_media_id": "17887733988528142"
  }
 ]
