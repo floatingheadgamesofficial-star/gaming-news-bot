@@ -54,9 +54,10 @@
  },
  "first_things": {
   "name": "Do these first",
-  "next_part": 2,
+  "next_part": 3,
   "covered": [
-   "Part 1: 10 do-first tips: manual save, floorboard stash, feed Dolores, hoops +2% Focus, home weights, suppressor, trunk inventory, call Joey, Focus colours, dark-blue map buildings (2026-12-12)"
+   "Part 1: 10 do-first tips: manual save, floorboard stash, feed Dolores, hoops +2% Focus, home weights, suppressor, trunk inventory, call Joey, Focus colours, dark-blue map buildings (2026-12-12)",
+   "Part 2: 10 settings to change: Motion Blur 0, Camera Shake Off, Camera Bob 3, Movement Run, Targeting Partial + Aim Assist 4, Drive-By Assist On, vehicle camera High, crash cam lowest, Subtitles On, TV Game Mode (2026-12-13)"
   ]
  }
 }

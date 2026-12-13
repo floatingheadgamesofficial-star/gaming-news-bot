@@ -599,5 +599,29 @@
   "bg_image": "data/screens/art-leonida-map-poster.jpg (cover) + ambrosia-02, jason-duval-04, grassrivers-06, port-gellhorn-01, leonida-keys-04, jason-duval-02",
   "reel_media_id": "17972890497199819",
   "story_media_id": "18134860162842044"
+ },
+ {
+  "date": "2026-12-13",
+  "time": "08:45",
+  "slot": "08:40",
+  "type": "guide",
+  "format": "checklist",
+  "series": "first_things",
+  "part": 2,
+  "theme": "ocean",
+  "anim": "fill",
+  "bg_image": "data/screens/jason-duval-19.jpg",
+  "headline": "STOP PLAYING ON DEFAULTS",
+  "topic": "10 settings to change first",
+  "sources": [
+   "https://keengamer.com/articles/guides/best-gta-6-settings-to-change-first-motion-blur-aim-and-ps5-pro",
+   "https://metaforge.app/gta-6/gta-6-best-settings-what-to-change-before-you-play",
+   "https://www.dexerto.com/wikis/gta-6/best-console-settings/",
+   "https://www.redbull.com/us-en/gta-6-best-settings-ps5-xbox",
+   "https://gamesfuze.com/how-to/gta-6-best-settings-to-change-before-you-play-ps5-xbox/"
+  ],
+  "evidence": "Windsor last 7d: hidden_mechanics Part 1 checklist 240 views, first_things Part 1 checklist 167 views/125 reach (highest last part among eligible series; secrets was the previous guide, missables has no chapters left), missables Part 4 156; checklists avg ~171 vs slideshows ~114 (2026-12-12 review). FORMULAS.md: 'settings to change first'/'STOP' hook + number. data/trends.md: 'STOP! You're in the wrong chapter' 2.6M TikTok (first_things-style hook). No vidIQ call (not the 21:50 run).",
+  "reel_media_id": "18107775242355486",
+  "story_media_id": "18158937400534491"
  }
 ]
