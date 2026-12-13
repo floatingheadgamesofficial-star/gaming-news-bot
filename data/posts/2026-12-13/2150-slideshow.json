@@ -1,0 +1,22 @@
+{
+ "label": "GTA 6 • Part 4",
+ "hook_top": "YOU MISSED",
+ "hook_hl": "RARE WATCHES",
+ "hook_sub": "6 spots for GTA 6's hidden luxury watches",
+ "cover": "data/ai/ai-money-penthouse.jpg",
+ "cover_focus": 50,
+ "cover_poster": false,
+ "items": [
+  {"title": "Wrecked yacht", "detail": "Capsized yacht, south tip of Belpoint: safe code 731997", "img": "data/screens/vice-city-15.jpg", "focus": 50},
+  {"title": "Penthouse watch", "detail": "Luxx Artemis Heights, Koko Blvd: west lift up, terrace by the couch", "img": "data/screens/vice-city-11.jpg", "focus": 50},
+  {"title": "Two in one trip", "detail": "Coconut Cove Court, west Capri: 2 villas, one upstairs in each", "img": "data/screens/vice-city-02.jpg", "focus": 50},
+  {"title": "Rooftop mansion", "detail": "End of Ocean Sound Road, Catalan Key: climb up to the pool balcony", "img": "data/screens/vice-city-26.jpg", "focus": 50},
+  {"title": "VR gamer's safe", "detail": "Gamer's house by Key Lento Marina: small safe near the bathroom", "img": "data/screens/leonida-keys-02.jpg", "focus": 50},
+  {"title": "Lake cabin", "detail": "Wooden cabin west of Lake Tallaloko: upstairs bedside table", "img": "data/screens/mount-kalaga-national-park-06.jpg", "focus": 50}
+ ],
+ "cta": "Part 5: Ghost spots • Follow",
+ "end_title": "Save this",
+ "theme": "sunset",
+ "credit": "Screenshots: Rockstar Games • Cover made with AI",
+ "music": "drive"
+}
