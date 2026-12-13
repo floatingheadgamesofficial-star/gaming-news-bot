@@ -676,5 +676,34 @@
   ],
   "reel_media_id": "18139654489778831",
   "story_media_id": "17887733988528142"
+ },
+ {
+  "date": "2026-12-13",
+  "time": "15:55",
+  "slot": "15:50",
+  "type": "guide",
+  "format": "slideshow",
+  "series": "secrets",
+  "part": 3,
+  "theme": "violet",
+  "bg_image": "data/screens/art-jason-and-lucia-beach-phone.jpg (cover) + vice-city-01, vice-city-27, jason-and-lucia-10, port-gellhorn-06, vice-city-24, leonida-keys-05, jason-duval-03, ambrosia-04",
+  "headline": "YOU MISSED 8 SECRETS: hidden easter eggs in GTA 6, some pay out",
+  "topic": "8 easter eggs: 2002 Vice City portal (12 power stations, Tommy shirt), Marbelle Hotel Silent Hill (cash + watch), Dexter's roof kit, Arthur's hat $35, Brian's Eclipse, jet ski dog ~$1,200, Michael's boat, literal Easter egg on Hamlet radio tower",
+  "sources": [
+   "https://beebom.com/gta-6-easter-eggs/",
+   "https://gamertagmythras.com/blog/gta-6/gta-6-easter-eggs-secrets",
+   "https://fandomwire.com/most-exciting-gta-6-easter-eggs-you-cant-miss-ranked/",
+   "https://theloadout.com/gta-6-easter-eggs-23-secrets-players-have-found-in-leonida"
+  ],
+  "evidence": [
+   "Windsor last 4d: secrets Part 2 slideshow 155 views / 119 reach / 6 saves / 51.3% skip = best slideshow and most saves; previous guide was hidden_mechanics (11:40), so a different series",
+   "data/trends.md 2026-12-11/12: easter egg mystery 3.2M TikTok (153x), 'Never visit this woman at midnight' haunted egg 959K IG (72x), secret side missions 912K IG",
+   "FORMULAS.md: number + 'you missed'/hidden hook",
+   "No vidIQ call (15:50 run)"
+  ],
+  "next_part_label": "Rare watches",
+  "commit": "17a39b28b33546229a4377aa0c8ff6e5eb38ea0a",
+  "reel_media_id": "18133429376303358",
+  "story_media_id": "17922327711550371"
  }
 ]
