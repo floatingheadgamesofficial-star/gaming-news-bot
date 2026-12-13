@@ -705,5 +705,39 @@
   "commit": "17a39b28b33546229a4377aa0c8ff6e5eb38ea0a",
   "reel_media_id": "18133429376303358",
   "story_media_id": "17922327711550371"
+ },
+ {
+  "date": "2026-12-13",
+  "time": "19:40",
+  "slot": "19:40",
+  "type": "guide",
+  "format": "checklist",
+  "series": "hidden_mechanics",
+  "part": 4,
+  "theme": "mint",
+  "anim": "scan",
+  "bg_image": "data/screens/jason-duval-15.jpg",
+  "headline": "DON'T MISS THESE BOOSTS: 10 permanent stat boosts in GTA 6",
+  "topic": "10 permanent stat boosts: UFO quest (all 3), Circles of Hell (Health), Final Flush, Mushroom Trip, Kyle's strawberry (Stamina), Shirley's Rum, iguana bet, Project Rumba, shooting ranges, fishing/meditation (Focus). Delivers the 'Stat boosts' topic promised on Part 3",
+  "next_topic": "Pro vs Psycho",
+  "evidence": [
+   "Windsor last 7 days: hidden_mechanics leads the series (Part 1 240 views/45% skip, Part 3 145 views/54% skip in ~16 h); checklists avg ~169 views vs slideshows ~123",
+   "Previous guide post was secrets (15:50), so a different series",
+   "data/series.json: hidden_mechanics next_topic 'Stat boosts' promised on Part 3",
+   "data/trends.md: 'Permanent relationship boost' 196K IG (104x), '40+ secret mechanics' 105K TikTok, 'Psycho to Professional' 188K TikTok (Part 5 label)",
+   "FORMULAS.md #2: permanent unlocks with max-focus payoff (50.6K likes)"
+  ],
+  "sources": [
+   "https://beebom.com/all-gta-6-permanent-stat-boost-missions/",
+   "https://metaforge.app/gta-6/gta-6-permanent-upgrades",
+   "https://gameriv.com/gta-6-permanent-stat-upgrades/",
+   "https://www.pushsquare.com/guides/gta-6-permanent-stat-boosts",
+   "https://www.videogameschronicle.com/guide/gta-6-permanent-stat-boosts-all-missions-and-activities-to-increase-health-stamina-and-focus/",
+   "https://www.dexerto.com/wikis/gta-6/permanent-stat-upgrades/",
+   "https://gamesfuze.com/locations/gta-6-all-permanent-stat-increase-missions-locations/"
+  ],
+  "reel_media_id": "18118880648171592",
+  "story_media_id": "17949553836368641",
+  "note": "Caption typo: 'Dexterto' should read 'Dexerto'. Iguana wager amount left out (GameRiv $250 vs MetaForge $1,000)."
  }
 ]
