@@ -798,5 +798,37 @@
   ],
   "reel_media_id": "18351446833285520",
   "story_media_id": "17917476945664676"
+ },
+ {
+  "date": "2026-12-14",
+  "time": "11:46",
+  "slot": "11:40",
+  "type": "guide",
+  "format": "checklist",
+  "series": "secrets",
+  "part": 5,
+  "theme": "violet",
+  "anim": "scan",
+  "bg_image": "data/screens/grassrivers-08.jpg",
+  "headline": "Never drive here at 1AM: 8 ghost spots in GTA 6",
+  "topic": "8 ghost spots: St. Lucia lighthouse ghosts, ghost ship Cursed Knife, Lummox County roadside ghost girl, green fog, Call Out haunted car, burning car, Rita in Grayson, Haymarket clown elevator",
+  "next_topic_delivered": "Ghost spots",
+  "next_topic_set": "Secret bunkers",
+  "evidence": [
+   "Windsor last 7d: series last-part views first_things 161, hidden_mechanics 173 (previous guide, skipped), missables 157 (nothing left), money 119, secrets 116; secrets chosen to deliver promised 'Ghost spots' (first_things 'mistakes' topic failed 2-source check: items too thin/overlapping)",
+   "data/trends.md 2026-12-12: haunted easter egg 'Never visit this woman at midnight' 959K IG (72x)",
+   "FORMULAS.md: stakes hook + number + one-screen checklist"
+  ],
+  "sources": [
+   "https://www.videogameschronicle.com/guide/all-paranormal-and-creepy-missions-in-gta-6/",
+   "https://www.keengamer.com/articles/guides/gta-6-ghost-girl-location-and-haunted-car-walkthrough/",
+   "https://www.dexerto.com/wikis/gta-6/easter-eggs/haunted-car/",
+   "https://fandomwire.com/most-creepy-easter-eggs-in-gta-6-ranked/",
+   "https://www.dreadcentral.com/editorials/598519/gta-6-horror-easter-eggs-2/",
+   "https://theloadout.com/gta-6-easter-eggs-23-secrets-players-have-found-in-leonida"
+  ],
+  "note": "Caption item 8 merges two sources' elevator details (Loadout: left lift Out of Order + balloon; FandomWire: one out of order, the other full of balloons); on-screen text is correct.",
+  "reel_media_id": "18124704877948676",
+  "story_media_id": "18047927756842108"
  }
 ]
