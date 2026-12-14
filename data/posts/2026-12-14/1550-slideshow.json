@@ -1,0 +1,25 @@
+{
+ "label": "GTA 6 • Part 6",
+ "hook_top": "STOP WASTING",
+ "hook_hl": "YOUR FOCUS",
+ "hook_sub": "9 Focus tricks GTA 6 never explains",
+ "cover": "data/screens/art-jason-and-lucia-rooftop-phone.jpg",
+ "cover_focus": 45,
+ "cover_poster": false,
+ "items": [
+  {"title": "Unlock it early", "detail": "Comes in Down to Earth (Ch. 1). Click L3 + R3 to use it", "img": "data/screens/jason-duval-08.jpg", "focus": 50},
+  {"title": "Red vs yellow", "detail": "Red spots kill, yellow spots only take them down", "img": "data/screens/lucia-caminos-13.jpg", "focus": 50},
+  {"title": "Spot the loot", "detail": "Valuables light up, so you know what to grab in a robbery", "img": "data/screens/jason-and-lucia-15.jpg", "focus": 50},
+  {"title": "Stop the car", "detail": "Shows a car's tires, engine and fuel tank to shoot", "img": "data/screens/jason-and-lucia-19.jpg", "focus": 50},
+  {"title": "Find the cops", "detail": "Wanted? Focus tracks the police officers near you", "img": "data/screens/jason-duval-07.jpg", "focus": 50},
+  {"title": "Drink up", "detail": "Coffee, tea and items with the Focus icon refill it faster", "img": "data/screens/jason-duval-06.jpg", "focus": 50},
+  {"title": "Shower or sleep", "detail": "A shower or a sleep at the safehouse restores Focus", "img": "data/screens/art-jason-and-lucia-motel.jpg", "focus": 50},
+  {"title": "Adrenaline", "detail": "Saves you in a tough fight: it boosts your Focus for a while", "img": "data/screens/jason-duval-16.jpg", "focus": 50},
+  {"title": "Raise it for good", "detail": "Shooting ranges, golf, pool and fishing grow your max Focus", "img": "data/screens/jason-duval-03.jpg", "focus": 50}
+ ],
+ "cta": "Part 7: Phone tricks • Follow",
+ "end_title": "Save this",
+ "theme": "ocean",
+ "credit": "Screenshots and artwork: Rockstar Games",
+ "music": "drive"
+}
