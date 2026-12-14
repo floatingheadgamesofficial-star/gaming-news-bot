@@ -1690,5 +1690,124 @@
     "skip_rate": 0.569
    }
   ]
+ },
+ {
+  "date": "2026-12-14",
+  "taken_sgt": "21:55",
+  "review": "night",
+  "followers": 3,
+  "media_count": 40,
+  "cache_age": null,
+  "note": "last_2dT/last_7dT pulls; 11:40 secrets Part 5 ghost-spots Reel 18124704877948676 is not returned by Windsor at all (showed 6 views/4 reach at 19:40); 13:10 question Reel never published; 21:50 run still in progress; 0 comments in 7 days",
+  "posts": [
+   {
+    "media_id": "18107775242355486",
+    "type": "REELS",
+    "timestamp": "2026-12-13T00:46:09+0000",
+    "views": 161,
+    "reach": 110,
+    "likes": 1,
+    "comments": 0,
+    "saves": 3,
+    "shares": 0,
+    "skip_rate": 0.587
+   },
+   {
+    "media_id": "18185420122432018",
+    "type": "REELS",
+    "timestamp": "2026-12-13T03:44:33+0000",
+    "views": 149,
+    "reach": 112,
+    "likes": 0,
+    "comments": 0,
+    "saves": 1,
+    "shares": 0,
+    "skip_rate": 0.54
+   },
+   {
+    "media_id": "18139654489778831",
+    "type": "REELS",
+    "timestamp": "2026-12-13T05:13:25+0000",
+    "views": 16,
+    "reach": 14,
+    "likes": 0,
+    "comments": 0,
+    "saves": 0,
+    "shares": 0,
+    "skip_rate": 0.714
+   },
+   {
+    "media_id": "18133429376303358",
+    "type": "REELS",
+    "timestamp": "2026-12-13T07:55:32+0000",
+    "views": 129,
+    "reach": 117,
+    "likes": 1,
+    "comments": 0,
+    "saves": 4,
+    "shares": 0,
+    "skip_rate": 0.522
+   },
+   {
+    "media_id": "18118880648171592",
+    "type": "REELS",
+    "timestamp": "2026-12-13T11:46:36+0000",
+    "views": 173,
+    "reach": 121,
+    "likes": 3,
+    "comments": 0,
+    "saves": 4,
+    "shares": 0,
+    "skip_rate": 0.537
+   },
+   {
+    "media_id": "18121712393609216",
+    "type": "REELS",
+    "timestamp": "2026-12-13T13:59:11+0000",
+    "views": 119,
+    "reach": 103,
+    "likes": 0,
+    "comments": 0,
+    "saves": 3,
+    "shares": 0,
+    "skip_rate": 0.716
+   },
+   {
+    "media_id": "18351446833285520",
+    "type": "REELS",
+    "timestamp": "2026-12-14T00:44:56+0000",
+    "views": 179,
+    "reach": 113,
+    "likes": 0,
+    "comments": 0,
+    "saves": 0,
+    "shares": 0,
+    "skip_rate": 0.568
+   },
+   {
+    "media_id": "18114109639917983",
+    "type": "REELS",
+    "timestamp": "2026-12-14T07:55:48+0000",
+    "views": 95,
+    "reach": 80,
+    "likes": 0,
+    "comments": 0,
+    "saves": 1,
+    "shares": 0,
+    "skip_rate": 0.458
+   },
+   {
+    "media_id": "18657337198022159",
+    "type": "REELS",
+    "timestamp": "2026-12-14T11:45:08+0000",
+    "views": 85,
+    "reach": 60,
+    "likes": 2,
+    "comments": 0,
+    "saves": 0,
+    "shares": 0,
+    "skip_rate": 0.536
+   }
+  ]
  }
 ]
