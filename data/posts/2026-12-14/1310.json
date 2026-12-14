@@ -1,0 +1,7 @@
+{"question": "How would you rate GTA 6 out of 10?",
+ "highlight": "out of 10",
+ "options": ["10/10", "8-9", "6-7", "Under 6"],
+ "theme": "ocean",
+ "bg_image": "data/screens/art-jason-and-lucia-rooftop-phone.jpg",
+ "bg_y": -60,
+ "label": "Question", "sub": "Daily question", "music": "chill"}
