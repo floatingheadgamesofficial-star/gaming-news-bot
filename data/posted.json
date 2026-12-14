@@ -854,7 +854,7 @@
   "evidence": "Windsor last 3 days: hidden_mechanics leads (Part 5 Pro vs Psycho 177 views, Part 4 stat boosts 173, Part 1 240) vs secrets 117-155; series next_topic 'Focus tricks' promised on Part 5; data/trends.md 2026-12-13: numbered 'Unexplained Mechanics Pt. N' series 1.9M IG (69x). Previous guide post was secrets, so a different series. Every item agreed by 2+ guides (unlock: Shacknews+Dot; colours: Beebom+GTABase; loot: Beebom+GTABase+Player.One; vehicle parts: Beebom+GTABase+Dot; cops: Beebom+GTABase+Dot; drinks: Red Bull+GTABase+Shacknews+Dot; shower/sleep: Red Bull+GTABase; adrenaline: Red Bull+GTABase; max Focus: GTABase+Dot+Red Bull). Disputed/one-source facts left out (drain outside combat, door colours, unlimited-Focus cheat).",
   "next_topic_set": "Phone tricks",
   "reel_media_id": "18114109639917983",
-  "story_media_id": null,
-  "note": "Story create_story failed: 'Das Medium mit der ID 18085659473404486 kann nicht gefunden werden' (media not found). Windsor story list (cached) showed no new story; retry after 30 min per section E."
+  "story_media_id": "18137880542506910",
+  "note": "Story first attempt failed ('media 18085659473404486 not found'); Windsor story list showed none, so retried once at 16:26 SGT after 30 min: published."
  }
 ]
