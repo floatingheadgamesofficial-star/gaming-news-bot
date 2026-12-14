@@ -856,5 +856,33 @@
   "reel_media_id": "18114109639917983",
   "story_media_id": "18137880542506910",
   "note": "Story first attempt failed ('media 18085659473404486 not found'); Windsor story list showed none, so retried once at 16:26 SGT after 30 min: published."
+ },
+ {
+  "date": "2026-12-14",
+  "slot": "19:40",
+  "time": "19:50",
+  "type": "guide",
+  "format": "checklist",
+  "series": "secrets",
+  "part": 6,
+  "theme": "night",
+  "anim": "fill",
+  "bg_image": "data/screens/jason-and-lucia-12.jpg",
+  "headline": "FREE TANK UNDERGROUND: secret bunker codes in GTA 6",
+  "topic": "Secret bunkers (promised next_topic on Part 5): President's quest Ch. 3 at a memorial, Sharktooth Island 010317, restore power, safe 2975 Russo's 1922 Pistol, photo OBSESS = 085355, IAA Black Site hatch near Big Pine (tree keypad), Hauners Ridgway tank + Cold War 556, tank can't be garaged but respawns, reception 090607 max Focus + Brainwasher pistol, Balsero RV hatch rocket launcher + Type 9 SMG",
+  "sources": [
+   "https://www.videogameschronicle.com/guide/gta-6-presidents-bunker-questline-walkthrough-all-locations-codes-puzzles-and-rewards/",
+   "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-presidential-bunkers-location-entry/",
+   "https://www.gtaboss.gg/gta-6/guides/gta-6-secret-bunker",
+   "https://gamesfuze.com/guides/gta-6-how-to-open-the-mystery-bunker-get-tank/",
+   "https://gameriv.com/gta-6-how-to-find-the-secret-underground-bunker-hidden-beneath-an-rv/",
+   "https://holdtoreset.com/gta-6-presidents-bunkers-guide/",
+   "https://prodigygamers.com/2026/11/21/gta-6-secret-bunker-door-safe-hatch-unlock-codes-mystery-solved/"
+  ],
+  "evidence": "Windsor last 7 days: checklists beat slideshows (hidden_mechanics 178/173, first_things 161-167, secrets slideshows 119-155); previous guide was hidden_mechanics so switched series; secrets had promised next_topic 'Secret bunkers'. data/trends.md: secret locations/hidden tunnel 164-171K IG (113-118x), restricted area 2.9-3.2M TikTok, free legendary 3.5M TikTok. No vidIQ calls this run.",
+  "next_part_label": "Restricted areas",
+  "reel_media_id": "18657337198022159",
+  "story_media_id": "18162507805450680",
+  "note": "Only items where 2+ sources agree. Frampton Islands 3612 and survivalist bunker (games.gg only) and Freddie's bunker (games.gg only) left out. Item 9 code 090607 from games.gg + GTABoss. Note: 11:40 secrets Part 5 Reel showed only 6 views / 4 reach at 19:40 SGT in Windsor (possible suppression or data lag)."
  }
 ]
