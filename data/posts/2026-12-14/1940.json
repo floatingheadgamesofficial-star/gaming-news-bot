@@ -1,0 +1,25 @@
+{
+ "tag": "GTA 6 • Part 6",
+ "music": "tense",
+ "theme": "night",
+ "anim": "fill",
+ "bg_image": "data/screens/jason-and-lucia-12.jpg",
+ "hook": ["FREE TANK", "UNDERGROUND"],
+ "hook_hl": 0,
+ "strip": "Secret bunkers: 10 steps",
+ "strip_side": "Codes, a tank and free guns",
+ "cta": "Part 7: Restricted areas • Follow",
+ "sources": ["VGC", "games.gg", "GTABoss", "GamesFuze", "GameRiv"],
+ "items": [
+  {"icon": "🗓️", "title": "Opens in Chapter 3", "detail": "The President's quest starts at a memorial"},
+  {"icon": "🏝️", "title": "Sharktooth Island", "detail": "Bunker keypad code: 010317"},
+  {"icon": "⚡", "title": "Turn the power on", "detail": "Electrical panel inside the tunnel"},
+  {"icon": "🔫", "title": "Safe code 2975", "detail": "Russo's 1922 Pistol is inside"},
+  {"icon": "📸", "title": "Flip the photo", "detail": "OBSESS = 085355, your next code"},
+  {"icon": "🌲", "title": "IAA Black Site", "detail": "Hatch near Big Pine, keypad on a tree"},
+  {"icon": "🪖", "title": "Free tank + rifle", "detail": "Hauners Ridgway + Cold War 556"},
+  {"icon": "🚫", "title": "Can't garage the tank", "detail": "No registering it, but it respawns"},
+  {"icon": "🧠", "title": "Reception: 090607", "detail": "Max Focus + Brainwasher pistol"},
+  {"icon": "🚐", "title": "Balsero RV hatch", "detail": "Rocket launcher + Type 9 SMG"}
+ ]
+}
