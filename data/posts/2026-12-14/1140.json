@@ -1,0 +1,23 @@
+{
+ "tag": "GTA 6 • Part 5",
+ "music": "tense",
+ "theme": "violet",
+ "anim": "scan",
+ "bg_image": "data/screens/grassrivers-08.jpg",
+ "hook": ["NEVER DRIVE", "HERE AT 1AM"],
+ "hook_hl": 1,
+ "strip": "8 ghost spots in GTA 6",
+ "strip_side": "Go at night, go alone",
+ "cta": "Part 6: Secret bunkers • Follow",
+ "sources": ["VGC", "KeenGamer", "Dexerto", "FandomWire", "Dread Central", "The Loadout"],
+ "items": [
+  {"icon": "👻", "title": "Lighthouse ghosts", "detail": "St. Lucia Lighthouse, Little Hardin, 10PM+"},
+  {"icon": "🗡️", "title": "Ghost ship knife", "detail": "Follow the story to sea: Cursed Knife"},
+  {"icon": "🚗", "title": "Roadside ghost girl", "detail": "Lummox County, by Killtelligence, 1-4AM"},
+  {"icon": "🌫️", "title": "Fog = she's coming", "detail": "Green fog, then your engine dies"},
+  {"icon": "📣", "title": "Haunt your car", "detail": "Step out and Call Out: the car is cursed"},
+  {"icon": "🔥", "title": "The burning car", "detail": "At night it bursts into flames, her inside"},
+  {"icon": "🔮", "title": "Rita in Grayson", "detail": "The psychic reads you about the haunting"},
+  {"icon": "🎈", "title": "Clown elevator", "detail": "Haymarket, west Ocean Beach, late night"}
+ ]
+}
