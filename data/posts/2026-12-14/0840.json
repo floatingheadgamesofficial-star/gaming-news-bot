@@ -1,0 +1,74 @@
+{
+ "tag": "GTA 6 • Part 5",
+ "music": "tense",
+ "theme": "crimson",
+ "anim": "tick",
+ "bg_image": "data/screens/jason-and-lucia-04.jpg",
+ "hook": [
+  "DON'T GO",
+  "PSYCHO"
+ ],
+ "hook_hl": 1,
+ "strip": "Pro vs Psycho: 10 rules",
+ "cta": "Part 6: Focus tricks • Follow",
+ "sources": [
+  "VGC",
+  "Beebom",
+  "Dexerto",
+  "Insider Gaming",
+  "GamesFuze"
+ ],
+ "items": [
+  {
+   "icon": "📊",
+   "title": "5 levels: Pro best",
+   "detail": "Worst is Irredeemable (level 5)"
+  },
+  {
+   "icon": "👫",
+   "title": "2 separate profiles",
+   "detail": "Jason and Lucia are rated separately"
+  },
+  {
+   "icon": "🎮",
+   "title": "Check: hold Right",
+   "detail": "Hold D-pad Right to see both"
+  },
+  {
+   "icon": "🤫",
+   "title": "Pro: quiet Focus",
+   "detail": "Non-lethal takedowns refill Focus"
+  },
+  {
+   "icon": "🎯",
+   "title": "Violent: headshots",
+   "detail": "Violent + Psycho: Focus from headshots"
+  },
+  {
+   "icon": "🚔",
+   "title": "Psycho: no surrender",
+   "detail": "Psycho can't give up to the cops"
+  },
+  {
+   "icon": "💀",
+   "title": "What drags you down",
+   "detail": "Killing civilians, cops, pets"
+  },
+  {
+   "icon": "🛡️",
+   "title": "Self-defense is OK",
+   "detail": "Fighting armed enemies isn't punished"
+  },
+  {
+   "icon": "🐶",
+   "title": "Climb back up",
+   "detail": "Go non-lethal, spare foes, pet dogs"
+  },
+  {
+   "icon": "⚠️",
+   "title": "Cracked icon = STOP",
+   "detail": "Irredeemable is permanent"
+  }
+ ],
+ "strip_side": "Level 5 is permanent"
+}
