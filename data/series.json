@@ -23,16 +23,17 @@
  },
  "hidden_mechanics": {
   "name": "Mechanics the game never explains",
-  "next_part": 7,
+  "next_part": 8,
   "covered": [
    "Part 1: 10 things never explained: wallet cash lost on death/bust, bank at ATM, yellow X, separate Criminal Profiles, Focus from non-lethal, Pay 'n' Spray heat, cloud CCTV, register tracked cars, WAiNK car scan, Key Cloner (2026-12-12)",
    "Part 2: wanted level: hollow/flashing/red/six stars, mask before crime, change look, split up, stash weapon (2026-12-12)",
    "Part 3: Jason & Lucia bond: 4 levels, D-pad Right check, R2 hold hands, answer texts, joint robberies/escapes, gym/hoops/pool, bed together, food, play both, never run them over (2026-12-13)",
    "Part 4: 10 permanent stat boosts: UFO quest, Circles of Hell, Final Flush, Mushroom Trip, Kyle's strawberry, Shirley's Rum, iguana bet, Project Rumba, shooting ranges, fishing/meditation (2026-12-13)",
    "Part 5: Pro vs Psycho Criminal Profile: 5 levels, separate profiles, D-pad Right, Focus by level, no surrender at Psycho, what lowers it, self-defense OK, climb back, Irredeemable permanent (2026-12-14)",
-   "Part 6: 9 Focus tricks: unlock in Down to Earth + L3/R3, red vs yellow, loot highlight, car tires/engine/fuel tank, track cops, drinks refill, shower/sleep, adrenaline, max Focus activities (2026-12-14)"
+   "Part 6: 9 Focus tricks: unlock in Down to Earth + L3/R3, red vs yellow, loot highlight, car tires/engine/fuel tank, track cops, drinks refill, shower/sleep, adrenaline, max Focus activities (2026-12-14)",
+   "Part 7: 9 phone tricks: D-pad Up / hold for WAiNK, WAiNK landmarks, WhatUp map pins, RydeMe skip trip, Scooter Bros delivery, Cop Scanner plugin, Weather forecast, Reminders, Vice City Real Estate garages (2026-12-14)"
   ],
-  "next_topic": "Phone tricks"
+  "next_topic": "Heist tricks"
  },
  "money": {
   "name": "Legit money tips",

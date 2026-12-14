@@ -884,5 +884,30 @@
   "reel_media_id": "18657337198022159",
   "story_media_id": "18162507805450680",
   "note": "Only items where 2+ sources agree. Frampton Islands 3612 and survivalist bunker (games.gg only) and Freddie's bunker (games.gg only) left out. Item 9 code 090607 from games.gg + GTABoss. Note: 11:40 secrets Part 5 Reel showed only 6 views / 4 reach at 19:40 SGT in Windsor (possible suppression or data lag)."
+ },
+ {
+  "date": "2026-12-14",
+  "slot": "21:50",
+  "time": "22:00",
+  "type": "guide",
+  "format": "slideshow",
+  "series": "hidden_mechanics",
+  "part": 7,
+  "theme": "mint",
+  "bg_image": "data/screens/art-jason-and-lucia-01-phone.jpg",
+  "headline": "STOP IGNORING YOUR PHONE: 9 phone tricks GTA 6 never explains",
+  "topic": "Phone tricks (promised next_topic on Part 6): D-pad Up opens, hold Up = WAiNK; WAiNK scans landmarks/sculptures; WhatUp coordinates drop map pins; RydeMe pay to skip trip; Scooter Bros car delivery with trunk gear, fee by distance/damage; Settings > Third-Party Plugins Cop Scanner; Weather two-day forecast + sunset; Reminders list; Vice City Real Estate garages",
+  "sources": [
+   "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-phone-apps-every-app-and-what-they/",
+   "https://www.ofzenandcomputing.com/gta-6-phone-apps-every-app-and-what-they-do/",
+   "https://www.noobfeed.com/articles/gta-6-in-game-apps-explained",
+   "https://beebom.com/all-gta-6-phone-apps/",
+   "https://www.gfinityesports.com/article/gta-6-how-to-use-the-mobile-phone-social-media"
+  ],
+  "evidence": "Windsor last 7 days: hidden_mechanics checklists 173-179 views, Part 6 slideshow 93 views with the lowest skip rate (45.8%); previous guide was secrets so switched series; hidden_mechanics had promised next_topic 'Phone tricks'. vidIQ 21:50 lookup: 'Unexplained Mechanics Pt. 3' 2M IG (69.6x), robbery vehicles 526K TikTok (201x), 6-star escape + free tank 388K IG (137x).",
+  "next_part_label": "Heist tricks",
+  "reel_media_id": "18029182133931223",
+  "story_media_id": "18125142848284609",
+  "note": "Only items 2+ sources agree on. Left out single-source claims (Scooter Bros 3 free summons tier, banking fee, Snapmatic affecting wanted level) and unlock chapters where sources disagree. Item 5 image swapped from a close-up to a car shot after frame check."
  }
 ]

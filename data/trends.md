@@ -110,3 +110,21 @@ Result: all GTA 6 again. Chapter/free-roam advice and step-by-step "where to fin
 | Robbery vehicles | "5 best vehicles to rob the biggest banks" | 241K TikTok (254x) |
 | Which chapter to stay in | "STOP! You're in the wrong chapter" | 2.6M TikTok (219x) |
 Takeaway: a numbered "Unexplained Mechanics Pt. N" series hit 1.9M on IG, so our numbered parts match a proven pattern. Next candidates: watches (used for secrets Part 4 tonight), best chapter to free roam (first_things), Ultimate Edition chapter-limited perks, restricted areas, Wyman car restorations (unlocks). Skip glitches.
+
+## 2026-12-14 21:50 run (vidIQ outlier search "GTA 6 tips, secrets, hidden mechanics, phone apps, money, missables and guides", posts since 7 Dec, min 50K views, sorted by outlier score; 5 credits, ~12 left until 2027-01-10)
+Result: all GTA 6 again. Timed secrets, escapes and step-by-step "how to get X" lead on Instagram; heist/robbery and chapter advice lead on TikTok.
+
+| Theme | Example hooks (theirs, paraphrased) | Views (x creator's median) |
+|---|---|---|
+| Timed map secrets | "STOP! creepy secrets that only appear at certain times" | 226K IG (175x) |
+| Which chapter to free roam | "Best free roam chapter is Chapter 4" | 164K IG (152x) |
+| Wanted escape + free tank | "6 stars to 0 stars without dying" | 388K IG (138x) |
+| Chapter missables | "5 things to do before you leave Chapter 3" | 73K IG (87x) |
+| Mechanics series | "Unexplained Mechanics Pt. 3" | 2M IG (70x) |
+| Phone / Snapmatic feature | "Use Snapmatic to rob flexers" (podcast) | 523K TikTok (386x) |
+| Partner AI | "Lucia is smarter than you think" | 192K TikTok (274x) |
+| Long tips compilation | "39 best things I learned (328 hours)" | 393K TikTok (271x) |
+| Robbery vehicles | "5 best vehicles to rob the biggest banks" | 526K TikTok (202x) |
+| Secret loot spots | "Every secret cash and weapon location" | 554K TikTok (132x) |
+| Glitches (SKIP) | money glitch, god mode, bulletproof car | 105K-1.4M |
+Takeaway: phone features have interest (used for hidden_mechanics Part 7 tonight). Next candidates: heist/robbery tricks (promised as hidden_mechanics Part 8), best chapter to free roam (first_things), wanted-level escape spots, timed night secrets (secrets). Skip glitches.
