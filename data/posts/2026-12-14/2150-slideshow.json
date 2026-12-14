@@ -1,0 +1,25 @@
+{
+ "label": "GTA 6 • Part 7",
+ "hook_top": "STOP IGNORING",
+ "hook_hl": "YOUR PHONE",
+ "hook_sub": "9 phone tricks GTA 6 never explains",
+ "cover": "data/screens/art-jason-and-lucia-01-phone.jpg",
+ "cover_focus": 45,
+ "cover_poster": false,
+ "items": [
+  {"title": "Open it fast", "detail": "D-pad Up opens the phone. Hold Up to jump straight to WAiNK", "img": "data/screens/raul-bautista-01.jpg", "focus": 50},
+  {"title": "Scan landmarks", "detail": "WAiNK scans landmarks and sculptures too, not just cars", "img": "data/screens/vice-city-10.jpg", "focus": 50},
+  {"title": "Texts drop pins", "detail": "A WhatUp text with coordinates adds the spot to your map", "img": "data/screens/vice-city-12.jpg", "focus": 50},
+  {"title": "Skip the drive", "detail": "RydeMe fast travel: pay a bit more to skip the trip", "img": "data/screens/lucia-caminos-10.jpg", "focus": 50},
+  {"title": "Car on call", "detail": "Scooter Bros brings your car, trunk gear included. Fee rises with distance", "img": "data/screens/jason-and-lucia-11.jpg", "focus": 50},
+  {"title": "Cop Scanner", "detail": "Settings > Third-Party Plugins: the Cop Scanner shows police activity", "img": "data/screens/lucia-caminos-07.jpg", "focus": 50},
+  {"title": "Check the sky", "detail": "Weather app: two-day forecast and sunset times", "img": "data/screens/mount-kalaga-national-park-02.jpg", "focus": 50},
+  {"title": "Reminders", "detail": "Missed calls and unread texts wait in one list", "img": "data/screens/art-drequan-priest-phone.jpg", "focus": 50},
+  {"title": "More parking", "detail": "Vice City Real Estate sells garages for extra car space", "img": "data/screens/jason-and-lucia-20.jpg", "focus": 50}
+ ],
+ "cta": "Part 8: Heist tricks • Follow",
+ "end_title": "Save this",
+ "theme": "mint",
+ "credit": "Screenshots and artwork: Rockstar Games",
+ "music": "drive"
+}
