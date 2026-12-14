@@ -1595,5 +1595,100 @@
     "skip_rate": 0.513
    }
   ]
+ },
+ {
+  "date": "2026-12-14",
+  "taken_sgt": "10:55",
+  "review": "morning",
+  "followers": 3,
+  "media_count": 38,
+  "cache_age": null,
+  "note": "last_7dT pull; 2026-12-13 full day + today's 08:40 (~2 h old); 0 comments in the comments table for 7 days",
+  "posts": [
+   {
+    "media_id": "18107775242355486",
+    "type": "REELS",
+    "timestamp": "2026-12-13T00:46:09+0000",
+    "views": 161,
+    "reach": 109,
+    "likes": 1,
+    "comments": 0,
+    "saves": 3,
+    "shares": 0,
+    "skip_rate": 0.587
+   },
+   {
+    "media_id": "18185420122432018",
+    "type": "REELS",
+    "timestamp": "2026-12-13T03:44:33+0000",
+    "views": 148,
+    "reach": 111,
+    "likes": 0,
+    "comments": 0,
+    "saves": 1,
+    "shares": 0,
+    "skip_rate": 0.536
+   },
+   {
+    "media_id": "18139654489778831",
+    "type": "REELS",
+    "timestamp": "2026-12-13T05:13:25+0000",
+    "views": 16,
+    "reach": 14,
+    "likes": 0,
+    "comments": 0,
+    "saves": 0,
+    "shares": 0,
+    "skip_rate": 0.714
+   },
+   {
+    "media_id": "18133429376303358",
+    "type": "REELS",
+    "timestamp": "2026-12-13T07:55:32+0000",
+    "views": 129,
+    "reach": 117,
+    "likes": 1,
+    "comments": 0,
+    "saves": 4,
+    "shares": 0,
+    "skip_rate": 0.522
+   },
+   {
+    "media_id": "18118880648171592",
+    "type": "REELS",
+    "timestamp": "2026-12-13T11:46:36+0000",
+    "views": 173,
+    "reach": 121,
+    "likes": 3,
+    "comments": 0,
+    "saves": 4,
+    "shares": 0,
+    "skip_rate": 0.537
+   },
+   {
+    "media_id": "18121712393609216",
+    "type": "REELS",
+    "timestamp": "2026-12-13T13:59:11+0000",
+    "views": 116,
+    "reach": 101,
+    "likes": 0,
+    "comments": 0,
+    "saves": 3,
+    "shares": 0,
+    "skip_rate": 0.717
+   },
+   {
+    "media_id": "18351446833285520",
+    "type": "REELS",
+    "timestamp": "2026-12-14T00:44:56+0000",
+    "views": 173,
+    "reach": 110,
+    "likes": 0,
+    "comments": 0,
+    "saves": 0,
+    "shares": 0,
+    "skip_rate": 0.569
+   }
+  ]
  }
 ]

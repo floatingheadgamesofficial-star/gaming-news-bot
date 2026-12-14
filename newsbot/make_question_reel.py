@@ -8,8 +8,8 @@ question.json:
    "options": ["Jason", "Lucia"],                            # 2 to 4 short answers (max ~18 characters each), real names only
    "theme": "night",                                         # flat themes: night | crimson | ocean | sunset | violet | mint
    "bg_image": "data/screens/art-...-phone.jpg",             # AUTOPOST.md section V (9:16 "-phone" artwork fits best), + "bg_focus"
-   "cta": "Comment A or B 👇",                               # optional, made from the options if left out
-   "label": "Question", "sub": "Daily question", "music": "chill", "duration": 7}
+   "cta": "Which would you pick?",                           # optional; default "Which would you pick?" (no "comment A/B" bait, 2026-12-14)
+   "label": "Question", "sub": "Daily question", "music": "chill", "duration": 10}
 Writes the MP4; the story image is its last frame (ffmpeg -sseof -0.3 ...).
 """
 import hashlib

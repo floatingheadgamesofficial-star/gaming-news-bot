@@ -60,7 +60,7 @@ window.setup = async function (d) {
   N = d.options.length;
   d.options.forEach((o, i) => { const r = document.createElement("div"); r.className = "opt";
     r.innerHTML = '<div class="k"></div><div class="t"></div>'; r.querySelector(".k").textContent = "ABCD"[i]; r.querySelector(".t").textContent = o; $("opts").append(r); });
-  $("cta").textContent = d.cta || ("Comment " + "ABCD".slice(0, N).split("").join(", ").replace(/, ([A-D])$/, " or $1") + " 👇");
+  $("cta").textContent = d.cta || "Which would you pick?";
   $("handle").textContent = d.handle || "@daily_gaming_news_fgh";
   await document.fonts.ready;
   let size = 100; $("q").style.fontSize = size + "px";
@@ -70,7 +70,7 @@ window.setup = async function (d) {
   $("opts").style.top = top + "px";
   $("cta").style.top = (top + oh + 30) + "px"; $("handle").style.top = (top + oh + 100) + "px";
   window.BOTTOM = top + oh + 140;
-  T = d.duration || 7; return T;
+  T = d.duration || 10; return T;
 };
 window.frame = function (t) {
   $("bar").style.transform = `scaleX(${t / T})`;
