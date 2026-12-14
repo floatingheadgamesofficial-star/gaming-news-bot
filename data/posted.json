@@ -830,5 +830,31 @@
   "note": "Caption item 8 merges two sources' elevator details (Loadout: left lift Out of Order + balloon; FandomWire: one out of order, the other full of balloons); on-screen text is correct.",
   "reel_media_id": "18124704877948676",
   "story_media_id": "18047927756842108"
+ },
+ {
+  "date": "2026-12-14",
+  "time": "15:55",
+  "slot": "15:50",
+  "type": "guide",
+  "format": "slideshow",
+  "series": "hidden_mechanics",
+  "part": 6,
+  "theme": "ocean",
+  "headline": "STOP WASTING YOUR FOCUS: 9 Focus tricks GTA 6 never explains",
+  "topic": "Focus tricks (promised on Part 5): unlock in Down to Earth + L3/R3, red lethal vs yellow non-lethal, loot highlight, car tires/engine/fuel tank, tracks cops when wanted, coffee/tea/Focus-icon items, shower or sleep at safehouse, adrenaline boost, max Focus from ranges/golf/pool/fishing",
+  "sources": [
+   "https://www.redbull.com/au-en/gta-6-focus-mode-guide",
+   "https://www.gtabase.com/articles/gta-6/gta-6-focus-ability-explained-how-it-works-what-it-does",
+   "https://beebom.com/gta-6-focus-mode-ability-explained/",
+   "https://dotesports.com/gta/guides/gta-6-focus-how-to-increase",
+   "https://www.shacknews.com/article/151394/focus-mode-unlock-gta6",
+   "https://www.player.one/gta-6-focus-mode-guide-how-spot-hidden-cash-safe-code-clues-alarmed-doors-before-you-rob-store-164630"
+  ],
+  "bg_image": "data/screens/art-jason-and-lucia-rooftop-phone.jpg (cover) + jason-duval-08, lucia-caminos-13, jason-and-lucia-15, jason-and-lucia-19, jason-duval-07, jason-duval-06, art-jason-and-lucia-motel, jason-duval-16, jason-duval-03",
+  "evidence": "Windsor last 3 days: hidden_mechanics leads (Part 5 Pro vs Psycho 177 views, Part 4 stat boosts 173, Part 1 240) vs secrets 117-155; series next_topic 'Focus tricks' promised on Part 5; data/trends.md 2026-12-13: numbered 'Unexplained Mechanics Pt. N' series 1.9M IG (69x). Previous guide post was secrets, so a different series. Every item agreed by 2+ guides (unlock: Shacknews+Dot; colours: Beebom+GTABase; loot: Beebom+GTABase+Player.One; vehicle parts: Beebom+GTABase+Dot; cops: Beebom+GTABase+Dot; drinks: Red Bull+GTABase+Shacknews+Dot; shower/sleep: Red Bull+GTABase; adrenaline: Red Bull+GTABase; max Focus: GTABase+Dot+Red Bull). Disputed/one-source facts left out (drain outside combat, door colours, unlimited-Focus cheat).",
+  "next_topic_set": "Phone tricks",
+  "reel_media_id": "18114109639917983",
+  "story_media_id": null,
+  "note": "Story create_story failed: 'Das Medium mit der ID 18085659473404486 kann nicht gefunden werden' (media not found). Windsor story list (cached) showed no new story; retry after 30 min per section E."
  }
 ]
