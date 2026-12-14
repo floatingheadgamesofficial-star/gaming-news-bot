@@ -769,5 +769,34 @@
   "reel_media_id": "18121712393609216",
   "story_media_id": "17996895924078598",
   "note": "Items kept only where KeenGamer and Beebom agree on place; penthouse, roof-balcony and VR-safe items also match PowerPyx/GamesFuze. Images show the place type (marina yachts, tower, villa, pool mansion, Keys town, river forest), not the exact spot."
+ },
+ {
+  "date": "2026-12-14",
+  "time": "08:40",
+  "slot": "08:40",
+  "type": "guide",
+  "format": "checklist",
+  "series": "hidden_mechanics",
+  "part": 5,
+  "theme": "crimson",
+  "anim": "tick",
+  "bg_image": "data/screens/jason-and-lucia-04.jpg",
+  "headline": "DON'T GO PSYCHO: 10 Criminal Profile rules GTA 6 never explains",
+  "topic": "Pro vs Psycho (promised next_topic): 5 levels, separate profiles, D-pad Right check, Focus by level, Psycho no surrender, what lowers it, self-defense OK, how to climb back, Irredeemable permanent",
+  "next_topic": "Focus tricks",
+  "evidence": [
+   "Windsor last 7 days: hidden_mechanics Part 4 (stat boosts) 173 views, 53.7% skip, 4 saves, top guide of 2026-12-13; Part 1 240 views 45.2% skip",
+   "data/trends.md: 'Psycho to Professional in under an hour' 188K TikTok (1372x); 'Unexplained Mechanics Pt. 3' 1.9M IG; 'focus mode tips' 1.3M TikTok (1847x) for Part 6",
+   "Promised on Part 4 end card and caption"
+  ],
+  "sources": [
+   "https://www.videogameschronicle.com/guide/gta-6-criminal-profiles-explained/",
+   "https://beebom.com/gta-6-criminal-profile-explained/",
+   "https://www.dexerto.com/wikis/gta-6/criminal-profile-system/",
+   "https://insider-gaming.com/all-criminal-profiles-explained-gta-6/",
+   "https://gamesfuze.com/guides/gta-6-how-to-lower-your-criminal-profile-fast/"
+  ],
+  "reel_media_id": "18351446833285520",
+  "story_media_id": "17917476945664676"
  }
 ]
