@@ -194,3 +194,11 @@
 - Change: NONE (plan rule: the new memes & checklists plan made at 10:50 runs untouched until 2026-12-18; nothing to judge yet — 0 meme posts so far).
 - Watch at the night review: reach and shares of the 11:50 / 15:50 / 21:50 memes (win = 300+ reach or 3+ shares) vs the ~100-reach ceiling of every post since 2026-12-11.
 - 2026-12-15 21:53: 21:50 meme Reel posted (pro-psycho). vidIQ lookup skipped: balance 7 credits (needs >10), resets 2027-01-10.
+
+## 2026-12-15 (21:55, night review) — first day of memes
+- Numbers (Windsor, no cache): 3 followers (+0 since the morning review, +0 since 2026-12-12), 47 media; 19,997 to go to 20,000. 0 comments and 0 shares on every post; data/replied.json empty.
+- Today: heist tricks checklist (hidden_mechanics Part 8, 19:40) 192 views / 123 reach / 66.1% skip in ~2 h (best today); bond-car meme (13:10) 154 / 116 / 1 like / 31.0% skip; wanted meme (11:50) 141 / 111 / 36.9% skip; Mile Zero checklist (08:40) 139 / 107 / 56% skip; busted-atm meme (15:50) 2 views / 1 reach after ~6 h (Instagram barely showed it; later posts reached 120+, so not Windsor lag). 21:50 pro-psycho meme just posted, not judged.
+- Memes vs checklists: memes hold viewers far better (skip 31-37% vs 56-66%, best skip rates ever) but reach is the same ~110-120 ceiling and 0 shares so far (win = 300+ reach or 3+ shares: none yet). 2 fair meme posts, too early (plan runs untouched to 2026-12-18).
+- Quality: 21:50 meme frame at 6 s: setup, Jason screenshot, punchline, handle and credit, nothing overlaps; 19:40 checklist first frame shows hook, all 10 items, Part 8 and "Part 9: Partner AI • Follow". 13:10 caption lacked the blank line before the hashtags (minor).
+- Change (quality fix, plan untouched): AUTOPOST section M caption rule. The 13:10 and 15:50 memes both used the same natural line "Be honest, how many times? 😅" on the same day, and the second one got 2 views. Now the line must be written for that joke, must not repeat any of the last 3 meme captions, and is recorded as "caption_line" in data/posted.json. Not proven to be the cause (could also be the jail image or random suppression), but repeated near-identical captions are a known spam signal and the rule already said "vary it".
+- Watch next: whether any meme gets past ~120 reach or gets a share; if the 15:50-type 0-reach repeats, look at what those posts share.

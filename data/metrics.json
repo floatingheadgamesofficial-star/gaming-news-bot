@@ -1952,5 +1952,146 @@
     "skip_rate": 0.591
    }
   ]
+ },
+ {
+  "date": "2026-12-15",
+  "taken_sgt": "21:55",
+  "review": "night",
+  "followers": 3,
+  "media_count": 47,
+  "cache_age": null,
+  "note": "last_3dT pull; 0 comments and 0 shares on every post; first day of memes",
+  "posts": [
+   {
+    "media_id": "17990586303105450",
+    "type": "REELS",
+    "timestamp": "2026-12-15T13:52:29+0000",
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "saves": 0,
+    "shares": 0,
+    "skip_rate": 0,
+    "what": "meme pro-psycho 21:50 (just posted)"
+   },
+   {
+    "media_id": "18115498376232242",
+    "type": "REELS",
+    "timestamp": "2026-12-15T11:44:55+0000",
+    "views": 192,
+    "reach": 123,
+    "likes": 0,
+    "comments": 0,
+    "saves": 0,
+    "shares": 0,
+    "skip_rate": 0.661,
+    "what": "checklist hidden_mechanics P8 heist"
+   },
+   {
+    "media_id": "18476980516184249",
+    "type": "REELS",
+    "timestamp": "2026-12-15T07:52:56+0000",
+    "views": 2,
+    "reach": 1,
+    "likes": 0,
+    "comments": 0,
+    "saves": 0,
+    "shares": 0,
+    "skip_rate": 0,
+    "what": "meme busted-atm 15:50 (suppressed)"
+   },
+   {
+    "media_id": "18141077248632506",
+    "type": "REELS",
+    "timestamp": "2026-12-15T05:12:44+0000",
+    "views": 154,
+    "reach": 116,
+    "likes": 1,
+    "comments": 0,
+    "saves": 0,
+    "shares": 0,
+    "skip_rate": 0.31,
+    "what": "meme bond-car 13:10"
+   },
+   {
+    "media_id": "18129129979933929",
+    "type": "REELS",
+    "timestamp": "2026-12-15T03:51:16+0000",
+    "views": 141,
+    "reach": 111,
+    "likes": 0,
+    "comments": 0,
+    "saves": 0,
+    "shares": 0,
+    "skip_rate": 0.369,
+    "what": "meme wanted 11:50"
+   },
+   {
+    "media_id": "18136790021490289",
+    "type": "REELS",
+    "timestamp": "2026-12-15T00:45:56+0000",
+    "views": 139,
+    "reach": 107,
+    "likes": 0,
+    "comments": 0,
+    "saves": 0,
+    "shares": 0,
+    "skip_rate": 0.56,
+    "what": "checklist secrets P7 Mile Zero"
+   },
+   {
+    "media_id": "18029182133931223",
+    "type": "REELS",
+    "timestamp": "2026-12-14T13:56:45+0000",
+    "views": 133,
+    "reach": 111,
+    "likes": 3,
+    "comments": 0,
+    "saves": 1,
+    "shares": 0,
+    "skip_rate": 0.463,
+    "what": "slideshow phone tricks"
+   },
+   {
+    "media_id": "18657337198022159",
+    "type": "REELS",
+    "timestamp": "2026-12-14T11:45:08+0000",
+    "views": 126,
+    "reach": 102,
+    "likes": 2,
+    "comments": 0,
+    "saves": 2,
+    "shares": 0,
+    "skip_rate": 0.578,
+    "what": "checklist bunkers"
+   },
+   {
+    "media_id": "18114109639917983",
+    "type": "REELS",
+    "timestamp": "2026-12-14T07:55:48+0000",
+    "views": 114,
+    "reach": 100,
+    "likes": 0,
+    "comments": 0,
+    "saves": 1,
+    "shares": 0,
+    "skip_rate": 0.48,
+    "what": "slideshow focus"
+   },
+   {
+    "media_id": "18351446833285520",
+    "type": "REELS",
+    "timestamp": "2026-12-14T00:44:56+0000",
+    "views": 180,
+    "reach": 114,
+    "likes": 0,
+    "comments": 0,
+    "saves": 0,
+    "shares": 0,
+    "skip_rate": 0.571,
+    "what": "checklist pro vs psycho"
+   }
+  ]
  }
 ]
