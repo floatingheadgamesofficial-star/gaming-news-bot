@@ -970,5 +970,19 @@
   "news_check": "No qualifying GTA 6 news in last 24h (latest official items: Dec 8 patch, Dec 10/11 TGA GOTY, already posted)",
   "reel_media_id": "18141077248632506",
   "story_media_id": "18140435299757621"
+ },
+ {
+  "date": "2026-12-15",
+  "slot": "15:50",
+  "time": "15:53",
+  "type": "meme",
+  "format": "meme",
+  "meme_id": "busted-atm",
+  "bg_image": "data/screens/jason-duval-07.jpg",
+  "headline": "Me after getting Busted with $40K in my wallet because I \"didn't have time\" for an ATM / BuckMe's ATM Finder was RIGHT there",
+  "video": "data/posts/2026-12-15/1550-reel.mp4",
+  "commit": "6d411d83f2f38b1986795e3094b93eae34b64b09",
+  "reel_media_id": "18476980516184249",
+  "story_media_id": "18102014276410067"
  }
 ]
