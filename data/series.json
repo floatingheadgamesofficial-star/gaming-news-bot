@@ -48,16 +48,17 @@
  },
  "secrets": {
   "name": "Secrets and easter eggs",
-  "next_part": 7,
+  "next_part": 8,
   "covered": [
    "Part 1: 8 free hidden cars: Purple Drank Emerus (Waxman Island container), Royal Ruby Emerus (Vespucci Mansion), '97 Penumbra FF (Vespucci Island garage), Devil's Rope Gauntlet (Hog Stars Garage, Ambrosia), Enforcer Coquette (Capri Police Station), Tsunami Zorrusso (Peacock Estates), Drift car (Gellhorn Raceway back garage), '96 Infernus (Crosstown Police garage L7) (2026-12-11)",
    "Part 2: 6 secret side quests: UFO car (Alien Dreams), No Flushers / The Final Flush, Kirk's Skunk Ape, Starlet Motel missing posters, Dodos Rising, Race Against Yago (2026-12-12)",
    "Part 3: 8 easter eggs: 2002 Vice City portal, Marbelle Silent Hill hotel, Dexter's kit, Arthur's hat, Brian's Eclipse, jet ski dog, Michael's boat, literal Easter egg tower (2026-12-13)",
    "Part 4: 6 luxury watch spots: Belpoint capsized yacht (safe 731997), Luxx Artemis Heights penthouse, Coconut Cove Court 2 villas, Ocean Sound Road mansion (Catalan Key), VR gamer house safe (Key Lento Marina), Lake Tallaloko cabin (2026-12-13)",
    "Part 5: 8 ghost spots: St. Lucia lighthouse ghosts, ghost ship Cursed Knife, Lummox roadside ghost girl, green fog, Call Out haunted car, burning car, Rita in Grayson, Haymarket clown elevator (2026-12-14)",
-   "Part 6: secret bunkers: President's quest Ch. 3, Sharktooth 010317, power, safe 2975 Russo's 1922 Pistol, OBSESS 085355, IAA Black Site tank + Cold War 556, tank respawns, reception 090607 Brainwasher + max Focus, Balsero RV hatch (2026-12-14)"
+   "Part 6: secret bunkers: President's quest Ch. 3, Sharktooth 010317, power, safe 2975 Russo's 1922 Pistol, OBSESS 085355, IAA Black Site tank + Cold War 556, tank respawns, reception 090607 Brainwasher + max Focus, Balsero RV hatch (2026-12-14)",
+   "Part 7: Mile Zero military base (restricted areas): Goose Key, Ch. 1 after Gone Fishing, save + armor, SE stunt jump, boat west fence, main gate 4 stars, Lazer jets north, Rhino south 3 stars, 2 jets chase, tank no garage + trackers (2026-12-15)"
   ],
-  "next_topic": "Restricted areas"
+  "next_topic": "Night secrets"
  },
  "unlocks": {
   "name": "Permanent unlocks worth doing",

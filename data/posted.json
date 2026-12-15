@@ -910,5 +910,35 @@
   "reel_media_id": "18029182133931223",
   "story_media_id": "18125142848284609",
   "note": "Only items 2+ sources agree on. Left out single-source claims (Scooter Bros 3 free summons tier, banking fee, Snapmatic affecting wanted level) and unlock chapters where sources disagree. Item 5 image swapped from a close-up to a car shot after frame check."
+ },
+ {
+  "date": "2026-12-15",
+  "slot": "08:40",
+  "time": "08:52",
+  "type": "guide",
+  "format": "checklist",
+  "series": "secrets",
+  "part": 7,
+  "theme": "violet",
+  "anim": "stamp",
+  "bg_image": "data/screens/jason-duval-17.jpg",
+  "headline": "STEAL A JET IN CHAPTER 1: Mile Zero military base, 10 steps",
+  "topic": "Restricted areas (promised next_topic on Part 6), delivered as the Mile Zero Air Station military base: Goose Key SE of Key Lento, open Ch. 1 after Gone Fishing, save + armor, SE stunt jump over dirt mound, boat to west side + lower fence, main gate = most soldiers + 4 stars, P996-Lazer jets north airfield, Rhino tanks south lot = 3 stars, jet theft sends 2 jets, tank can't be garaged + trackers",
+  "sources": [
+   "https://dotesports.com/gta/guides/how-to-get-into-the-mile-zero-air-base-in-gta-6",
+   "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-military-base-location-how-to-get-inside/",
+   "https://gamesfuze.com/guides/gta-6-how-to-find-fighter-jet-and-tank-and-steal-them/",
+   "https://beebom.com/gta-6-military-base-location/",
+   "https://www.pcgamer.com/games/grand-theft-auto/gta-6-military-base-location/",
+   "https://www.gtabase.com/gta-6/articles/gta-6-military-base-location",
+   "https://www.ofzenandcomputing.com/gta-6-military-base-location/",
+   "https://www.svg.com/2323511/how-break-into-gta-6-mile-zero-military-base/",
+   "https://insider-gaming.com/military-base-gta-6-mile-zero-air-station/"
+  ],
+  "evidence": "Windsor last 7 days: checklists 126-180 views vs question Reels 16; secrets Part 6 bunkers checklist 126 views / 102 reach; previous guide post was hidden_mechanics, so a different series; secrets next_topic 'Restricted areas' promised on Part 6; data/trends.md: 'Enter the military airbase with zero stars' 3.2M TikTok (1232x), restricted area 2.9M TikTok (1131x). Item agreement: location Beebom+games.gg+GamesFuze+OZC; Ch.1 after Gone Fishing Beebom+games.gg+GamesFuze+OZC; armor Dot+GTABase+games.gg+Insider; save Dot+GamesFuze; stunt jump PCG+Dot+Beebom+GTABase+games.gg+GamesFuze; boat west + lower fence games.gg+GamesFuze+SVG; main gate 4 stars games.gg+SVG; jets north Dot+games.gg+GamesFuze; Rhino south Dot+games.gg+GamesFuze+GTABase; Rhino 3 stars games.gg+GamesFuze; 2 jets pursue games.gg+GamesFuze; no garage games.gg+GamesFuze; trackers games.gg+SVG.",
+  "next_topic_set": "Night secrets",
+  "reel_media_id": "18136790021490289",
+  "story_media_id": "18142014433641106",
+  "note": "Sources describe only one restricted area (Mile Zero; games.gg: the only military base in Leonida), so Part 7 covers that base. Left out single-source or disputed claims: 5- or 6-star entry levels, 'Challenging Tank' trophy (GTABase only), no-key vehicles, yellow map marking (Insider only). SVG says fences can't be jumped, the other pages say the stunt jump works; majority kept. Military-vehicle theft is normal gameplay, not a glitch."
  }
 ]
