@@ -955,5 +955,20 @@
   "reel_media_id": "18129129979933929",
   "story_media_id": "18153259909563455",
   "note": "Ready post from data/next-post.json (first meme Reel, made in chat with the user); thumb_offset 6000"
+ },
+ {
+  "date": "2026-12-15",
+  "slot": "13:10",
+  "time": "13:14",
+  "type": "meme",
+  "format": "meme",
+  "meme_id": "bond-car",
+  "bg_image": "data/screens/jason-and-lucia-03.jpg",
+  "headline": "Lucia's bond meter after I hit her with the car ONE time / Running on Empty (1/4)",
+  "video": "data/posts/2026-12-15/1310-reel.mp4",
+  "commit": "4edb62920839d0d0015df36a2fa9cb0ef933c970",
+  "news_check": "No qualifying GTA 6 news in last 24h (latest official items: Dec 8 patch, Dec 10/11 TGA GOTY, already posted)",
+  "reel_media_id": "18141077248632506",
+  "story_media_id": "18140435299757621"
  }
 ]
