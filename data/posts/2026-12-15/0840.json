@@ -1,0 +1,74 @@
+{
+ "tag": "GTA 6 • Part 7",
+ "music": "tense",
+ "theme": "violet",
+ "anim": "stamp",
+ "bg_image": "data/screens/jason-duval-17.jpg",
+ "hook": [
+  "STEAL A JET",
+  "IN CHAPTER 1"
+ ],
+ "hook_hl": 0,
+ "strip": "Military base: 10 steps",
+ "strip_side": "A jet and a tank",
+ "cta": "Part 8: Night secrets • Follow",
+ "sources": [
+  "Dot Esports",
+  "games.gg",
+  "GamesFuze",
+  "Beebom",
+  "PC Gamer"
+ ],
+ "items": [
+  {
+   "icon": "📍",
+   "title": "Mile Zero Air Station",
+   "detail": "Goose Key, southeast of Key Lento"
+  },
+  {
+   "icon": "🗓️",
+   "title": "Open from Chapter 1",
+   "detail": "Right after the Gone Fishing mission"
+  },
+  {
+   "icon": "💾",
+   "title": "Save + wear armor",
+   "detail": "Soldiers shoot on sight"
+  },
+  {
+   "icon": "🏍️",
+   "title": "Southeast stunt jump",
+   "detail": "South road, dirt mound at full speed"
+  },
+  {
+   "icon": "🚤",
+   "title": "Or come by boat",
+   "detail": "West side, climb the lower fence"
+  },
+  {
+   "icon": "🚧",
+   "title": "Skip the main gate",
+   "detail": "Most soldiers + instant 4 stars"
+  },
+  {
+   "icon": "✈️",
+   "title": "Jets: north airfield",
+   "detail": "Hauners P996-Lazer, by the hangars"
+  },
+  {
+   "icon": "🪖",
+   "title": "Tanks: south lot",
+   "detail": "Hauners Rhino = instant 3 stars"
+  },
+  {
+   "icon": "🚨",
+   "title": "Jet = 2 jets chase you",
+   "detail": "Take off right away"
+  },
+  {
+   "icon": "🚫",
+   "title": "Tank can't be garaged",
+   "detail": "Military vehicles have trackers"
+  }
+ ]
+}
