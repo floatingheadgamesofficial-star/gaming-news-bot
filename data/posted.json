@@ -940,5 +940,20 @@
   "reel_media_id": "18136790021490289",
   "story_media_id": "18142014433641106",
   "note": "Sources describe only one restricted area (Mile Zero; games.gg: the only military base in Leonida), so Part 7 covers that base. Left out single-source or disputed claims: 5- or 6-star entry levels, 'Challenging Tank' trophy (GTABase only), no-key vehicles, yellow map marking (Insider only). SVG says fences can't be jumped, the other pages say the stunt jump works; majority kept. Military-vehicle theft is normal gameplay, not a glitch."
+ },
+ {
+  "date": "2026-12-15",
+  "slot": "11:50",
+  "time": "11:51",
+  "type": "meme",
+  "format": "meme",
+  "meme_id": "wanted",
+  "bg_image": "data/screens/lucia-caminos-07.jpg",
+  "headline": "GTA 5: lose the cops and you're done. GTA 6: new outfit, new haircut, split up, hide the gun",
+  "video": "data/posts/2026-12-15/1150-reel.mp4",
+  "commit": "1d7979ddce3614734b149f43a24bdfd108502941",
+  "reel_media_id": "18129129979933929",
+  "story_media_id": "18153259909563455",
+  "note": "Ready post from data/next-post.json (first meme Reel, made in chat with the user); thumb_offset 6000"
  }
 ]
