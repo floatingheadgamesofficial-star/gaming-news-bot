@@ -984,5 +984,34 @@
   "commit": "6d411d83f2f38b1986795e3094b93eae34b64b09",
   "reel_media_id": "18476980516184249",
   "story_media_id": "18102014276410067"
+ },
+ {
+  "date": "2026-12-15",
+  "time": "19:43",
+  "slot": "19:40",
+  "type": "guide",
+  "format": "checklist",
+  "series": "hidden_mechanics",
+  "part": 8,
+  "theme": "crimson",
+  "anim": "scan",
+  "bg_image": "data/screens/jason-and-lucia-02.jpg",
+  "headline": "DON'T ROB A BANK YET",
+  "topic": "Heist tricks: 10 robbery rules (delivers promised next_topic 'Heist tricks')",
+  "sources": [
+   "https://metaforge.app/gta-6/gta-6-robberies-heists-guide",
+   "https://www.keengamer.com/articles/guides/gta-6-best-bank-robbery-guide/",
+   "https://www.altchar.com/guides/grand-theft-auto-6-11-robbery-tips-for-the-perfect-score-aW0Pl7Y7pb12",
+   "https://www.tweaktown.com/news/114989/gta-6-money-guide-how-one-bank-vault-run-can-bring-in-dollars300000-in-marked-bills/index.html",
+   "https://playday.one/2026/12/09/gta-6-how-to-rob-bank-vaults/"
+  ],
+  "evidence": [
+   "Windsor (14d): hidden_mechanics Part 7 phone tricks 133 views, 46.3% skip (lowest skip of guide Reels this week); Part 6 Focus 114 views, 48% skip",
+   "data/trends.md 2026-12-13: heist walkthrough 'robbed $1,000,000 undetected' 404K TikTok (287x); 2026-12-14: '5 best vehicles to rob the biggest banks' 526K TikTok (202x)",
+   "Promised on hidden_mechanics Part 7: 'Part 8: heist tricks'"
+  ],
+  "next_part_label": "Partner AI",
+  "reel_media_id": "18115498376232242",
+  "story_media_id": "18123712829092917"
  }
 ]
