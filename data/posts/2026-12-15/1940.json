@@ -1,0 +1,74 @@
+{
+ "tag": "GTA 6 • Part 8",
+ "music": "tense",
+ "theme": "crimson",
+ "anim": "scan",
+ "bg_image": "data/screens/jason-and-lucia-02.jpg",
+ "hook": [
+  "DON'T ROB",
+  "A BANK YET"
+ ],
+ "hook_hl": 1,
+ "strip": "10 rules for $205K heists",
+ "strip_side": "Up to $205K a vault",
+ "cta": "Part 9: Partner AI • Follow",
+ "sources": [
+  "MetaForge",
+  "KeenGamer",
+  "AltChar",
+  "TweakTown",
+  "Playday"
+ ],
+ "items": [
+  {
+   "icon": "💾",
+   "title": "Save first",
+   "detail": "Manual save before every robbery"
+  },
+  {
+   "icon": "🎭",
+   "title": "Mask on at the start",
+   "detail": "Then swap outfits: cops share your look"
+  },
+  {
+   "icon": "🔇",
+   "title": "Go silenced",
+   "detail": "Loud shots alert the whole bank"
+  },
+  {
+   "icon": "👫",
+   "title": "Bring your partner",
+   "detail": "Hand Over Bag: 4 bags, not 2"
+  },
+  {
+   "icon": "📡",
+   "title": "Dye Pack Jammer",
+   "detail": "Credit Check (Ch. 3), or no fence"
+  },
+  {
+   "icon": "💵",
+   "title": "Sell to Yasmani",
+   "detail": "Little Cuba: marked bills + jewelry"
+  },
+  {
+   "icon": "🚚",
+   "title": "Follow armored vans",
+   "detail": "Vaults can't be blown: guard opens"
+  },
+  {
+   "icon": "📱",
+   "title": "$10K van tip",
+   "detail": "From Yasmani, or spot vans yourself"
+  },
+  {
+   "icon": "⭐",
+   "title": "Vault = 4 stars",
+   "detail": "Instant 4-star Wanted Level"
+  },
+  {
+   "icon": "🚗",
+   "title": "Registered stash car",
+   "detail": "Bags in its trunk, near the bank"
+  }
+ ]
+}
