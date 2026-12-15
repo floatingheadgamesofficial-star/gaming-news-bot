@@ -193,3 +193,4 @@
 - Quality: the queued 11:50 meme ("wanted") checked at 1 s and 6 s: setup on top, Lucia artwork in the middle, punchline appears below, handle and Rockstar credit; 7 s, nothing overlaps. Caption has no invented facts.
 - Change: NONE (plan rule: the new memes & checklists plan made at 10:50 runs untouched until 2026-12-18; nothing to judge yet — 0 meme posts so far).
 - Watch at the night review: reach and shares of the 11:50 / 15:50 / 21:50 memes (win = 300+ reach or 3+ shares) vs the ~100-reach ceiling of every post since 2026-12-11.
+- 2026-12-15 21:53: 21:50 meme Reel posted (pro-psycho). vidIQ lookup skipped: balance 7 credits (needs >10), resets 2027-01-10.

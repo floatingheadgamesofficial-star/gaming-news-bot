@@ -1013,5 +1013,19 @@
   "next_part_label": "Partner AI",
   "reel_media_id": "18115498376232242",
   "story_media_id": "18123712829092917"
+ },
+ {
+  "date": "2026-12-15",
+  "slot": "21:50",
+  "time": "21:53",
+  "type": "meme",
+  "format": "meme",
+  "meme_id": "pro-psycho",
+  "bg_image": "data/screens/jason-duval-16.jpg",
+  "headline": "Me: \"I'll play Professional this run\" Also me, 10 minutes later: / Psycho. Can't even surrender anymore",
+  "video": "data/posts/2026-12-15/2150-reel.mp4",
+  "commit": "675d74a5b624ca9fbd8cc0de741aa68f7b499f22",
+  "reel_media_id": "17990586303105450",
+  "story_media_id": "18184426231447002"
  }
 ]
