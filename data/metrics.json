@@ -1809,5 +1809,148 @@
     "skip_rate": 0.536
    }
   ]
+ },
+ {
+  "date": "2026-12-15",
+  "taken_sgt": "10:55",
+  "review": "morning",
+  "followers": 3,
+  "media_count": 42,
+  "cache_age": null,
+  "note": "last_7dT pull (11 newest posts kept here); 0 comments and 0 shares on every post since 2026-12-12; first meme Reel not posted yet (11:50)",
+  "posts": [
+   {
+    "media_id": "18136790021490289",
+    "type": "REELS",
+    "timestamp": "2026-12-15T00:45:56+0000",
+    "views": 139,
+    "reach": 106,
+    "likes": 0,
+    "comments": 0,
+    "saves": 0,
+    "shares": 0,
+    "skip_rate": 0.55
+   },
+   {
+    "media_id": "18029182133931223",
+    "type": "REELS",
+    "timestamp": "2026-12-14T13:56:45+0000",
+    "views": 133,
+    "reach": 111,
+    "likes": 3,
+    "comments": 0,
+    "saves": 1,
+    "shares": 0,
+    "skip_rate": 0.463
+   },
+   {
+    "media_id": "18657337198022159",
+    "type": "REELS",
+    "timestamp": "2026-12-14T11:45:08+0000",
+    "views": 126,
+    "reach": 102,
+    "likes": 2,
+    "comments": 0,
+    "saves": 2,
+    "shares": 0,
+    "skip_rate": 0.578
+   },
+   {
+    "media_id": "18114109639917983",
+    "type": "REELS",
+    "timestamp": "2026-12-14T07:55:48+0000",
+    "views": 114,
+    "reach": 100,
+    "likes": 0,
+    "comments": 0,
+    "saves": 1,
+    "shares": 0,
+    "skip_rate": 0.48
+   },
+   {
+    "media_id": "18351446833285520",
+    "type": "REELS",
+    "timestamp": "2026-12-14T00:44:56+0000",
+    "views": 180,
+    "reach": 114,
+    "likes": 0,
+    "comments": 0,
+    "saves": 0,
+    "shares": 0,
+    "skip_rate": 0.571
+   },
+   {
+    "media_id": "18121712393609216",
+    "type": "REELS",
+    "timestamp": "2026-12-13T13:59:11+0000",
+    "views": 119,
+    "reach": 103,
+    "likes": 0,
+    "comments": 0,
+    "saves": 3,
+    "shares": 0,
+    "skip_rate": 0.716
+   },
+   {
+    "media_id": "18118880648171592",
+    "type": "REELS",
+    "timestamp": "2026-12-13T11:46:36+0000",
+    "views": 176,
+    "reach": 123,
+    "likes": 3,
+    "comments": 0,
+    "saves": 4,
+    "shares": 0,
+    "skip_rate": 0.537
+   },
+   {
+    "media_id": "18133429376303358",
+    "type": "REELS",
+    "timestamp": "2026-12-13T07:55:32+0000",
+    "views": 129,
+    "reach": 117,
+    "likes": 1,
+    "comments": 0,
+    "saves": 4,
+    "shares": 0,
+    "skip_rate": 0.522
+   },
+   {
+    "media_id": "18139654489778831",
+    "type": "REELS",
+    "timestamp": "2026-12-13T05:13:25+0000",
+    "views": 16,
+    "reach": 14,
+    "likes": 0,
+    "comments": 0,
+    "saves": 0,
+    "shares": 0,
+    "skip_rate": 0.714
+   },
+   {
+    "media_id": "18185420122432018",
+    "type": "REELS",
+    "timestamp": "2026-12-13T03:44:33+0000",
+    "views": 149,
+    "reach": 112,
+    "likes": 0,
+    "comments": 0,
+    "saves": 1,
+    "shares": 0,
+    "skip_rate": 0.54
+   },
+   {
+    "media_id": "18107775242355486",
+    "type": "REELS",
+    "timestamp": "2026-12-13T00:46:09+0000",
+    "views": 162,
+    "reach": 110,
+    "likes": 1,
+    "comments": 0,
+    "saves": 3,
+    "shares": 0,
+    "skip_rate": 0.591
+   }
+  ]
  }
 ]

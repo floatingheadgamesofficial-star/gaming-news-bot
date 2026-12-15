@@ -185,3 +185,11 @@
 - Change (user present, full freedom): MEME Reels (new section M, templates/meme.html, newsbot/make_meme_reel.py, data/memes.json bank of 22 jokes built on facts we already checked) at 11:50, 15:50, 21:50 and at 13:10 when there's no big news. Checklists stay at 08:40 and 19:40. Slideshows and question Reels stopped. Scheduled tasks updated to match (guide Reels 08:40/19:40; slideshow task renamed "GTA 6 meme Reels" 11:50/15:50/21:50; 13:10 task falls back to a meme; cross-check slot list; review prompt).
 - First meme queued for 11:50 via data/next-post.json ("GTA 5: lose the cops... GTA 6: new outfit, new haircut, split up, hide the gun").
 - Gameplay clips: if the user sends GTA 6 clips they recorded, cut them into clip Reels in chat and queue them for meme slots.
+
+## 2026-12-15 (10:55, morning review) — numbers only, no change (new plan day 1)
+- Numbers (Windsor, no cache): 3 followers (+0 since the night review, +0 since 2026-12-12), 42 media; 19,997 to go to 20,000. 0 comments and 0 shares on every post in 3 days; data/replied.json empty.
+- Yesterday (2026-12-14 SGT), final: hidden_mechanics Part 5 Pro vs Psycho checklist (08:40) 180 views / 114 reach (best); phone-tricks slideshow (21:50) 133 / 111 / 3 likes / 46.3% skip; secrets Part 6 bunkers checklist (19:40) 126 / 102 / 2 saves; Focus slideshow (15:50) 114 / 100. Day total ~553 views over 4 posts (13:10 failed, 11:40 deleted by the user).
+- Overnight: secrets Part 7 Mile Zero checklist (08:40) 139 views / 106 reach / 55% skip in ~2 h, on track with the best checklists.
+- Quality: the queued 11:50 meme ("wanted") checked at 1 s and 6 s: setup on top, Lucia artwork in the middle, punchline appears below, handle and Rockstar credit; 7 s, nothing overlaps. Caption has no invented facts.
+- Change: NONE (plan rule: the new memes & checklists plan made at 10:50 runs untouched until 2026-12-18; nothing to judge yet — 0 meme posts so far).
+- Watch at the night review: reach and shares of the 11:50 / 15:50 / 21:50 memes (win = 300+ reach or 3+ shares) vs the ~100-reach ceiling of every post since 2026-12-11.
