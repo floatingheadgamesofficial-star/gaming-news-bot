@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Clip overlay</title>
+<style>
+@font-face{font-family:"Fira Sans";src:url("fonts/FiraSans-SemiBold.ttf");font-weight:600}
+@font-face{font-family:"Fira Sans";src:url("fonts/FiraSans-Regular.ttf");font-weight:400}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:transparent;font-family:"Fira Sans",sans-serif;color:#fff}
+.panel{position:absolute;left:0;width:1080px;background:#000}
+.hook{position:absolute;left:64px;right:64px;font-weight:600;font-size:66px;line-height:1.16;white-space:pre-line}
+.punch{position:absolute;left:64px;right:64px;font-weight:600;font-size:66px;line-height:1.16;white-space:pre-line}
+.foot{position:absolute;left:64px;right:64px;display:flex;justify-content:space-between;font-size:28px;color:#8a8a8a}
+</style></head>
+<body>
+<div class="panel" id="top"></div><div class="panel" id="bot"></div>
+<div class="hook" id="hook"></div><div class="punch" id="punch"></div>
+<div class="foot" id="foot"><span id="handle"></span><span id="credit"></span></div>
+<script>
+const $ = id => document.getElementById(id);
+// lays out: hook text, a transparent window of height H for the video, then the punch line; returns the window's top
+window.setup = async function (d) {
+  const H = d.video_h;
+  $("hook").textContent = d.hook; $("punch").textContent = d.punch || "";
+  $("handle").textContent = d.handle || "@daily_gaming_news_fgh"; $("credit").textContent = d.credit || "";
+  await document.fonts.ready;
+  let s = 66; $("hook").style.fontSize = s + "px";
+  while ($("hook").offsetHeight > 330 && s > 46) { s -= 3; $("hook").style.fontSize = s + "px"; }
+  $("punch").style.fontSize = s + "px";
+  const hh = $("hook").offsetHeight, ph = d.punch ? $("punch").offsetHeight + 40 : 0;
+  const total = hh + 44 + H + ph, top = Math.max(200, Math.round(930 - total / 2));
+  $("hook").style.top = top + "px";
+  const vy = top + hh + 44;
+  $("top").style.top = "0px"; $("top").style.height = vy + "px";
+  $("bot").style.top = (vy + H) + "px"; $("bot").style.height = (1920 - vy - H) + "px";
+  $("punch").style.top = (vy + H + 40) + "px";
+  $("foot").style.top = "1650px";
+  window.BOTTOM = d.punch ? vy + H + ph : vy + H;
+  window.VY = vy;
+  return vy;
+};
+window.showPunch = on => { $("punch").style.opacity = on ? 1 : 0; };
+</script></body></html>
