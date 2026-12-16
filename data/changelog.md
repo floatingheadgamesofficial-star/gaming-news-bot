@@ -202,3 +202,12 @@
 - Quality: 21:50 meme frame at 6 s: setup, Jason screenshot, punchline, handle and credit, nothing overlaps; 19:40 checklist first frame shows hook, all 10 items, Part 8 and "Part 9: Partner AI • Follow". 13:10 caption lacked the blank line before the hashtags (minor).
 - Change (quality fix, plan untouched): AUTOPOST section M caption rule. The 13:10 and 15:50 memes both used the same natural line "Be honest, how many times? 😅" on the same day, and the second one got 2 views. Now the line must be written for that joke, must not repeat any of the last 3 meme captions, and is recorded as "caption_line" in data/posted.json. Not proven to be the cause (could also be the jail image or random suppression), but repeated near-identical captions are a known spam signal and the rule already said "vary it".
 - Watch next: whether any meme gets past ~120 reach or gets a share; if the 15:50-type 0-reach repeats, look at what those posts share.
+
+## 2026-12-16 (10:55, morning review) — no change (plan day 2)
+- Numbers (Windsor, no cache): 3 followers (+0 since the night review, +0 since 2026-12-12), 48 media; 19,997 to go to 20,000. 0 comments and 0 shares on every post; comments table empty for 7 days; data/replied.json empty.
+- Yesterday (2026-12-15 SGT), final: heist checklist (hidden_mechanics Part 8, 19:40) 193 views / 124 reach / 65.6% skip (best); bond-car meme (13:10) 154 / 116 / 1 like / 31.0% skip; wanted meme (11:50) 141 / 111 / 36.9% skip; Mile Zero checklist (08:40) 139 / 107 / 56% skip; pro-psycho meme (21:50) 118 / 109 / 44.4% skip; busted-atm meme (15:50) 2 / 1 (still suppressed). Day total ~747 views over 6 posts.
+- Overnight: night-secrets checklist (secrets Part 8, 08:40) 173 views / 112 reach / 2 saves / 49.1% skip in ~2 h (lowest checklist skip in a week).
+- Memes vs checklists: 4 fair meme posts 118-154 views (avg ~138), reach 109-116, skip 31-44%; checklists 139-193 (avg ~168), reach 107-124, skip 49-66%. No meme win yet (needs 300+ reach or 3+ shares); 5 of the 9 meme posts the plan allows before the "say so plainly" check.
+- Quality: 08:40 first frame and story: hook, Part 8, all 8 items, ticks on the story, "Part 9: NPCs who pay • Follow" and sources, nothing overlaps.
+- Change: NONE. The memes & checklists plan runs untouched to 2026-12-18; only 2 posts since last night's caption-line fix (under ~5), so nothing to judge it on.
+- Watch next: today's 11:50 / 13:10 / 15:50 memes with the new unique caption lines (any repeat of 0-reach?), meme reach/shares vs the ~115 ceiling, and net follows.

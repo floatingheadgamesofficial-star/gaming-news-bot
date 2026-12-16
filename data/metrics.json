@@ -2093,5 +2093,159 @@
     "what": "checklist pro vs psycho"
    }
   ]
+ },
+ {
+  "date": "2026-12-16",
+  "taken_sgt": "10:55",
+  "review": "morning",
+  "followers": 3,
+  "media_count": 48,
+  "cache_age": null,
+  "note": "last_3dT pull; 0 comments and 0 shares on every post; comments table empty (7d)",
+  "posts": [
+   {
+    "media_id": "18029182133931223",
+    "type": "REELS",
+    "timestamp": "2026-12-14T13:56:45+0000",
+    "views": 135,
+    "reach": 111,
+    "likes": 3,
+    "comments": 0,
+    "saves": 1,
+    "shares": 0,
+    "skip_rate": 0.468,
+    "what": "slideshow hidden_mechanics P7 phone"
+   },
+   {
+    "media_id": "18657337198022159",
+    "type": "REELS",
+    "timestamp": "2026-12-14T11:45:08+0000",
+    "views": 126,
+    "reach": 102,
+    "likes": 2,
+    "comments": 0,
+    "saves": 2,
+    "shares": 0,
+    "skip_rate": 0.578,
+    "what": "checklist secrets P6 bunkers"
+   },
+   {
+    "media_id": "18114109639917983",
+    "type": "REELS",
+    "timestamp": "2026-12-14T07:55:48+0000",
+    "views": 114,
+    "reach": 100,
+    "likes": 0,
+    "comments": 0,
+    "saves": 1,
+    "shares": 0,
+    "skip_rate": 0.48,
+    "what": "slideshow hidden_mechanics P6 focus"
+   },
+   {
+    "media_id": "18351446833285520",
+    "type": "REELS",
+    "timestamp": "2026-12-14T00:44:56+0000",
+    "views": 181,
+    "reach": 115,
+    "likes": 0,
+    "comments": 0,
+    "saves": 0,
+    "shares": 0,
+    "skip_rate": 0.575,
+    "what": "checklist hidden_mechanics P5 pro-psycho"
+   },
+   {
+    "media_id": "17990586303105450",
+    "type": "REELS",
+    "timestamp": "2026-12-15T13:52:29+0000",
+    "views": 118,
+    "reach": 109,
+    "likes": 0,
+    "comments": 0,
+    "saves": 0,
+    "shares": 0,
+    "skip_rate": 0.444,
+    "what": "meme pro-psycho 21:50"
+   },
+   {
+    "media_id": "18115498376232242",
+    "type": "REELS",
+    "timestamp": "2026-12-15T11:44:55+0000",
+    "views": 193,
+    "reach": 124,
+    "likes": 0,
+    "comments": 0,
+    "saves": 0,
+    "shares": 0,
+    "skip_rate": 0.656,
+    "what": "checklist hidden_mechanics P8 heist"
+   },
+   {
+    "media_id": "18476980516184249",
+    "type": "REELS",
+    "timestamp": "2026-12-15T07:52:56+0000",
+    "views": 2,
+    "reach": 1,
+    "likes": 0,
+    "comments": 0,
+    "saves": 0,
+    "shares": 0,
+    "skip_rate": 0,
+    "what": "meme busted-atm 15:50 (suppressed)"
+   },
+   {
+    "media_id": "18141077248632506",
+    "type": "REELS",
+    "timestamp": "2026-12-15T05:12:44+0000",
+    "views": 154,
+    "reach": 116,
+    "likes": 1,
+    "comments": 0,
+    "saves": 0,
+    "shares": 0,
+    "skip_rate": 0.31,
+    "what": "meme bond-car 13:10"
+   },
+   {
+    "media_id": "18129129979933929",
+    "type": "REELS",
+    "timestamp": "2026-12-15T03:51:16+0000",
+    "views": 141,
+    "reach": 111,
+    "likes": 0,
+    "comments": 0,
+    "saves": 0,
+    "shares": 0,
+    "skip_rate": 0.369,
+    "what": "meme wanted 11:50"
+   },
+   {
+    "media_id": "18136790021490289",
+    "type": "REELS",
+    "timestamp": "2026-12-15T00:45:56+0000",
+    "views": 139,
+    "reach": 107,
+    "likes": 0,
+    "comments": 0,
+    "saves": 0,
+    "shares": 0,
+    "skip_rate": 0.56,
+    "what": "checklist secrets P7 mile zero"
+   },
+   {
+    "media_id": "17886352467628103",
+    "type": "REELS",
+    "timestamp": "2026-12-16T00:46:46+0000",
+    "views": 173,
+    "reach": 112,
+    "likes": 0,
+    "comments": 0,
+    "saves": 2,
+    "shares": 0,
+    "skip_rate": 0.491,
+    "what": "checklist secrets P8 night secrets (~2 h)"
+   }
+  ]
  }
 ]
