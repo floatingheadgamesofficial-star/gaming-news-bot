@@ -1027,5 +1027,42 @@
   "commit": "675d74a5b624ca9fbd8cc0de741aa68f7b499f22",
   "reel_media_id": "17990586303105450",
   "story_media_id": "18184426231447002"
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "08:40",
+  "time": "08:47",
+  "type": "guide",
+  "format": "checklist",
+  "series": "secrets",
+  "part": 8,
+  "theme": "ocean",
+  "anim": "tick",
+  "bg_image": "data/screens/port-gellhorn-01.jpg",
+  "headline": "WRONG HOUR? NO REWARD: 8 secrets on a clock",
+  "topic": "Night secrets (promised next_topic on Part 7): time windows for Chase fox-suit rescue 9PM-4AM, Vice City portal Reactor 2 7PM-6AM, Circles of Hell midnight-4AM, lighthouse ghosts/Cursed Knife after midnight, UFO after 2AM, roadside ghost 1-4AM, Skunk Ape night hunt, bonus daytime Scarface room 12-1PM",
+  "sources": [
+   "https://beebom.com/gta-6-furry-mission-location-furry-dw-9-reward/",
+   "https://www.gtabase.com/gta-6/strangers/no-paws-clause",
+   "https://www.svg.com/2333099/gta-6-furries-furry-dw-9-location-explained/",
+   "https://www.theclick.gg/gta-6-no-paws-clause/",
+   "https://conquestcapped.com/guides/gta-6/easter-eggs/",
+   "https://www.gaming.net/best-gta-6-secrets-easter-eggs/",
+   "https://gameboost.com/blog/gta-6-easter-eggs-guide",
+   "https://egw.news/gaming/news/38849/gta-6-paranormal-guide-ten-encounters-after-dark-xbvX8OJGa",
+   "https://powerupgaming.co.uk/2026/12/06/gta-6-best-random-npc-events-living-world-secrets/",
+   "https://timesaver.gg/blog/gta-6-random-events",
+   "https://playday.one/2026/12/01/gta-6-easter-eggs-secrets-hidden-quests/",
+   "https://beebom.com/gta-6-easter-eggs/"
+  ],
+  "evidence": [
+   "Windsor (7d): checklists 114-193 views; secrets Part 7 Mile Zero 139 views / 107 reach / 56% skip; previous guide was hidden_mechanics, so a different series",
+   "Promised on secrets Part 7: 'Part 8: Night secrets'",
+   "data/trends.md 2026-12-14: 'creepy secrets that only appear at certain times' 226K IG (175x); 2026-12-10: 'Never ignore this furry' 6.2M IG (637x)",
+   "Item agreement: Chase 9PM-4AM Beebom+GTABase+SVG+TheClick, Crosstown Beebom+GameBoost, Ch.3+ SVG+Beebom, SMG or cash all 4 (cash amount disputed so not shown); portal 7PM-6AM ConquestCapped+gaming.net, Tommy shirt ConquestCapped+GameBoost+gaming.net; Hell midnight-4AM ConquestCapped (safe window)+EGW (10PM-4AM), max Health+shotgun both; lighthouse after midnight ConquestCapped+gaming.net+EGW, Cursed Knife all; UFO after 2AM ConquestCapped+GameBoost+EGW+Timesaver, alone ConquestCapped+EGW+Gamertag, 3 stats EGW+ConquestCapped; roadside ghost 1-4AM alone GameBoost+PowerUp, Lummox both; Skunk Ape night ConquestCapped+gaming.net+EGW, tranq sniper ConquestCapped+EGW; Scarface room 12-1PM ConquestCapped + 'middle of the day' Playday, Little Friend both"
+  ],
+  "next_part_label": "NPCs who pay",
+  "reel_media_id": "17886352467628103",
+  "story_media_id": "18099781277443389"
  }
 ]
