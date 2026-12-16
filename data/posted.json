@@ -1064,5 +1064,20 @@
   "next_part_label": "NPCs who pay",
   "reel_media_id": "17886352467628103",
   "story_media_id": "18099781277443389"
+ },
+ {
+  "date": "2026-12-16",
+  "time": "11:53",
+  "slot": "11:50",
+  "type": "meme",
+  "format": "meme",
+  "meme_id": "arthur-hat",
+  "headline": "Finding Arthur Morgan's hat at a Port Gellhorn yard sale for $35. Rockstar knew EXACTLY what they were doing 🤠",
+  "caption_line": "Red Dead fans, did you grab it on sight?",
+  "bg_image": "data/screens/port-gellhorn-06.jpg",
+  "video": "data/posts/2026-12-16/1150-reel.mp4",
+  "commit": "91c75656bf6432e7f003262fd7736ae42a927872",
+  "reel_media_id": "17876440629648843",
+  "story_media_id": "18381596131245888"
  }
 ]
