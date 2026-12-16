@@ -1,0 +1,25 @@
+{
+ "tag": "GTA 6 • Part 9",
+ "music": "drive",
+ "theme": "mint",
+ "anim": "fill",
+ "bg_image": "data/screens/jason-and-lucia-06.jpg",
+ "hook": ["YOUR PARTNER", "CAN DO THIS?"],
+ "hook_hl": 1,
+ "strip": "10 partner AI tricks",
+ "strip_side": "Most players miss these",
+ "cta": "Part 10: Getaway cars • Follow",
+ "sources": ["KeenGamer", "Beebom", "Red Bull", "Mobalytics", "XboxPlay", "iXBT"],
+ "items": [
+  {"icon": "🎮", "title": "Partner Menu", "detail": "Hold D-pad Right (a tap does something else)", "buttons": "DRIGHT"},
+  {"icon": "🔁", "title": "Swap characters", "detail": "On foot, in a car, boat or plane", "buttons": "DRIGHT + R1"},
+  {"icon": "📍", "title": "Meet Up / Split Up", "detail": "Your partner drives over to you", "buttons": "DRIGHT + TRI"},
+  {"icon": "🗺️", "title": "Free taxi", "detail": "Set a pin, swap to the passenger"},
+  {"icon": "🔫", "title": "You shoot, they drive", "detail": "In a chase the AI keeps the wheel"},
+  {"icon": "💰", "title": "Robbery roles", "detail": "Partner covers people while you loot"},
+  {"icon": "📱", "title": "Call them in", "detail": "Call or text your partner by phone"},
+  {"icon": "🚨", "title": "Split up after a job", "detail": "Cops look for the pair together"},
+  {"icon": "🏋️", "title": "Train together", "detail": "At the gym, partner gets the same gains"},
+  {"icon": "⛔", "title": "Greyed-out portrait?", "detail": "Partner busy or story-locked: wait"}
+ ]
+}
