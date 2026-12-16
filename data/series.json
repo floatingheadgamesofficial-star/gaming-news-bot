@@ -23,7 +23,7 @@
  },
  "hidden_mechanics": {
   "name": "Mechanics the game never explains",
-  "next_part": 9,
+  "next_part": 10,
   "covered": [
    "Part 1: 10 things never explained: wallet cash lost on death/bust, bank at ATM, yellow X, separate Criminal Profiles, Focus from non-lethal, Pay 'n' Spray heat, cloud CCTV, register tracked cars, WAiNK car scan, Key Cloner (2026-12-12)",
    "Part 2: wanted level: hollow/flashing/red/six stars, mask before crime, change look, split up, stash weapon (2026-12-12)",
@@ -32,9 +32,10 @@
    "Part 5: Pro vs Psycho Criminal Profile: 5 levels, separate profiles, D-pad Right, Focus by level, no surrender at Psycho, what lowers it, self-defense OK, climb back, Irredeemable permanent (2026-12-14)",
    "Part 6: 9 Focus tricks: unlock in Down to Earth + L3/R3, red vs yellow, loot highlight, car tires/engine/fuel tank, track cops, drinks refill, shower/sleep, adrenaline, max Focus activities (2026-12-14)",
    "Part 7: 9 phone tricks: D-pad Up / hold for WAiNK, WAiNK landmarks, WhatUp map pins, RydeMe skip trip, Scooter Bros delivery, Cop Scanner plugin, Weather forecast, Reminders, Vice City Real Estate garages (2026-12-14)",
-   "Part 8: 10 heist rules: save, mask then swap outfit, silenced, Hand Over Bag 4 bags, Dye Pack Jammer (Credit Check), Yasmani Little Cuba, follow armored vans, $10K van tip, vault 4 stars, registered stash car (2026-12-15)"
+   "Part 8: 10 heist rules: save, mask then swap outfit, silenced, Hand Over Bag 4 bags, Dye Pack Jammer (Credit Check), Yasmani Little Cuba, follow armored vans, $10K van tip, vault 4 stars, registered stash car (2026-12-15)",
+   "Part 9: 10 partner AI tricks: Partner Menu D-pad Right, swap +R1, Meet Up/Split Up +Triangle, free taxi pin, shoot while AI drives, robbery roles, call/text, split up after job, gym same gains, greyed-out portrait (2026-12-16)"
   ],
-  "next_topic": "Partner AI"
+  "next_topic": "Getaway cars"
  },
  "money": {
   "name": "Legit money tips",

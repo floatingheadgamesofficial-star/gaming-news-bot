@@ -1106,5 +1106,37 @@
   "caption_line": "Best lifeguard in Leonida, no notes 🌊",
   "reel_media_id": "18018155711761625",
   "story_media_id": "18127136654284522"
+ },
+ {
+  "date": "2026-12-16",
+  "time": "19:44",
+  "slot": "19:40",
+  "type": "guide",
+  "format": "checklist",
+  "series": "hidden_mechanics",
+  "part": 9,
+  "theme": "mint",
+  "anim": "fill",
+  "bg_image": "data/screens/jason-and-lucia-06.jpg",
+  "headline": "YOUR PARTNER CAN DO THIS?",
+  "topic": "Partner AI: 10 tricks (Partner Menu, swap, Meet Up/Split Up, free taxi, shoot while AI drives, robbery roles, call by phone, split up after a job, gym together, greyed-out portrait)",
+  "next_topic": "Getaway cars",
+  "sources": [
+   "https://www.keengamer.com/articles/guides/how-to-switch-between-jason-and-lucia-in-gta-6/",
+   "https://beebom.com/gta-6-dual-protagonists-switching-system-guide/",
+   "https://beebom.com/gta-6-lets-you-call-in-jason-lucia-for-heists-summon-using-phone/amp/",
+   "https://www.redbull.com/gb-en/gta-6-jason-lucia-abilities-teamwork",
+   "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-how-to-switch-jason-lucia",
+   "https://xboxplay.games/gta-6/gta-6-how-to-make-jason-or-lucia-drive-controls-77632",
+   "https://ixbt.games/en/articles/2026/11/26/kak-vyzat-maksimum-iz-otnosenii-dzeisona-i-lusii-v-gta-vi-vse-vzaimodeistviia-i-propuskaemye-sceny.amp.html"
+  ],
+  "evidence": [
+   "Windsor 14d: hidden_mechanics Part 8 (heist rules) 194 views, best guide of the last 3 days; secrets Part 8 175 views (previous guide, so not repeated)",
+   "Promised on Part 8: 'Part 9: Partner AI' (series next_topic)",
+   "data/trends.md 2026-12-14: Partner AI 'Lucia is smarter than you think' 192K TikTok (274x); 'Unexplained Mechanics Pt. 3' 2M IG (70x)",
+   "Next topic: trends.md robbery vehicles '5 best vehicles to rob the biggest banks' 526K TikTok (202x)"
+  ],
+  "reel_media_id": "18062993300568172",
+  "story_media_id": "17983878296915576"
  }
 ]
