@@ -1,0 +1,23 @@
+{
+ "tag": "GTA 6 • Part 8",
+ "music": "tense",
+ "theme": "ocean",
+ "anim": "tick",
+ "bg_image": "data/screens/port-gellhorn-01.jpg",
+ "hook": ["WRONG HOUR?", "NO REWARD"],
+ "hook_hl": 1,
+ "strip": "8 secrets on a clock",
+ "strip_side": "Check the in-game time",
+ "cta": "Part 9: NPCs who pay • Follow",
+ "sources": ["Beebom", "GTABase", "SVG", "ConquestCapped", "gaming.net", "EGW", "GameBoost", "PowerUp Gaming"],
+ "items": [
+  {"icon": "🦊", "title": "Fox-suit man Chase", "detail": "9 PM-4 AM, Crosstown, Ch. 3+: SMG or cash"},
+  {"icon": "🌴", "title": "Vice City portal", "detail": "Reactor 2, 7 PM-6 AM: Tommy's shirt"},
+  {"icon": "😈", "title": "Circles of Hell", "detail": "Alone, midnight-4 AM: max Health + shotgun"},
+  {"icon": "👻", "title": "Lighthouse ghosts", "detail": "After midnight, dive east: Cursed Knife"},
+  {"icon": "🛸", "title": "UFO: 3 stat boosts", "detail": "After 2 AM, alone, by the Starlet Motel"},
+  {"icon": "🌫️", "title": "Roadside ghost", "detail": "1-4 AM, alone, Lummox back roads"},
+  {"icon": "🦍", "title": "Skunk Ape hunt", "detail": "Night search: tranq sniper + cash"},
+  {"icon": "☀️", "title": "Day only: Scarface room", "detail": "Sunlite Motel, 12-1 PM: Little Friend SMG"}
+ ]
+}
