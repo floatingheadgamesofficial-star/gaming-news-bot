@@ -1,0 +1,24 @@
+{
+ "tag": "GTA 6 • Part 9",
+ "music": "drive",
+ "theme": "violet",
+ "anim": "stamp",
+ "bg_image": "data/screens/boobie-ike-01.jpg",
+ "hook": ["DON'T IGNORE", "THESE NPCs"],
+ "hook_hl": 1,
+ "strip": "10 strangers who pay you",
+ "cta": "Part 10: Rare cars • Follow",
+ "sources": ["GTA Scoop", "GTA6GPS", "GTA6Ops", "Vice City Tracker", "Mythras", "GTA6 Community Wiki"],
+ "items": [
+  {"icon": "🤼", "title": "Beach grappler", "detail": "Vice City beach: choke him out, $1,000"},
+  {"icon": "🩲", "title": "Jackson's pitch", "detail": "Griffin Range, 3 golds first: $6K-$10K"},
+  {"icon": "🚤", "title": "Jet ski streamer", "detail": "Peacock Bay: steal a boat on stream, $1K"},
+  {"icon": "🐄", "title": "Runaway cow", "detail": "Return the farmer's cow: about $1,000"},
+  {"icon": "💔", "title": "Alan's missing wife", "detail": "Key Lento: help find Janet, $300"},
+  {"icon": "📦", "title": "Sahara driver", "detail": "Ch. 3+: deliver 3 parcels, $438 + Focus"},
+  {"icon": "🔥", "title": "Crashed driver", "detail": "Be his witness: he pays thousands"},
+  {"icon": "⌚", "title": "Gene, the naked man", "detail": "Ocean Beach: cover for him, a luxury watch"},
+  {"icon": "🏥", "title": "Wounded hunter", "detail": "South of Hamlet: hospital run, Laird 350"},
+  {"icon": "🚗", "title": "Sal, shooting victim", "detail": "Port Gellhorn: help him, get his Chino"}
+ ]
+}
