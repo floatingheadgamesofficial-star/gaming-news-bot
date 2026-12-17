@@ -1,0 +1,24 @@
+{
+ "tag": "GTA 6 • Part 10",
+ "music": "drive",
+ "theme": "sunset",
+ "anim": "tick",
+ "bg_image": "data/screens/art-jason-and-lucia-lock-and-load-phone.jpg",
+ "hook": ["WRONG CAR", "= BUSTED"],
+ "hook_hl": 1,
+ "strip": "9 getaway car secrets",
+ "strip_side": "Free rides most players miss",
+ "cta": "Part 11: Car mods & nitro • Follow",
+ "sources": ["TechWiser", "ItemLevel", "GamesFuze", "FandomWire", "The Tab"],
+ "items": [
+  {"icon": "🔥", "title": "Charred Toros", "detail": "La Perle Trap House (Ch. 3), no tracker"},
+  {"icon": "🛻", "title": "Gunrunner Kamacho", "detail": "Leonida Carrier Warehouse, Balsero"},
+  {"icon": "🪝", "title": "Winch = ATM jobs", "detail": "Kamacho's winch rips ATMs out of walls"},
+  {"icon": "🚙", "title": "T&J Caracara", "detail": "June Warehouse, Port Gellhorn"},
+  {"icon": "🎀", "title": "Vanessa's Growler", "detail": "Garage by Auntie's Place, code 92665"},
+  {"icon": "💗", "title": "Pink Licorice Astron", "detail": "Villa garage on Vespucci Island"},
+  {"icon": "🚐", "title": "Burrito = loot vault", "detail": "Holds 10 stash bags: register one"},
+  {"icon": "🔁", "title": "Two cars out at once", "detail": "Escape fast, load the van after"},
+  {"icon": "⚠️", "title": "Skip supercars", "detail": "Fragile in chases, often have trackers"}
+ ]
+}
