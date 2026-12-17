@@ -1,203 +1,203 @@
 {
-  "note": "Meme bank for MEME Reels (AUTOPOST section M). Every joke rests on a fact already checked on 2+ sources for our guide posts. Use each once; set used to the date. Runs may add new ones under the same rules.",
-  "memes": [
-    {
-      "id": "busted-atm",
-      "setup": "Me after getting Busted with $40K in my wallet because I \"didn't have time\" for an ATM",
-      "punch": "BuckMe's ATM Finder was RIGHT there 💀",
-      "img": "data/screens/jason-duval-07.jpg",
-      "focus": "45% 50%",
-      "fact": "Wallet cash is lost when Wasted/Busted; BuckMe ATM Finder (games.gg, GameRiv; our 2026-12-12 post)",
-      "used": "2026-12-15"
-    },
-    {
-      "id": "bond-car",
-      "setup": "Lucia's bond meter after I hit her with the car ONE time",
-      "punch": "Running on Empty (1/4) 💔",
-      "img": "data/screens/jason-and-lucia-03.jpg",
-      "focus": "40% 50%",
-      "fact": "Hitting your partner with a car drops the bond; lowest level Running on Empty (VGC, KeenGamer; our 2026-12-13 post)",
-      "used": "2026-12-15"
-    },
-    {
-      "id": "pro-psycho",
-      "setup": "Me: \"I'll play Professional this run\"\nAlso me, 10 minutes later:",
-      "punch": "Psycho. Can't even surrender anymore 😈",
-      "img": "data/screens/jason-duval-16.jpg",
-      "focus": "40% 50%",
-      "fact": "At Psycho you can no longer surrender (VGC, Beebom; our 2026-12-14 post)",
-      "used": "2026-12-15"
-    },
-    {
-      "id": "arthur-hat",
-      "setup": "Finding Arthur Morgan's hat at a Port Gellhorn yard sale for $35",
-      "punch": "Rockstar knew EXACTLY what they were doing 🤠",
-      "img": "data/screens/port-gellhorn-06.jpg",
-      "focus": "50% 50%",
-      "fact": "Arthur Morgan's hat, yard sale south Port Gellhorn, $35 (Beebom, FandomWire; our 2026-12-13 post)",
-      "used": "2026-12-16"
-    },
-    {
-      "id": "michael-boat",
-      "setup": "Michael's boat is parked right next to Jason's house in the Keys",
-      "punch": "and its GPS still shows Los Santos 🥲",
-      "img": "data/screens/jason-duval-03.jpg",
-      "focus": "50% 50%",
-      "fact": "Michael's boat by Jason's Key Lento house, GPS shows Los Santos (Beebom, The Loadout; our 2026-12-13 post)",
-      "used": "2026-12-16"
-    },
-    {
-      "id": "jetski-dog",
-      "setup": "POV: you got stranded at sea in GTA 6",
-      "punch": "and a dog on a jet ski comes to save you 🐕",
-      "img": "data/screens/leonida-keys-05.jpg",
-      "focus": "55% 50%",
-      "fact": "Jet ski dog rescue when stranded at sea (Beebom, FandomWire; our 2026-12-13 post)",
-      "used": "2026-12-16"
-    },
-    {
-      "id": "savings",
-      "setup": "Me after saving $2M in Family Savings for the best ending",
-      "punch": "\"savings can't be withdrawn\" 🙂",
-      "img": "data/screens/jason-and-lucia-02.jpg",
-      "focus": "50% 45%",
-      "fact": "Best ending needs $2M in BuckMe Family Savings, which can't be withdrawn (Insider Gaming, MetaForge; our 2026-12-09 post)",
-      "used": null
-    },
-    {
-      "id": "wanted",
-      "setup": "GTA 5: lose the cops and you're done\nGTA 6:",
-      "punch": "new outfit, new haircut, split up, hide the gun 💀",
-      "img": "data/screens/lucia-caminos-07.jpg",
-      "focus": "45% 50%",
-      "fact": "Change outfit/hat/hair, split Jason and Lucia, put away the weapon used (KeenGamer, Beebom; our 2026-12-12 post)",
-      "used": "2026-12-15"
-    },
-    {
-      "id": "hot-area",
-      "setup": "Lost the cops, then drove back to the same spot in the same shirt",
-      "punch": "chase restarts. Change the shirt, bro 🚨",
-      "img": "data/screens/vice-city-22.jpg",
-      "focus": "50% 50%",
-      "fact": "Red stars: the scene stays a Hot Area; return looking the same and the chase restarts (KeenGamer, GTABase; our 2026-12-12 post)",
-      "used": "2026-12-16"
-    },
-    {
-      "id": "texts",
-      "setup": "Ignored Lucia's texts for ONE day",
-      "punch": "bond dropped. The ending is in danger 💔",
-      "img": "data/screens/jason-duval-04.jpg",
-      "focus": "40% 50%",
-      "fact": "Ignoring texts and calls lowers the bond; neglect can cost an ending (VGC, games.gg; our 2026-12-13 post)",
-      "used": "2026-12-17"
-    },
-    {
-      "id": "skunk-ape",
-      "setup": "\"Just one more mission\"\nMe at 4 AM:",
-      "punch": "hunting the Skunk Ape in the swamp 🦍",
-      "img": "data/screens/grassrivers-06.jpg",
-      "focus": "60% 45%",
-      "fact": "Skunk Ape side quest, hunt the swamp at night (KeenGamer, BGR; our 2026-12-12 post)",
-      "used": "2026-12-17"
-    },
-    {
-      "id": "watches",
-      "setup": "Rockstar: there are 34 luxury watches to find for 100%",
-      "punch": "Me, 80 hours in: 3 ⌚",
-      "img": "data/screens/vice-city-02.jpg",
-      "focus": "50% 50%",
-      "fact": "34 luxury watches count toward 100% (KeenGamer, PowerPyx; our 2026-12-13 post)",
-      "used": null
-    },
-    {
-      "id": "dolores",
-      "setup": "Feeding Dolores the snake every single day",
-      "punch": "for a tiny Focus boost. Worth it 🐍",
-      "img": "data/screens/grassrivers-07.jpg",
-      "focus": "30% 50%",
-      "fact": "Feed Dolores, Jason's snake, once a day for a Focus boost (KeenGamer, Den of Geek; our 2026-12-12 post)",
-      "used": null
-    },
-    {
-      "id": "irredeemable",
-      "setup": "Went Irredeemable \"just to see what happens\"",
-      "punch": "loading a save from 9 hours ago 💀",
-      "img": "data/screens/jason-and-lucia-08.jpg",
-      "focus": "50% 50%",
-      "fact": "Irredeemable is permanent; only way out is an older save (VGC, Dexerto; our 2026-12-14 post)",
-      "used": null
-    },
-    {
-      "id": "six-stars",
-      "setup": "Me hitting 6 stars in GTA 6",
-      "punch": "the WHOLE map is a Hot Area now 🚁",
-      "img": "data/screens/jason-duval-17.jpg",
-      "focus": "45% 50%",
-      "fact": "Six stars: the Hot Area covers the whole map (KeenGamer, games.gg; our 2026-12-12 post)",
-      "used": null
-    },
-    {
-      "id": "store-vault",
-      "setup": "Me robbing a store for \"a couple of grand\"\nRockstar's bank vaults:",
-      "punch": "up to $200K (and 4 stars) 💰",
-      "img": "data/screens/jason-and-lucia-15.jpg",
-      "focus": "45% 50%",
-      "fact": "Store stickups a couple of grand; bank vaults up to $200K with 4 stars (KeenGamer, Dexerto; our 2026-12-12 post)",
-      "used": null
-    },
-    {
-      "id": "rydeme",
-      "setup": "20 hours into GTA 6 and I just found out RydeMe works as fast travel",
-      "punch": "all those drives for nothing 📱",
-      "img": "data/screens/jason-duval-19.jpg",
-      "focus": "55% 50%",
-      "fact": "RydeMe works as fast travel (games.gg, Beebom; our 2026-12-14 post)",
-      "used": null
-    },
-    {
-      "id": "hoops",
-      "setup": "Shooting hoops at Jason's house because every basket is +2% Focus",
-      "punch": "NBA career starts now 🏀",
-      "img": "data/screens/vice-city-03.jpg",
-      "focus": "50% 70%",
-      "fact": "Shoot hoops at Jason's house: +2% Focus per basket (KeenGamer, FandomWire; our 2026-12-12 post)",
-      "used": null
-    },
-    {
-      "id": "gym",
-      "setup": "Jason lifting weights at home for more Health",
-      "punch": "me in real life: never heard of a gym 💪",
-      "img": "data/screens/jason-duval-15.jpg",
-      "focus": "45% 40%",
-      "fact": "Lift the weights at home to build Health (KeenGamer, ConsolePulse; our 2026-12-12 post)",
-      "used": null
-    },
-    {
-      "id": "focus",
-      "setup": "Me using Focus in every single fight",
-      "punch": "red = lethal, yellow = takedown. I'm basically psychic 🎯",
-      "img": "data/screens/lucia-caminos-13.jpg",
-      "focus": "35% 50%",
-      "fact": "Focus: red spots lethal, yellow take down (Red Bull, GTABase; our 2026-12-14 post)",
-      "used": null
-    },
-    {
-      "id": "motel-shotgun",
-      "setup": "Started Checking Out and the Starlet Motel stopped being home",
-      "punch": "...the shotgun was still on the bed 💀",
-      "img": "data/screens/port-gellhorn-01.jpg",
-      "focus": "50% 50%",
-      "fact": "Gutterball Moreland 850 shotgun on the motel bed is missable after Checking Out (Beebom, GameRiv; our 2026-12-10 post)",
-      "used": null
-    },
-    {
-      "id": "no-replays",
-      "setup": "GTA 6 has no mission replays",
-      "punch": "me with ONE manual save from Chapter 1 😶",
-      "img": "data/screens/jason-and-lucia-04.jpg",
-      "focus": "50% 50%",
-      "fact": "There are no mission replays (KeenGamer, Den of Geek; our 2026-12-12 post)",
-      "used": null
-    }
-  ]
+ "note": "Meme bank for MEME Reels (AUTOPOST section M). Every joke rests on a fact already checked on 2+ sources for our guide posts. Use each once; set used to the date. Runs may add new ones under the same rules.",
+ "memes": [
+  {
+   "id": "busted-atm",
+   "setup": "Me after getting Busted with $40K in my wallet because I \"didn't have time\" for an ATM",
+   "punch": "BuckMe's ATM Finder was RIGHT there 💀",
+   "img": "data/screens/jason-duval-07.jpg",
+   "focus": "45% 50%",
+   "fact": "Wallet cash is lost when Wasted/Busted; BuckMe ATM Finder (games.gg, GameRiv; our 2026-12-12 post)",
+   "used": "2026-12-15"
+  },
+  {
+   "id": "bond-car",
+   "setup": "Lucia's bond meter after I hit her with the car ONE time",
+   "punch": "Running on Empty (1/4) 💔",
+   "img": "data/screens/jason-and-lucia-03.jpg",
+   "focus": "40% 50%",
+   "fact": "Hitting your partner with a car drops the bond; lowest level Running on Empty (VGC, KeenGamer; our 2026-12-13 post)",
+   "used": "2026-12-15"
+  },
+  {
+   "id": "pro-psycho",
+   "setup": "Me: \"I'll play Professional this run\"\nAlso me, 10 minutes later:",
+   "punch": "Psycho. Can't even surrender anymore 😈",
+   "img": "data/screens/jason-duval-16.jpg",
+   "focus": "40% 50%",
+   "fact": "At Psycho you can no longer surrender (VGC, Beebom; our 2026-12-14 post)",
+   "used": "2026-12-15"
+  },
+  {
+   "id": "arthur-hat",
+   "setup": "Finding Arthur Morgan's hat at a Port Gellhorn yard sale for $35",
+   "punch": "Rockstar knew EXACTLY what they were doing 🤠",
+   "img": "data/screens/port-gellhorn-06.jpg",
+   "focus": "50% 50%",
+   "fact": "Arthur Morgan's hat, yard sale south Port Gellhorn, $35 (Beebom, FandomWire; our 2026-12-13 post)",
+   "used": "2026-12-16"
+  },
+  {
+   "id": "michael-boat",
+   "setup": "Michael's boat is parked right next to Jason's house in the Keys",
+   "punch": "and its GPS still shows Los Santos 🥲",
+   "img": "data/screens/jason-duval-03.jpg",
+   "focus": "50% 50%",
+   "fact": "Michael's boat by Jason's Key Lento house, GPS shows Los Santos (Beebom, The Loadout; our 2026-12-13 post)",
+   "used": "2026-12-16"
+  },
+  {
+   "id": "jetski-dog",
+   "setup": "POV: you got stranded at sea in GTA 6",
+   "punch": "and a dog on a jet ski comes to save you 🐕",
+   "img": "data/screens/leonida-keys-05.jpg",
+   "focus": "55% 50%",
+   "fact": "Jet ski dog rescue when stranded at sea (Beebom, FandomWire; our 2026-12-13 post)",
+   "used": "2026-12-16"
+  },
+  {
+   "id": "savings",
+   "setup": "Me after saving $2M in Family Savings for the best ending",
+   "punch": "\"savings can't be withdrawn\" 🙂",
+   "img": "data/screens/jason-and-lucia-02.jpg",
+   "focus": "50% 45%",
+   "fact": "Best ending needs $2M in BuckMe Family Savings, which can't be withdrawn (Insider Gaming, MetaForge; our 2026-12-09 post)",
+   "used": "2026-12-17"
+  },
+  {
+   "id": "wanted",
+   "setup": "GTA 5: lose the cops and you're done\nGTA 6:",
+   "punch": "new outfit, new haircut, split up, hide the gun 💀",
+   "img": "data/screens/lucia-caminos-07.jpg",
+   "focus": "45% 50%",
+   "fact": "Change outfit/hat/hair, split Jason and Lucia, put away the weapon used (KeenGamer, Beebom; our 2026-12-12 post)",
+   "used": "2026-12-15"
+  },
+  {
+   "id": "hot-area",
+   "setup": "Lost the cops, then drove back to the same spot in the same shirt",
+   "punch": "chase restarts. Change the shirt, bro 🚨",
+   "img": "data/screens/vice-city-22.jpg",
+   "focus": "50% 50%",
+   "fact": "Red stars: the scene stays a Hot Area; return looking the same and the chase restarts (KeenGamer, GTABase; our 2026-12-12 post)",
+   "used": "2026-12-16"
+  },
+  {
+   "id": "texts",
+   "setup": "Ignored Lucia's texts for ONE day",
+   "punch": "bond dropped. The ending is in danger 💔",
+   "img": "data/screens/jason-duval-04.jpg",
+   "focus": "40% 50%",
+   "fact": "Ignoring texts and calls lowers the bond; neglect can cost an ending (VGC, games.gg; our 2026-12-13 post)",
+   "used": "2026-12-17"
+  },
+  {
+   "id": "skunk-ape",
+   "setup": "\"Just one more mission\"\nMe at 4 AM:",
+   "punch": "hunting the Skunk Ape in the swamp 🦍",
+   "img": "data/screens/grassrivers-06.jpg",
+   "focus": "60% 45%",
+   "fact": "Skunk Ape side quest, hunt the swamp at night (KeenGamer, BGR; our 2026-12-12 post)",
+   "used": "2026-12-17"
+  },
+  {
+   "id": "watches",
+   "setup": "Rockstar: there are 34 luxury watches to find for 100%",
+   "punch": "Me, 80 hours in: 3 ⌚",
+   "img": "data/screens/vice-city-02.jpg",
+   "focus": "50% 50%",
+   "fact": "34 luxury watches count toward 100% (KeenGamer, PowerPyx; our 2026-12-13 post)",
+   "used": null
+  },
+  {
+   "id": "dolores",
+   "setup": "Feeding Dolores the snake every single day",
+   "punch": "for a tiny Focus boost. Worth it 🐍",
+   "img": "data/screens/grassrivers-07.jpg",
+   "focus": "30% 50%",
+   "fact": "Feed Dolores, Jason's snake, once a day for a Focus boost (KeenGamer, Den of Geek; our 2026-12-12 post)",
+   "used": null
+  },
+  {
+   "id": "irredeemable",
+   "setup": "Went Irredeemable \"just to see what happens\"",
+   "punch": "loading a save from 9 hours ago 💀",
+   "img": "data/screens/jason-and-lucia-08.jpg",
+   "focus": "50% 50%",
+   "fact": "Irredeemable is permanent; only way out is an older save (VGC, Dexerto; our 2026-12-14 post)",
+   "used": null
+  },
+  {
+   "id": "six-stars",
+   "setup": "Me hitting 6 stars in GTA 6",
+   "punch": "the WHOLE map is a Hot Area now 🚁",
+   "img": "data/screens/jason-duval-17.jpg",
+   "focus": "45% 50%",
+   "fact": "Six stars: the Hot Area covers the whole map (KeenGamer, games.gg; our 2026-12-12 post)",
+   "used": null
+  },
+  {
+   "id": "store-vault",
+   "setup": "Me robbing a store for \"a couple of grand\"\nRockstar's bank vaults:",
+   "punch": "up to $200K (and 4 stars) 💰",
+   "img": "data/screens/jason-and-lucia-15.jpg",
+   "focus": "45% 50%",
+   "fact": "Store stickups a couple of grand; bank vaults up to $200K with 4 stars (KeenGamer, Dexerto; our 2026-12-12 post)",
+   "used": null
+  },
+  {
+   "id": "rydeme",
+   "setup": "20 hours into GTA 6 and I just found out RydeMe works as fast travel",
+   "punch": "all those drives for nothing 📱",
+   "img": "data/screens/jason-duval-19.jpg",
+   "focus": "55% 50%",
+   "fact": "RydeMe works as fast travel (games.gg, Beebom; our 2026-12-14 post)",
+   "used": null
+  },
+  {
+   "id": "hoops",
+   "setup": "Shooting hoops at Jason's house because every basket is +2% Focus",
+   "punch": "NBA career starts now 🏀",
+   "img": "data/screens/vice-city-03.jpg",
+   "focus": "50% 70%",
+   "fact": "Shoot hoops at Jason's house: +2% Focus per basket (KeenGamer, FandomWire; our 2026-12-12 post)",
+   "used": null
+  },
+  {
+   "id": "gym",
+   "setup": "Jason lifting weights at home for more Health",
+   "punch": "me in real life: never heard of a gym 💪",
+   "img": "data/screens/jason-duval-15.jpg",
+   "focus": "45% 40%",
+   "fact": "Lift the weights at home to build Health (KeenGamer, ConsolePulse; our 2026-12-12 post)",
+   "used": null
+  },
+  {
+   "id": "focus",
+   "setup": "Me using Focus in every single fight",
+   "punch": "red = lethal, yellow = takedown. I'm basically psychic 🎯",
+   "img": "data/screens/lucia-caminos-13.jpg",
+   "focus": "35% 50%",
+   "fact": "Focus: red spots lethal, yellow take down (Red Bull, GTABase; our 2026-12-14 post)",
+   "used": null
+  },
+  {
+   "id": "motel-shotgun",
+   "setup": "Started Checking Out and the Starlet Motel stopped being home",
+   "punch": "...the shotgun was still on the bed 💀",
+   "img": "data/screens/port-gellhorn-01.jpg",
+   "focus": "50% 50%",
+   "fact": "Gutterball Moreland 850 shotgun on the motel bed is missable after Checking Out (Beebom, GameRiv; our 2026-12-10 post)",
+   "used": null
+  },
+  {
+   "id": "no-replays",
+   "setup": "GTA 6 has no mission replays",
+   "punch": "me with ONE manual save from Chapter 1 😶",
+   "img": "data/screens/jason-and-lucia-04.jpg",
+   "focus": "50% 50%",
+   "fact": "There are no mission replays (KeenGamer, Den of Geek; our 2026-12-12 post)",
+   "used": null
+  }
+ ]
 }
