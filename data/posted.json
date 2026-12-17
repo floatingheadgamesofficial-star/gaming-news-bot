@@ -1231,5 +1231,36 @@
   "commit": "6a9f51adf9b82afa0695158e851708c870ce6f2c",
   "reel_media_id": "18125601562978397",
   "story_media_id": "18346858960257201"
+ },
+ {
+  "date": "2026-12-17",
+  "time": "19:45",
+  "slot": "19:40",
+  "type": "guide",
+  "format": "checklist",
+  "series": "hidden_mechanics",
+  "part": 10,
+  "theme": "sunset",
+  "anim": "tick",
+  "bg_image": "data/screens/art-jason-and-lucia-lock-and-load-phone.jpg",
+  "headline": "WRONG CAR = BUSTED",
+  "topic": "9 getaway car secrets (delivers promised next_topic 'Getaway cars')",
+  "sources": [
+   "https://techwiser.com/best-robbery-cars-in-gta-6/",
+   "https://itemlevel.net/gta-6-best-free-robbery-vehicles-locations/",
+   "https://gamesfuze.com/guides/gta-6-best-getaway-cars-for-robberies-speed-handling-storage/",
+   "https://fandomwire.com/best-robbery-cars-in-gta-6-nearly-indestructible-ranked/",
+   "https://thetab.com/2026/12/10/five-mandatory-cars-in-gta-6-that-guarantee-success-whether-youre-escaping-cops-or-robbing"
+  ],
+  "evidence": [
+   "Windsor last 7d: hidden_mechanics parts 194-240 views (Part 1 240, Part 8 194) vs secrets 119-180; previous guide was secrets Part 9, so hidden_mechanics next",
+   "Part 10 'Getaway cars' was promised on Part 9 (series next_topic)",
+   "data/trends.md 2026-12-13/14: 'Robbery vehicles: 5 best vehicles to rob the biggest banks' 241K-526K TikTok (202-254x); free car spots 137K-570K IG",
+   "FORMULAS.md: exact place + payoff, number in hook"
+  ],
+  "next_part_label": "Car mods & nitro",
+  "reel_media_id": "18135141028883138",
+  "story_media_id": "17959519989035432",
+  "commit": "040b1c20898cd7520aac6d51288d4dac3a100e03"
  }
 ]
