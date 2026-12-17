@@ -1188,5 +1188,19 @@
   "reel_media_id": "18103292063443393",
   "story_media_id": "18110831060131936",
   "commit": "49a80520afc53b61b23d307dd2c8bfea81b19cbb"
+ },
+ {
+  "date": "2026-12-17",
+  "time": "11:52",
+  "slot": "11:50",
+  "type": "meme",
+  "format": "meme",
+  "meme_id": "skunk-ape",
+  "bg_image": "data/screens/grassrivers-06.jpg",
+  "caption_line": "The swamp at night hits different.",
+  "headline": "\"Just one more mission\" Me at 4 AM: hunting the Skunk Ape in the swamp",
+  "reel_media_id": "17944350300404032",
+  "story_media_id": "18487933825116926",
+  "note": "skipped 'savings' (its image jason-and-lucia-02 was used in the last 10 posts, section V)"
  }
 ]
