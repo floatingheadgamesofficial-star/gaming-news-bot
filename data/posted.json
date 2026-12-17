@@ -1153,5 +1153,40 @@
   "commit": "c9cb7b48d858197fde2b2419fb5952d9e640d71b",
   "reel_media_id": "18118687681888183",
   "story_media_id": "17918498967657537"
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "08:40",
+  "time": "08:52",
+  "type": "guide",
+  "format": "checklist",
+  "series": "secrets",
+  "part": 9,
+  "theme": "violet",
+  "anim": "stamp",
+  "bg_image": "data/screens/boobie-ike-01.jpg",
+  "headline": "DON'T IGNORE THESE NPCs: 10 strangers who pay you",
+  "topic": "NPCs who pay (promised next_topic on Part 8): beach grappler $1,000, Jackson Griffin Range $6K-$10K, jet ski streamer boat job $1K, runaway cow ~$1,000, Alan/Janet Key Lento $300, Sahara driver $438 + Focus, crash witness pays thousands, Gene luxury watch, wounded hunter Laird 350, Sal's Chino",
+  "caption_first_line": "Don't drive past these GTA 6 strangers: 10 NPCs who pay you 💸 (Part 9)",
+  "next_part_label": "Rare cars",
+  "sources": [
+   "https://gtascoop.com/guides/gta-6-random-encounters/",
+   "https://gta6gps.com/map/game/random-events",
+   "https://gta6ops.com/guides/random-encounters/",
+   "https://www.vicecitytracker.com/guides/gta-6-random-encounters",
+   "https://gamertagmythras.com/blog/gta-6/gta-6-random-events-guide",
+   "https://gta6communitywiki.com/secrets/random-events",
+   "https://gitm.gg/guides/gta-6-random-events/"
+  ],
+  "evidence": [
+   "Windsor (7d): guide checklists 114-198 views; secrets Part 8 (clock secrets) 177 views / 114 reach, best guide of 2026-12-16; previous guide was hidden_mechanics Part 9 (152 views), so a different series",
+   "Promised on secrets Part 8: 'Part 9: NPCs who pay'",
+   "data/trends.md 2026-12-10: 'Never ignore this furry' 6.2M IG (637x); 2026-12-14: 'Lucia is smarter than you think' 192K TikTok; random NPC events recur in outliers",
+   "Item agreement: grappler $1,000 GTA Scoop+GTA6GPS (+GTA6Ops wager); Jackson Griffin Range GTA6Ops+GTA Scoop $10K, GTA6GPS ~$6K so shown as $6K-$10K, 3 golds GTA6Ops+GTA Scoop; streamer boat $1,000 GTA6GPS+GTA Scoop; cow ~$1,000 VCT+GTA6GPS+GTA Scoop+Wiki; Alan $300 Mythras(Sportskeeda, Game Rant)+GTA Scoop (gitm saw no payment); Sahara driver $438+Focus Ch.3 Mythras(Game Rant)+GTA Scoop; crash witness thousands Mythras(Bloomberg/Kotaku)+GTA Scoop+Wiki(IGN); Gene Ocean Beach watch Mythras+GTA Scoop+GTA6GPS+Wiki; hunter south of Hamlet Laird 350 VCT+GTA Scoop; Sal Port Gellhorn Chino GTA6Ops+GTA Scoop+Wiki+GTA6GPS",
+   "Skipped (already covered or disputed): Chase fox suit (secrets Part 8), iguana bet (hidden_mechanics Part 4), jet ski dog (secrets Part 3), polar bear hunter (sources disagree), Wendy $3,000 and couch trap $30K (one source)"
+  ],
+  "reel_media_id": "18103292063443393",
+  "story_media_id": "18110831060131936",
+  "commit": "49a80520afc53b61b23d307dd2c8bfea81b19cbb"
  }
 ]
