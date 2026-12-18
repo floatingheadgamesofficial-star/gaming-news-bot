@@ -1308,5 +1308,14 @@
   "commit": "a6532e729841fff89a636d17be09829c66550288",
   "reel_media_id": "18607509802068620",
   "story_media_id": "18445406656181453"
- }
-]
+ },
+ {
+  "date": "2026-12-18",
+  "time": "11:55",
+  "slot": "11:50",
+  "type": "meme",
+  "format": "meme",
+  "meme_id": "irredeemable",
+  "style": "habit",
+  "bg_image": "data/screens/jason-and-lucia-08.jpg",
+  "headline": 
