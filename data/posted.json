@@ -1345,5 +1345,19 @@
   ],
   "reel_media_id": "17985684972159259",
   "story_media_id": "18393932653226831"
+ },
+ {
+  "date": "2026-12-18",
+  "time": "15:52",
+  "slot": "15:50",
+  "type": "meme",
+  "format": "meme",
+  "meme_id": "no-replays",
+  "bg_image": "data/screens/jason-and-lucia-04.jpg",
+  "caption_line": "Save often, Leonida does not forgive.",
+  "headline": "GTA 6 has no mission replays / me with ONE manual save from Chapter 1",
+  "reel_media_id": "18234108502336995",
+  "story_media_id": "18423671569082342",
+  "commit": "00dc8ff27b934761c234f4f17ff311b57f35ad2c"
  }
 ]
