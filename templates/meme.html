@@ -22,8 +22,10 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#000;font-family
 const $ = id => document.getElementById(id), ease = x => { x = Math.min(1, Math.max(0, x)); return 1 - Math.pow(1 - x, 3); };
 let T = 7, P = 1.8, Z = [1.0, 1.08];
 window.setup = async function (d) {
-  $("setup").textContent = d.setup;
-  $("punch").textContent = d.punch || "";
+  // keep a trailing emoji/punctuation on the same line as the last word (no lone emoji line)
+  const glue = t => (t || "").replace(/\s+(?=[^\s\p{L}\p{N}]+$)/u, "\u00a0");
+  $("setup").textContent = glue(d.setup);
+  $("punch").textContent = glue(d.punch);
   $("handle").textContent = d.handle || "@daily_gaming_news_fgh";
   $("credit").textContent = d.credit || "Screenshot: Rockstar Games";
   $("img").src = d.img; $("img").style.objectPosition = d.focus || "50% 50%";
