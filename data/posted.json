@@ -1324,5 +1324,26 @@
   "commit": "887510ce01c4d43c452a061bf759655637588527",
   "reel_media_id": "18056564810604441",
   "story_media_id": "18139326715663379"
+ },
+ {
+  "date": "2026-12-18",
+  "time": "13:25",
+  "slot": "13:10",
+  "type": "news",
+  "format": "news",
+  "theme": "mint",
+  "headline": "GTA 6 IS THE BIGGEST US GAME LAUNCH EVER",
+  "story": "Circana November 2026 US data (Mat Piscatella): GTA 6 is the biggest video game launch in US history by dollar sales, best-selling game life-to-date on PS5 and Xbox Series, No. 1 for November; US November spending a record $7.14B (+31%, prior high $6.97B in 2020).",
+  "source": "Circana via VGC / GamesBeat / Inven Global",
+  "url": "https://www.videogameschronicle.com/news/gta-6-smashes-us-sales-records-fuelling-the-games-industrys-biggest-november-on-record/",
+  "bg_image": "data/screens/art-official-cover-art.jpg",
+  "evidence": [
+   "VGC (2026-12-17 15:08 UTC): Circana, biggest US launch by dollar sales, record $7.14B November",
+   "GamesBeat (2026-12-17 20:45 UTC): Circana table $7,135M total +31%; Piscatella quote; GTA 6 No. 1 November and 2026 YTD",
+   "Inven Global (2026-12-17 18:01 UTC): from Piscatella's Bluesky thread; best-selling LTD on PS5 and Xbox Series",
+   "Also GTA BOOM, Happy Gamer, TalkEsport; previous news posts did not cover this (Dec 17 13:10 run saw only third-party estimates)"
+  ],
+  "reel_media_id": "17985684972159259",
+  "story_media_id": "18393932653226831"
  }
 ]
