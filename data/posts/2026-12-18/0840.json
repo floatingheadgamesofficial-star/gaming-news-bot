@@ -1,0 +1,69 @@
+{
+ "tag": "GTA 6 • Part 10",
+ "music": "drive",
+ "theme": "night",
+ "anim": "fill",
+ "bg_image": "data/screens/vice-city-24.jpg",
+ "hook": [
+  "YOU MISSED",
+  "THESE CARS"
+ ],
+ "hook_hl": 1,
+ "strip": "9 one-off rare cars",
+ "cta": "Part 11: Hidden garages • Follow",
+ "sources": [
+  "KeenGamer",
+  "GameBrief",
+  "iTechPost",
+  "MeowDB",
+  "FandomWire",
+  "ProdigyGamers"
+ ],
+ "items": [
+  {
+   "icon": "🏆",
+   "title": "Gold Rush Tempesta",
+   "detail": "Crimson Palms top deck, Key Cloner"
+  },
+  {
+   "icon": "💰",
+   "title": "'CASH TALKS' gold Toros",
+   "detail": "Casanova Island mansion garage"
+  },
+  {
+   "icon": "🎤",
+   "title": "Bourbon Windsor",
+   "detail": "Sound4Sound Studio, Stockyard: no tracker"
+  },
+  {
+   "icon": "🏎️",
+   "title": "Itali RSX",
+   "detail": "Vespucci Island villa garage, Key Cloner"
+  },
+  {
+   "icon": "🕷️",
+   "title": "Black Widow Emerus",
+   "detail": "Port Vice City box, Cut-Off Tool"
+  },
+  {
+   "icon": "🐍",
+   "title": "Copperheads Gauntlet",
+   "detail": "Reservoir St, Ambrosia: new livery"
+  },
+  {
+   "icon": "⛳",
+   "title": "Brimstone Golfer",
+   "detail": "Flame golf cart, Leaf Links garage"
+  },
+  {
+   "icon": "🔥",
+   "title": "Turbo Ruiner",
+   "detail": "Key Lento, near Jason's house: no tracker"
+  },
+  {
+   "icon": "🌙",
+   "title": "Nightlight Schafter",
+   "detail": "Little Cuba, unlocked: no tracker"
+  }
+ ]
+}
