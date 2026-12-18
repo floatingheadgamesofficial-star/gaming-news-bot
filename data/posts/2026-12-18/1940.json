@@ -1,0 +1,25 @@
+{
+ "tag": "GTA 6 • Part 11",
+ "music": "drive",
+ "theme": "ocean",
+ "anim": "stamp",
+ "bg_image": "data/screens/lucia-caminos-10.jpg",
+ "hook": ["DON'T PAY", "$5K FOR NOS"],
+ "hook_hl": 1,
+ "strip": "10 car mod secrets",
+ "strip_side": "GTA 6 never explains these",
+ "cta": "Part 12: Hunting payouts • Follow",
+ "sources": ["Beebom", "All Things How", "GameBoost", "StealthyGaming", "NeonLights", "KeenGamer"],
+ "items": [
+  {"icon": "💸", "title": "Free NOS: Ch. 3", "detail": "Bumper to Bumper fits it for $0"},
+  {"icon": "🔧", "title": "Performance > Boost", "detail": "Any mod shop, about $5,000"},
+  {"icon": "🎮", "title": "Hold L3 to boost", "detail": "Stay on the gas or it just honks", "buttons": "L3 + R2"},
+  {"icon": "⚙️", "title": "Hold or Press", "detail": "Switch it in Settings > Gameplay"},
+  {"icon": "⏱️", "title": "Free refill", "detail": "Refills by itself in ~30 seconds"},
+  {"icon": "📊", "title": "See the meter", "detail": "Shows by the minimap", "buttons": "DDOWN"},
+  {"icon": "🏍️", "title": "Bikes take NOS too", "detail": "Fit it to motorcycles the same way"},
+  {"icon": "🚫", "title": "Skip the Ganado", "detail": "You lose it and its mods after Ch. 1"},
+  {"icon": "📝", "title": "Register it first", "detail": "Unregistered cars can vanish, mods too"},
+  {"icon": "🎨", "title": "Wraps: Vice Vinyl", "detail": "Stockyard shop for wraps & liveries"}
+ ]
+}
