@@ -1359,5 +1359,35 @@
   "reel_media_id": "18234108502336995",
   "story_media_id": "18423671569082342",
   "commit": "00dc8ff27b934761c234f4f17ff311b57f35ad2c"
+ },
+ {
+  "date": "2026-12-18",
+  "time": "19:50",
+  "slot": "19:40",
+  "type": "guide",
+  "format": "checklist",
+  "series": "hidden_mechanics",
+  "part": 11,
+  "theme": "ocean",
+  "anim": "stamp",
+  "bg_image": "data/screens/lucia-caminos-10.jpg",
+  "headline": "DON'T PAY $5K FOR NOS",
+  "topic": "10 car mod & nitro secrets (delivers promised next_topic 'Car mods & nitro'): free NOS in Bumper to Bumper, Performance > Boost ~$5,000, hold L3 + gas, Hold/Press setting, ~30 s free refill, D-pad Down meter, bikes take NOS, skip Ganado (lost after Ch. 1), register before modding, Vice Vinyl wraps",
+  "caption_first_line": "Don't pay $5K for nitrous in GTA 6 🔥 10 car mod secrets the game never explains (Part 11)",
+  "evidence": "Windsor last 14 days: hidden_mechanics parts are the page's top guides (Part 1 240 views, Part 4 233, Part 5 211, Part 8 194, Part 10 164) vs memes 120-161; previous guide was secrets so hidden_mechanics (promised 'Car mods & nitro') chosen; data/trends.md: numbered 'Unexplained Mechanics Pt. N' series 1.9-2M IG views. No vidIQ calls this run.",
+  "sources": [
+   "https://beebom.com/gta-6-nitrous-nos-guide/",
+   "https://allthings.how/gta-6-nitrous-boost-how-to-get/",
+   "https://gameboost.com/blog/gta-6-nitrous-guide",
+   "https://stealthygaming.com/gta-6-nitrous/",
+   "https://xboxplay.games/gta-6/gta-6-how-to-use-nitrous-in-vehicles-controls-unlock-77547",
+   "https://www.neonlightsmedia.com/blog/gta-6-car-customization-guide",
+   "https://www.keengamer.com/articles/guides/gta-6-all-14-mod-shop-locations-and-vehicle-customization/",
+   "https://allthings.how/gta-6-mod-shop-locations/"
+  ],
+  "next_topic_set": "Hunting payouts",
+  "commit": "bd6c449eaeef60527b7656cc95593a23c16a5cbd",
+  "reel_media_id": "18111830453368546",
+  "story_media_id": "18029489189925702"
  }
 ]
