@@ -1389,5 +1389,19 @@
   "commit": "bd6c449eaeef60527b7656cc95593a23c16a5cbd",
   "reel_media_id": "18111830453368546",
   "story_media_id": "18029489189925702"
+ },
+ {
+  "date": "2026-12-18",
+  "time": "21:55",
+  "slot": "21:50",
+  "type": "meme",
+  "format": "meme",
+  "meme_id": "rydeme",
+  "bg_image": "data/screens/jason-duval-19.jpg",
+  "headline": "20 hours into GTA 6 and I just found out RydeMe works as fast travel / all those drives for nothing",
+  "caption_line": "Who else toured the whole map the slow way first? 🚗",
+  "reel_media_id": "17948712384392730",
+  "story_media_id": "18136499314760337",
+  "note": "vidIQ trend lookup skipped: balance 7 credits (<=10)"
  }
 ]
