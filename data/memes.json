@@ -1,5 +1,5 @@
 {
- "note": "Meme bank for MEME Reels (AUTOPOST section M). Every joke rests on a fact already checked on 2+ sources for our guide posts. Use each once; set used to the date. Runs may add new ones under the same rules.",
+ "note": "Meme bank for MEME Reels (AUTOPOST section M). Every joke rests on a fact already checked on 2+ sources for our guide posts. Use each once; set used to the date. Runs may add new ones under the same rules. 2026-12-18: unused memes carry \"style\" (habit = a relatable player habit, fact = a game-fact joke); take \"habit\" ones first (AUTOPOST M).",
  "memes": [
   {
    "id": "busted-atm",
@@ -110,85 +110,14 @@
    "used": "2026-12-17"
   },
   {
-   "id": "dolores",
-   "setup": "Feeding Dolores the snake every single day",
-   "punch": "for a tiny Focus boost. Worth it 🐍",
-   "img": "data/screens/grassrivers-07.jpg",
-   "focus": "30% 50%",
-   "fact": "Feed Dolores, Jason's snake, once a day for a Focus boost (KeenGamer, Den of Geek; our 2026-12-12 post)",
-   "used": null
-  },
-  {
    "id": "irredeemable",
    "setup": "Went Irredeemable \"just to see what happens\"",
    "punch": "loading a save from 9 hours ago 💀",
    "img": "data/screens/jason-and-lucia-08.jpg",
    "focus": "50% 50%",
    "fact": "Irredeemable is permanent; only way out is an older save (VGC, Dexerto; our 2026-12-14 post)",
-   "used": null
-  },
-  {
-   "id": "six-stars",
-   "setup": "Me hitting 6 stars in GTA 6",
-   "punch": "the WHOLE map is a Hot Area now 🚁",
-   "img": "data/screens/jason-duval-17.jpg",
-   "focus": "45% 50%",
-   "fact": "Six stars: the Hot Area covers the whole map (KeenGamer, games.gg; our 2026-12-12 post)",
-   "used": null
-  },
-  {
-   "id": "store-vault",
-   "setup": "Me robbing a store for \"a couple of grand\"\nRockstar's bank vaults:",
-   "punch": "up to $200K (and 4 stars) 💰",
-   "img": "data/screens/jason-and-lucia-15.jpg",
-   "focus": "45% 50%",
-   "fact": "Store stickups a couple of grand; bank vaults up to $200K with 4 stars (KeenGamer, Dexerto; our 2026-12-12 post)",
-   "used": null
-  },
-  {
-   "id": "rydeme",
-   "setup": "20 hours into GTA 6 and I just found out RydeMe works as fast travel",
-   "punch": "all those drives for nothing 📱",
-   "img": "data/screens/jason-duval-19.jpg",
-   "focus": "55% 50%",
-   "fact": "RydeMe works as fast travel (games.gg, Beebom; our 2026-12-14 post)",
-   "used": null
-  },
-  {
-   "id": "hoops",
-   "setup": "Shooting hoops at Jason's house because every basket is +2% Focus",
-   "punch": "NBA career starts now 🏀",
-   "img": "data/screens/vice-city-03.jpg",
-   "focus": "50% 70%",
-   "fact": "Shoot hoops at Jason's house: +2% Focus per basket (KeenGamer, FandomWire; our 2026-12-12 post)",
-   "used": null
-  },
-  {
-   "id": "gym",
-   "setup": "Jason lifting weights at home for more Health",
-   "punch": "me in real life: never heard of a gym 💪",
-   "img": "data/screens/jason-duval-15.jpg",
-   "focus": "45% 40%",
-   "fact": "Lift the weights at home to build Health (KeenGamer, ConsolePulse; our 2026-12-12 post)",
-   "used": null
-  },
-  {
-   "id": "focus",
-   "setup": "Me using Focus in every single fight",
-   "punch": "red = lethal, yellow = takedown. I'm basically psychic 🎯",
-   "img": "data/screens/lucia-caminos-13.jpg",
-   "focus": "35% 50%",
-   "fact": "Focus: red spots lethal, yellow take down (Red Bull, GTABase; our 2026-12-14 post)",
-   "used": null
-  },
-  {
-   "id": "motel-shotgun",
-   "setup": "Started Checking Out and the Starlet Motel stopped being home",
-   "punch": "...the shotgun was still on the bed 💀",
-   "img": "data/screens/port-gellhorn-01.jpg",
-   "focus": "50% 50%",
-   "fact": "Gutterball Moreland 850 shotgun on the motel bed is missable after Checking Out (Beebom, GameRiv; our 2026-12-10 post)",
-   "used": null
+   "used": null,
+   "style": "habit"
   },
   {
    "id": "no-replays",
@@ -197,7 +126,88 @@
    "img": "data/screens/jason-and-lucia-04.jpg",
    "focus": "50% 50%",
    "fact": "There are no mission replays (KeenGamer, Den of Geek; our 2026-12-12 post)",
-   "used": null
+   "used": null,
+   "style": "habit"
+  },
+  {
+   "id": "rydeme",
+   "setup": "20 hours into GTA 6 and I just found out RydeMe works as fast travel",
+   "punch": "all those drives for nothing 📱",
+   "img": "data/screens/jason-duval-19.jpg",
+   "focus": "55% 50%",
+   "fact": "RydeMe works as fast travel (games.gg, Beebom; our 2026-12-14 post)",
+   "used": null,
+   "style": "habit"
+  },
+  {
+   "id": "gym",
+   "setup": "Jason lifting weights at home for more Health",
+   "punch": "me in real life: never heard of a gym 💪",
+   "img": "data/screens/jason-duval-15.jpg",
+   "focus": "45% 40%",
+   "fact": "Lift the weights at home to build Health (KeenGamer, ConsolePulse; our 2026-12-12 post)",
+   "used": null,
+   "style": "habit"
+  },
+  {
+   "id": "hoops",
+   "setup": "Shooting hoops at Jason's house because every basket is +2% Focus",
+   "punch": "NBA career starts now 🏀",
+   "img": "data/screens/vice-city-03.jpg",
+   "focus": "50% 70%",
+   "fact": "Shoot hoops at Jason's house: +2% Focus per basket (KeenGamer, FandomWire; our 2026-12-12 post)",
+   "used": null,
+   "style": "habit"
+  },
+  {
+   "id": "dolores",
+   "setup": "Feeding Dolores the snake every single day",
+   "punch": "for a tiny Focus boost. Worth it 🐍",
+   "img": "data/screens/grassrivers-07.jpg",
+   "focus": "30% 50%",
+   "fact": "Feed Dolores, Jason's snake, once a day for a Focus boost (KeenGamer, Den of Geek; our 2026-12-12 post)",
+   "used": null,
+   "style": "fact"
+  },
+  {
+   "id": "six-stars",
+   "setup": "Me hitting 6 stars in GTA 6",
+   "punch": "the WHOLE map is a Hot Area now 🚁",
+   "img": "data/screens/jason-duval-17.jpg",
+   "focus": "45% 50%",
+   "fact": "Six stars: the Hot Area covers the whole map (KeenGamer, games.gg; our 2026-12-12 post)",
+   "used": null,
+   "style": "fact"
+  },
+  {
+   "id": "store-vault",
+   "setup": "Me robbing a store for \"a couple of grand\"\nRockstar's bank vaults:",
+   "punch": "up to $200K (and 4 stars) 💰",
+   "img": "data/screens/jason-and-lucia-15.jpg",
+   "focus": "45% 50%",
+   "fact": "Store stickups a couple of grand; bank vaults up to $200K with 4 stars (KeenGamer, Dexerto; our 2026-12-12 post)",
+   "used": null,
+   "style": "fact"
+  },
+  {
+   "id": "focus",
+   "setup": "Me using Focus in every single fight",
+   "punch": "red = lethal, yellow = takedown. I'm basically psychic 🎯",
+   "img": "data/screens/lucia-caminos-13.jpg",
+   "focus": "35% 50%",
+   "fact": "Focus: red spots lethal, yellow take down (Red Bull, GTABase; our 2026-12-14 post)",
+   "used": null,
+   "style": "fact"
+  },
+  {
+   "id": "motel-shotgun",
+   "setup": "Started Checking Out and the Starlet Motel stopped being home",
+   "punch": "...the shotgun was still on the bed 💀",
+   "img": "data/screens/port-gellhorn-01.jpg",
+   "focus": "50% 50%",
+   "fact": "Gutterball Moreland 850 shotgun on the motel bed is missable after Checking Out (Beebom, GameRiv; our 2026-12-10 post)",
+   "used": null,
+   "style": "fact"
   }
  ]
 }
