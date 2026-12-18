@@ -1278,5 +1278,35 @@
   "reel_media_id": "18121603042820783",
   "story_media_id": "18131185636931552",
   "note": "vidIQ lookup skipped: balance 7 credits (needs >10), resets 2027-01-10"
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "08:40",
+  "time": "08:55",
+  "type": "guide",
+  "format": "checklist",
+  "series": "secrets",
+  "part": 10,
+  "theme": "night",
+  "anim": "fill",
+  "bg_image": "data/screens/vice-city-24.jpg",
+  "headline": "YOU MISSED THESE CARS",
+  "topic": "9 one-off rare cars (delivers promised next_topic 'Rare cars'; none of the 14 cars from secrets Part 1 or hidden_mechanics Part 10): Gold Rush Tempesta, Lustrous 'CASH TALKS' Toros, Bourbon Windsor, Itali RSX, Black Widow Emerus, Copperheads Gauntlet, Brimstone Golfer, Turbo Ruiner, Nightlight Schafter",
+  "sources": [
+   "https://www.keengamer.com/articles/guides/gta-6-all-golden-car-locations-and-how-to-get-them/",
+   "https://www.gamebrief.net/gta-6/gta-6-rare-cars-locations",
+   "https://www.itechpost.com/articles/238022/20261211/where-find-all-gta-6s-rare-standout-vehicles-their-locations-across-vice-beach.htm",
+   "https://meowdb.com/gta6/rare-cars",
+   "https://fandomwire.com/rarest-cars-in-gta-6-you-can-get-for-free-ranked/",
+   "https://prodigygamers.com/?p=38017",
+   "https://gamesfuze.com/locations/gta-6-best-rare-car-locations/",
+   "https://games.gg/grand-theft-auto-vi/guides/rare-car-locations-grand-theft-auto-6-three-finds/"
+  ],
+  "evidence": "Windsor last 3 days: checklists 147-182 views (secrets Part 8 182, hidden_mechanics Part 10 164, secrets Part 9 155) vs memes 125-161; previous guide was hidden_mechanics so secrets (promised 'Rare cars') chosen; data/trends.md: car location / unique vehicle guides 159K-300K views (outlier searches 2026-12-12/13). No vidIQ calls this run.",
+  "caption_first_line": "You drove right past these GTA 6 one-off cars 🏎️ 9 rare cars and where they hide (Part 10)",
+  "next_topic_set": "Hidden garages",
+  "commit": "a6532e729841fff89a636d17be09829c66550288",
+  "reel_media_id": "18607509802068620",
+  "story_media_id": "18445406656181453"
  }
 ]
