@@ -1,0 +1,24 @@
+{
+ "tag": "GTA 6 • Part 12",
+ "music": "tense",
+ "theme": "sunset",
+ "anim": "scan",
+ "bg_image": "data/screens/grassrivers-08.jpg",
+ "hook": ["$28K ANIMALS", "YOU SKIPPED"],
+ "hook_hl": 0,
+ "strip": "10 hunting payout secrets",
+ "cta": "Part 13: Target decks • Follow",
+ "sources": ["KeenGamer", "EGW", "Beebom", "iGeeksBlog", "Mobalytics"],
+ "items": [
+  {"icon": "📲", "title": "Unlock hunting", "detail": "Ch.2 after Coffee Break • Bret's text • Jason"},
+  {"icon": "🎁", "title": "Free hunting rifle", "detail": "Veteran Hunted • Killtelligence SM-69"},
+  {"icon": "🎯", "title": "Pristine = top pay", "detail": "Right gun + one shot • L3+R3 Focus"},
+  {"icon": "📸", "title": "Too big to carry?", "detail": "Photo the carcass • Bret collects it"},
+  {"icon": "🐊", "title": "Unique Crocodile", "detail": "Grassrivers island • up to $28,250"},
+  {"icon": "⛳", "title": "Golf Course Gator", "detail": "Leaf Links • up to $25,000"},
+  {"icon": "🦊", "title": "Unique White Fox", "detail": "Near Emerald Springs • up to $18,250"},
+  {"icon": "🐗", "title": "Unique Wild Boar", "detail": "Wild Hog Point • up to $18,250"},
+  {"icon": "🐺", "title": "Unique Coyote", "detail": "North of Belville • up to $16,750"},
+  {"icon": "🐆", "title": "Unique Panther", "detail": "Belpoint Island • up to $15,000"}
+ ]
+}
