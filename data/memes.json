@@ -208,6 +208,56 @@
       "fact": "Gutterball Moreland 850 shotgun on the motel bed is missable after Checking Out (Beebom, GameRiv; our 2026-12-10 post)",
       "used": null,
       "style": "fact"
+    },
+    {
+      "id": "nos-horn",
+      "setup": "Me smashing L3 for nitro in the middle of a police chase",
+      "punch": "forgot the gas. Just honking at the cops 📯",
+      "img": "data/screens/jason-and-lucia-19.jpg",
+      "focus": "50% 50%",
+      "fact": "NOS: hold L3 while on the gas, otherwise it only honks (checked on 2+ sources for our 2026-12-18 hidden_mechanics Part 11 post: Beebom, allthings.how, GameBoost)",
+      "used": null,
+      "style": "habit"
+    },
+    {
+      "id": "bag-partner",
+      "setup": "Me robbing the bank solo, carrying 2 bags out",
+      "punch": "with Lucia it was 4 bags. FOUR 💰",
+      "img": "data/screens/jason-and-lucia-02.jpg",
+      "focus": "50% 50%",
+      "fact": "Bring your partner: Hand Over Bag lets you take 4 bags, not 2 (checked on 2+ sources for our 2026-12-15 hidden_mechanics Part 8 post: MetaForge, KeenGamer, AltChar)",
+      "used": null,
+      "style": "habit"
+    },
+    {
+      "id": "gator-photo",
+      "setup": "Me dragging a dead gator through the swamp for 20 minutes",
+      "punch": "you can just photo it and Bret picks it up 📸",
+      "img": "data/screens/grassrivers-06.jpg",
+      "focus": "50% 50%",
+      "fact": "Too big to carry: photograph the carcass and Bret collects it (checked on 2+ sources for our 2026-12-19 hidden_mechanics Part 12 post: KeenGamer, Beebom, Mobalytics)",
+      "used": null,
+      "style": "habit"
+    },
+    {
+      "id": "unregistered",
+      "setup": "Spent all my cash modding a car I never registered",
+      "punch": "it vanished. The mods too 🥲",
+      "img": "data/screens/vice-city-24.jpg",
+      "focus": "50% 50%",
+      "fact": "Register a car before modding: unregistered cars can vanish, mods included (checked on 2+ sources for our 2026-12-18 hidden_mechanics Part 11 post: KeenGamer, Neon Lights Media)",
+      "used": null,
+      "style": "habit"
+    },
+    {
+      "id": "ganado",
+      "setup": "Me putting every mod on the Ganado in Chapter 1",
+      "punch": "gone after Ch. 1. Mods and all 💸",
+      "img": "data/screens/jason-duval-02.jpg",
+      "focus": "50% 50%",
+      "fact": "Skip modding the Ganado: you lose it and its mods after Chapter 1 (checked on 2+ sources for our 2026-12-18 hidden_mechanics Part 11 post)",
+      "used": null,
+      "style": "habit"
     }
   ]
 }
