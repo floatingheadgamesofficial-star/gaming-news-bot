@@ -1,0 +1,69 @@
+{
+ "tag": "GTA 6 • Part 11",
+ "music": "tense",
+ "theme": "violet",
+ "anim": "tick",
+ "bg_image": "data/screens/jason-and-lucia-06.jpg",
+ "hook": [
+  "FREE GARAGES",
+  "YOU MISSED"
+ ],
+ "hook_hl": 0,
+ "strip": "9 hidden garage secrets",
+ "cta": "Part 12: Prison tunnel • Follow",
+ "sources": [
+  "KeenGamer",
+  "PowerPyx",
+  "AlcastHQ",
+  "Red Bull",
+  "GTABase",
+  "Beebom"
+ ],
+ "items": [
+  {
+   "icon": "🎀",
+   "title": "Del Rio Blvd Garage",
+   "detail": "La Perle • Ch.3 laptop • code 92665"
+  },
+  {
+   "icon": "🎨",
+   "title": "Southside Storage",
+   "detail": "Salton • all 5 1010 murals • code 1010"
+  },
+  {
+   "icon": "🏎️",
+   "title": "Domestic Timbers",
+   "detail": "Balsero • finish Randy's quests • Tempesta"
+  },
+  {
+   "icon": "🔫",
+   "title": "McClane Garage",
+   "detail": "East Hamlet • after the story • 1922 Pistol"
+  },
+  {
+   "icon": "🎣",
+   "title": "Scuttlebutt Drive",
+   "detail": "Key Lento • Cal's fishing • Phoenix"
+  },
+  {
+   "icon": "🏢",
+   "title": "Pegassi Residences",
+   "detail": "Free 3-car garage • Ch.5 Savage Glory"
+  },
+  {
+   "icon": "🌊",
+   "title": "Thompson Court",
+   "detail": "Free 2-car garage • Ch.4 Company Cars"
+  },
+  {
+   "icon": "💰",
+   "title": "20% off garages",
+   "detail": "Reach $100K in Family Savings first"
+  },
+  {
+   "icon": "🏆",
+   "title": "Little Boxes trophy",
+   "detail": "Buy all 8 app garages • hidden don't count"
+  }
+ ]
+}
