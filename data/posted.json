@@ -1435,5 +1435,20 @@
   "reel_media_id": "17885246751543128",
   "story_media_id": "18005574084047977",
   "commit": "d9ed98c72f7000d90916f74d191c51fa4a25eeab"
+ },
+ {
+  "date": "2026-12-19",
+  "time": "11:53",
+  "slot": "11:50",
+  "type": "meme",
+  "format": "meme",
+  "meme_id": "gym",
+  "bg_image": "data/screens/jason-duval-15.jpg",
+  "headline": "Jason lifting weights at home for more Health / me in real life: never heard of a gym",
+  "caption_line": "His Health bar is in better shape than my whole life 😅",
+  "video": "data/posts/2026-12-19/1150-reel.mp4",
+  "commit": "0ee5d6547913b271a7594ed632429267fce88366",
+  "reel_media_id": "17884954263583801",
+  "story_media_id": "17974078890211591"
  }
 ]
