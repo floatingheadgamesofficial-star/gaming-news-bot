@@ -1511,7 +1511,7 @@
   "next_part_label": "Target decks",
   "commit": "e88a85853e3e821fb87e3df87d48f6b9048c8b52",
   "reel_media_id": "17888224374528732",
-  "story_media_id": null,
-  "story_note": "create_story failed 19:44 ('media ... cannot be found'); retry once after 30 min"
+  "story_media_id": "17947982919097146",
+  "story_note": "first create_story failed 19:44 ('media cannot be found'); retried once at 20:14, published"
  }
 ]
