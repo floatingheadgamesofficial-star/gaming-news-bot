@@ -1403,5 +1403,37 @@
   "reel_media_id": "17948712384392730",
   "story_media_id": "18136499314760337",
   "note": "vidIQ trend lookup skipped: balance 7 credits (<=10)"
+ },
+ {
+  "date": "2026-12-19",
+  "time": "08:45",
+  "slot": "08:40",
+  "type": "guide",
+  "format": "checklist",
+  "series": "secrets",
+  "part": 11,
+  "theme": "violet",
+  "anim": "tick",
+  "bg_image": "data/screens/jason-and-lucia-06.jpg",
+  "headline": "FREE GARAGES YOU MISSED",
+  "topic": "Hidden garages: Del Rio Blvd 92665, Southside Storage 1010, Domestic Timbers, McClane, Scuttlebutt Drive, Pegassi Residences, Thompson Court, 20% off via Family Savings, Little Boxes trophy (delivers promised next_topic 'Hidden garages')",
+  "next_part_label": "Prison tunnel",
+  "sources": [
+   "https://www.keengamer.com/articles/guides/gta-6-all-garage-locations-and-prices/",
+   "https://powerpyx.com/gta-6-all-garage-locations",
+   "https://alcasthq.com/gta-6-garages/",
+   "https://www.redbull.com/in-en/gta-6-garages",
+   "https://www.gtabase.com/gta-6/articles/how-to-unlock-garages-in-gta-6",
+   "https://beebom.com/gta-6-garage-locations/",
+   "https://gamertagmythras.com/blog/gta-6/gta-6-secret-garages-locations"
+  ],
+  "evidence": [
+   "Windsor last 7 days: checklists 114-216 views, reach 100-162; best secrets part (night secrets) 182 views / 2 saves; secrets Part 10 promised 'Hidden garages' as Part 11",
+   "data/trends.md: secret locations 164-171K IG (113-118x), free property 111K TikTok (170x), secret prison tunnel 171K IG -> next part",
+   "Previous guide was hidden_mechanics, so secrets (series rule)"
+  ],
+  "reel_media_id": "17885246751543128",
+  "story_media_id": "18005574084047977",
+  "commit": "d9ed98c72f7000d90916f74d191c51fa4a25eeab"
  }
 ]

@@ -52,7 +52,7 @@
  },
  "secrets": {
   "name": "Secrets and easter eggs",
-  "next_part": 11,
+  "next_part": 12,
   "covered": [
    "Part 1: 8 free hidden cars: Purple Drank Emerus (Waxman Island container), Royal Ruby Emerus (Vespucci Mansion), '97 Penumbra FF (Vespucci Island garage), Devil's Rope Gauntlet (Hog Stars Garage, Ambrosia), Enforcer Coquette (Capri Police Station), Tsunami Zorrusso (Peacock Estates), Drift car (Gellhorn Raceway back garage), '96 Infernus (Crosstown Police garage L7) (2026-12-11)",
    "Part 2: 6 secret side quests: UFO car (Alien Dreams), No Flushers / The Final Flush, Kirk's Skunk Ape, Starlet Motel missing posters, Dodos Rising, Race Against Yago (2026-12-12)",
@@ -63,9 +63,10 @@
    "Part 7: Mile Zero military base (restricted areas): Goose Key, Ch. 1 after Gone Fishing, save + armor, SE stunt jump, boat west fence, main gate 4 stars, Lazer jets north, Rhino south 3 stars, 2 jets chase, tank no garage + trackers (2026-12-15)",
    "Part 8: night secrets on a clock: Chase fox-suit 9PM-4AM Crosstown, Vice City portal 7PM-6AM, Circles of Hell midnight-4AM, lighthouse ghosts after midnight, UFO after 2AM, roadside ghost 1-4AM, Skunk Ape night, Scarface room 12-1PM (2026-12-16)",
    "Part 9: 10 NPCs who pay: beach grappler $1,000, Jackson Griffin Range $6K-$10K, jet ski streamer boat $1K, runaway cow ~$1,000, Alan/Janet $300, Sahara driver $438, crash witness, Gene watch, hunter Laird 350, Sal's Chino (2026-12-17)",
-   "Part 10: 9 rare one-off cars: Gold Rush Tempesta (Crimson Palms), CASH TALKS gold Toros (Casanova Island), Bourbon Windsor (Sound4Sound), Itali RSX (Vespucci Island), Black Widow Emerus (Port Vice City container), Copperheads Gauntlet (Reservoir St), Brimstone Golfer (Leaf Links), Turbo Ruiner (Key Lento), Nightlight Schafter (Little Cuba) (2026-12-18)"
+   "Part 10: 9 rare one-off cars: Gold Rush Tempesta (Crimson Palms), CASH TALKS gold Toros (Casanova Island), Bourbon Windsor (Sound4Sound), Itali RSX (Vespucci Island), Black Widow Emerus (Port Vice City container), Copperheads Gauntlet (Reservoir St), Brimstone Golfer (Leaf Links), Turbo Ruiner (Key Lento), Nightlight Schafter (Little Cuba) (2026-12-18)",
+   "Part 11: hidden garages: Del Rio Blvd (La Perle, 92665, Growler), Southside Storage (Salton, 1010 murals, code 1010, Cheetah), Domestic Timbers (Balsero, Randy, Tempesta), McClane (East Hamlet, after story, 1922 Pistol), Scuttlebutt Drive (Key Lento, Cal's fishing, Phoenix), Pegassi Residences 3 spots Ch.5, Thompson Court 2 spots Ch.4, 20% off via $100K Family Savings, Little Boxes trophy (2026-12-19)"
   ],
-  "next_topic": "Hidden garages"
+  "next_topic": "Prison tunnel"
  },
  "unlocks": {
   "name": "Permanent unlocks worth doing",
