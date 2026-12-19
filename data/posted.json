@@ -1450,5 +1450,21 @@
   "commit": "0ee5d6547913b271a7594ed632429267fce88366",
   "reel_media_id": "17884954263583801",
   "story_media_id": "17974078890211591"
+ },
+ {
+  "date": "2026-12-19",
+  "time": "13:20",
+  "slot": "13:10",
+  "type": "meme",
+  "format": "meme",
+  "meme_id": "hoops",
+  "bg_image": "data/screens/vice-city-03.jpg",
+  "headline": "Shooting hoops at Jason's house because every basket is +2% Focus / NBA career starts now",
+  "caption_line": "One more shot and then the mission. Okay, ten more 🏀",
+  "video": "data/posts/2026-12-19/1310-reel.mp4",
+  "commit": "d5f4c6603eb91bb4939dd6e51ca8bf4c040bbea8",
+  "reel_media_id": "18133180921842358",
+  "story_media_id": "18363868375174098",
+  "evidence": "No big GTA 6 news in last 24h: no Rockstar/Take-Two announcement, no new title update (01.003.001 from Dec 8 still newest, thegta6map), no new sales record; PS Blog reader awards (VGTimes Dec 18) not reported by 3+ major outlets; Hypebeast 'PC release' rests on DMCA notices, not an official announcement"
  }
 ]
