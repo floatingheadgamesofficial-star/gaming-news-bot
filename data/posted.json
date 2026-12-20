@@ -1635,5 +1635,19 @@
   "commit": "e7533c30dd8859b3921a67687a94d6bc880d1294",
   "reel_media_id": "18169087780501401",
   "story_media_id": "17998988730113544"
+ },
+ {
+  "date": "2026-12-20",
+  "time": "21:51",
+  "slot": "21:50",
+  "type": "meme",
+  "format": "meme",
+  "meme_id": "ganado",
+  "bg_image": "data/screens/jason-duval-02.jpg",
+  "headline": "Me putting every mod on the Ganado in Chapter 1: gone after Ch. 1. Mods and all 💸",
+  "caption_line": "All that cash for a truck I didn't even get to keep 😭",
+  "reel_media_id": "17921948148263448",
+  "story_media_id": "18125144726082303",
+  "commit": "a7265b16c53f7a85aed2d012326e39e33e168604"
  }
 ]

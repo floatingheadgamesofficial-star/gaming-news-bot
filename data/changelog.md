@@ -290,3 +290,4 @@
 - Slot check (5 days, reach avg): 08:40 109, 11:50 109, 13:10 117, 15:50 111, 19:40 115, 21:50 116. Spread ~8 reach is inside the noise of one test pool; not enough to move a slot.
 - Quality: 08:40 first frame and story: hook, Part 12, all 10 steps, "Part 13: Grove bunker • Follow", sources, nothing overlaps (the ~100 px right gap is the template's space for Instagram's side buttons).
 - Change: NONE. The night review just changed the checklist hooks (H4b, measured on 2026-12-21); the habit test showed no difference worth acting on; slot differences are noise. Nothing broken.
+- 2026-12-20 21:53: 21:50 meme Reel posted (ganado). vidIQ lookup skipped: balance 7 credits (needs >10), resets 2027-01-10.
