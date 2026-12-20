@@ -1,5 +1,5 @@
 {
- "note": "Meme bank for MEME Reels (AUTOPOST section M). Every joke rests on a fact already checked on 2+ sources for our guide posts. Use each once; set used to the date. Runs may add new ones under the same rules. 2026-12-18: unused memes carry \"style\" (habit = a relatable player habit, fact = a game-fact joke); take \"habit\" ones first (AUTOPOST M).",
+ "note": "Meme bank for MEME Reels (AUTOPOST section M). Every joke rests on a fact already checked on 2+ sources for our guide posts. Use each once; set used to the date. Runs may add new ones under the same rules. 2026-12-18: unused memes carry \"style\" (habit = a relatable player habit, fact = a game-fact joke); take \"habit\" ones first (AUTOPOST M). 2026-12-20 night: new style \"missed\" (the punch reveals a real feature, shortcut or reward the player missed or lost); take \"missed\" first, then \"habit\", then \"fact\" (AUTOPOST M).",
  "memes": [
   {
    "id": "busted-atm",
@@ -187,7 +187,7 @@
    "focus": "45% 50%",
    "fact": "Store stickups a couple of grand; bank vaults up to $200K with 4 stars (KeenGamer, Dexerto; our 2026-12-12 post)",
    "used": null,
-   "style": "fact"
+   "style": "missed"
   },
   {
    "id": "focus",
@@ -207,7 +207,7 @@
    "focus": "50% 50%",
    "fact": "Gutterball Moreland 850 shotgun on the motel bed is missable after Checking Out (Beebom, GameRiv; our 2026-12-10 post)",
    "used": null,
-   "style": "fact"
+   "style": "missed"
   },
   {
    "id": "nos-horn",
@@ -258,6 +258,36 @@
    "fact": "Skip modding the Ganado: you lose it and its mods after Chapter 1 (checked on 2+ sources for our 2026-12-18 hidden_mechanics Part 11 post)",
    "used": "2026-12-20",
    "style": "habit"
+  },
+  {
+   "id": "garage-discount",
+   "setup": "Bought every garage at full price the first week",
+   "punch": "$100K in Family Savings = 20% off. Too late 🥲",
+   "img": "data/screens/lucia-caminos-10.jpg",
+   "focus": "50% 50%",
+   "fact": "Hitting the $100K Family Savings milestone gives 20% off every garage (checked on 2+ sources for our 2026-12-19 secrets Part 11 post: KeenGamer, PowerPyx, AlcastHQ, GTABase)",
+   "used": null,
+   "style": "missed"
+  },
+  {
+   "id": "prison-barn",
+   "setup": "Drove past that barn north of the prison like 50 times",
+   "punch": "secret tunnel inside. Unique .50 + a FREE car 🔑",
+   "img": "data/screens/ambrosia-05.jpg",
+   "focus": "50% 50%",
+   "fact": "Barn north of Leonida State Prison hides a tunnel with a unique .50 pistol and the code 120113 for the Classique Emancipator Stallion at Anthony's Auto Repair (checked on 2+ sources for our 2026-12-20 secrets Part 12 post: Gfinity, Critical Hits, Gaming Deputy)",
+   "used": null,
+   "style": "missed"
+  },
+  {
+   "id": "rain-hunt",
+   "setup": "Waited in the rain for an hour for the Unique White Fox",
+   "punch": "bad weather despawns animals. It was never coming ☔",
+   "img": "data/screens/grassrivers-01.jpg",
+   "focus": "50% 50%",
+   "fact": "Rain/bad weather makes animals despawn; Unique White Fox pays up to $18,250 (checked on 2+ sources for our 2026-12-19 and 2026-12-20 hidden_mechanics Parts 12-13: PowerPyx, KeenGamer, NeonLights Media)",
+   "used": null,
+   "style": "missed"
   }
  ]
 }
