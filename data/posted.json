@@ -1528,5 +1528,35 @@
   "commit": "6cfcb0e3432507540228938bd9efd4a55a04373c",
   "reel_media_id": "18047320133835883",
   "story_media_id": "18122443931274207"
+ },
+ {
+  "date": "2026-12-20",
+  "time": "08:47",
+  "slot": "08:40",
+  "type": "guide",
+  "format": "checklist",
+  "series": "secrets",
+  "part": 12,
+  "theme": "night",
+  "anim": "fill",
+  "bg_image": "data/screens/lucia-caminos-05.jpg",
+  "headline": "FREE CAR + .50 / YOU DROVE PAST",
+  "topic": "Secret prison tunnel: barn north of Leonida State Prison, solo/Split Up, side door, blueprint, tunnel, unique .50 pistol + card code 120113, shoot planks, Anthony's Auto Repair west of Ambrosia, keypad 120113 Classique Emancipator Stallion (delivers promised next_topic 'Prison tunnel')",
+  "next_part_label": "Grove bunker",
+  "sources": [
+   "https://www.gfinityesports.com/article/gta-6-how-to-find-the-secret-prison-tunnel-safe-code-rewards",
+   "https://criticalhits.com.br/dicas/gta-6-como-resolver-o-misterio-do-tunel-da-prisao/",
+   "https://www.gamingdeputy.com/france/gta-6-tunnel-secret-prison-code-coffre/",
+   "https://www.gamingdeputy.com/france/gta-6-mystere-tunnel-prison-code-garage/"
+  ],
+  "evidence": [
+   "Windsor last 7 days: checklists 144-194 views, reach 105-128; reward-you-passed hooks got the saves (free garages 6, $28K animals 4)",
+   "data/trends.md: 'Secret prison blueprint / hidden tunnel' 171K IG (118x); secrets Part 11 promised 'Prison tunnel' as Part 12",
+   "Previous guide was hidden_mechanics, so secrets (series rule)"
+  ],
+  "commit": "5a7976266e83f28a210c575565d73cbc53779f3b",
+  "video": "data/posts/2026-12-20/0840-reel.mp4",
+  "reel_media_id": "18000511194024931",
+  "story_media_id": "17983877537915572"
  }
 ]
