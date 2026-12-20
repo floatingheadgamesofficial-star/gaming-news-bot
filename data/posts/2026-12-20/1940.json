@@ -1,0 +1,71 @@
+{
+ "tag": "GTA 6 • Part 13",
+ "music": "tense",
+ "theme": "mint",
+ "anim": "stamp",
+ "bg_image": "data/screens/mount-kalaga-national-park-03.jpg",
+ "hook": [
+  "$94K HUNTS",
+  "YOU SKIPPED"
+ ],
+ "hook_hl": 0,
+ "strip": "10 Target Deck secrets",
+ "cta": "Part 14: Fish money • Follow",
+ "sources": [
+  "PowerPyx",
+  "KeenGamer",
+  "NeonLights"
+ ],
+ "items": [
+  {
+   "icon": "📲",
+   "title": "Unlock Bret's decks",
+   "detail": "Ch.2 after Veteran Hunted • Jason"
+  },
+  {
+   "icon": "🗺️",
+   "title": "Start a deck",
+   "detail": "Map > Activities > Target Deck"
+  },
+  {
+   "icon": "🎯",
+   "title": "Good/Pristine only",
+   "detail": "L3+R3 Focus • right gun, red spot"
+  },
+  {
+   "icon": "📸",
+   "title": "Big animal? Photo it",
+   "detail": "Bret collects bears and gators"
+  },
+  {
+   "icon": "🔫",
+   "title": "Deck 1: free W-22",
+   "detail": "+$885 • whitetail doe and buck"
+  },
+  {
+   "icon": "🧥",
+   "title": "Deck 4: camo outfit",
+   "detail": "+$3,100 • Killtelligence camo"
+  },
+  {
+   "icon": "💥",
+   "title": "Deck 9: free shotgun",
+   "detail": "+$5,100 • SMS-01 + shirt"
+  },
+  {
+   "icon": "🌙",
+   "title": "Night-only targets",
+   "detail": "Albino raccoon after 19:30, opossum"
+  },
+  {
+   "icon": "🌧️",
+   "title": "Skip rainy days",
+   "detail": "Bad weather despawns animals"
+  },
+  {
+   "icon": "🛻",
+   "title": "Deck 15: free truck",
+   "detail": "$18,250 White Fox + Bret's Rebel"
+  }
+ ]
+}
