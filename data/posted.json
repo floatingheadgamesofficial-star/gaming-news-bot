@@ -1589,5 +1589,20 @@
   "evidence": "No big GTA 6 news in the last 24 h (searches 2026-12-20 13:10 SGT: latest items were the PC-version confirmation via Take-Two takedowns, ~Dec 6-8, and patch 1.003.001, Dec 8)",
   "reel_media_id": "18001195488059960",
   "story_media_id": "18369141160247894"
+ },
+ {
+  "date": "2026-12-20",
+  "time": "15:53",
+  "slot": "15:50",
+  "type": "meme",
+  "format": "meme",
+  "meme_id": "unregistered",
+  "bg_image": "data/screens/vice-city-24.jpg",
+  "headline": "Spent all my cash modding a car I never registered / it vanished. The mods too",
+  "caption_line": "Register first, mod second. Learned that one the expensive way 💸",
+  "video": "data/posts/2026-12-20/1550-reel.mp4",
+  "commit": "d9761b93c006fcfe8fe4775609f1c647be95be20",
+  "reel_media_id": "18110716457574275",
+  "story_media_id": "18654450241037214"
  }
 ]
