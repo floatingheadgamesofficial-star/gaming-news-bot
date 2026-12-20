@@ -1,0 +1,26 @@
+{
+ "tag": "GTA 6 • Part 12",
+ "music": "tense",
+ "theme": "night",
+ "anim": "fill",
+ "bg_image": "data/screens/lucia-caminos-05.jpg",
+ "bg_focus": 60,
+ "hook": ["FREE CAR + .50", "YOU DROVE PAST"],
+ "hook_hl": 0,
+ "strip": "Secret prison tunnel",
+ "strip_side": "Not marked on the map",
+ "cta": "Part 13: Grove bunker • Follow",
+ "sources": ["Gfinity", "Critical Hits", "Gaming Deputy"],
+ "items": [
+  {"icon": "🏚️", "title": "Find the barn", "detail": "North of Leonida State Prison • Emerald River"},
+  {"icon": "👤", "title": "Go in solo", "detail": "Partner blocks it • pick Split Up first"},
+  {"icon": "🚪", "title": "Force the side door", "detail": "Small door next to the big barn door"},
+  {"icon": "🗺️", "title": "Prison blueprint", "detail": "Plans + photos on the workbench"},
+  {"icon": "🕳️", "title": "Take the tunnel", "detail": "Follow it to the collapsed dead end"},
+  {"icon": "🔫", "title": "Unique .50 pistol", "detail": "Waiting at the end with a business card"},
+  {"icon": "🔢", "title": "Flip the card", "detail": "Code on the back: 120113"},
+  {"icon": "🪵", "title": "Shoot the planks", "detail": "Inmates board up the exit behind you"},
+  {"icon": "🔧", "title": "Anthony's Auto Repair", "detail": "Just west of Ambrosia • hostile guys"},
+  {"icon": "🏎️", "title": "Free muscle car", "detail": "Keypad 120113 • Emancipator Stallion"}
+ ]
+}
