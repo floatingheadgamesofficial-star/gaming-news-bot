@@ -1604,5 +1604,36 @@
   "commit": "d9761b93c006fcfe8fe4775609f1c647be95be20",
   "reel_media_id": "18110716457574275",
   "story_media_id": "18654450241037214"
+ },
+ {
+  "date": "2026-12-20",
+  "time": "19:50",
+  "slot": "19:40",
+  "type": "guide",
+  "format": "checklist",
+  "series": "hidden_mechanics",
+  "part": 13,
+  "theme": "mint",
+  "anim": "stamp",
+  "bg_image": "data/screens/mount-kalaga-national-park-03.jpg",
+  "headline": "$94K HUNTS / YOU SKIPPED",
+  "topic": "Bret's Target Decks: unlock after Veteran Hunted (Ch.2, Jason), Map > Activities > Target Deck, Good/Pristine only, photo big animals, Deck 1 W-22 $885, Deck 4 camo $3,100, Deck 9 SMS-01 $5,100, night-only raccoon/opossum, rain despawns, Deck 15 $18,250 White Fox + Bret's Rebel (delivers promised next_topic 'Target decks')",
+  "sources": [
+   "https://powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/",
+   "https://www.keengamer.com/articles/guides/gta-6-all-bret-vogel-hunting-target-decks-missions-walkthrough/",
+   "https://www.neonlightsmedia.com/blog/gta-6-bret-target-decks",
+   "https://finalboss.io/gta-6-bret-hunting-decks",
+   "https://thedroidguy.com/gta-6-brets-target-decks-1303885"
+  ],
+  "evidence": [
+   "Windsor last 7 days: hidden_mechanics Part 12 hunting payouts 144 views / 4 saves, secrets Part 11 garages 145 views / 6 saves (reward-you-passed hooks get the saves); memes 122-169 views, 0 saves",
+   "Previous guide was secrets Part 12, so hidden_mechanics; Part 13 'Target decks' was promised on Part 12 (next_topic)",
+   "data/trends.md: numbered 'Unexplained Mechanics Pt. N' series 1.9-2M IG views; money + legendary spots 218K IG. No vidIQ calls this run."
+  ],
+  "caption_first_line": "You skipped ~$94K in GTA 6 hunts 🦌 10 Target Deck secrets the game never explains (Part 13)",
+  "next_part_label": "Fish money",
+  "commit": "e7533c30dd8859b3921a67687a94d6bc880d1294",
+  "reel_media_id": "18169087780501401",
+  "story_media_id": "17998988730113544"
  }
 ]
