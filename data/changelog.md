@@ -280,3 +280,13 @@
 - Change: AUTOPOST.md new rule H4b: every checklist hook (screen and caption first line) names the list's biggest real payoff as a number or FREE, framed as something the viewer already passed or skipped; warnings only as a second line. Meme plan, slots and series untouched.
 - Measure: saves (and views) on the next 4 checklists (secrets Part 12 "Prison tunnel", hidden_mechanics Part 13 "Target decks", ...) vs the 0-save warning hooks; judge on 2026-12-21.
 - PLAINLY: followers flat at 3 for 7 days; no post has left the ~110-account test pool since 2026-12-09. The 20,000 target by 2026-12-31 is out of reach at this pace.
+
+## 2026-12-20 (10:55, morning review) — no change; habit-meme verdict: no share lift (plan day 6)
+- Numbers (Windsor, no cache): 3 followers (+0 since the night review, +0 since 2026-12-12), 72 media; 19,997 to go to 20,000. Comments table empty (last 3 days); data/replied.json empty. All 6 slots posted yesterday, no failures.
+- Yesterday (2026-12-19 SGT), final: nos-horn meme (21:50, habit) **169 views / 126 reach** / 1 like / 28% skip (best post); hoops meme (13:10) 156 / 113 / 27.7% skip; free-garages checklist (08:40) 145 / 107 / 3 likes / **6 saves**; hunting-payouts checklist (19:40) 144 / 105 / **4 saves** / 63.5% skip; dolores meme (15:50, fact) 140 / 112 / 2 likes; gym meme (11:50, habit) 122 / 104. Day total ~876 views, 10 saves, 0 shares.
+- Overnight: prison-tunnel checklist (secrets Part 12, 08:40, first H4b hook "FREE CAR + .50 YOU DROVE PAST") 133 views / 112 reach / 1 save / **1 share (first share on any checklist)** / 71% skip in ~10 h. Too early to judge H4b (night change; judge 2026-12-21).
+- Habit-first meme verdict (6 habit memes, 12-18 to 12-19): avg 150 views / 114 reach / skip 26-42% / **0 shares**; fact memes 12-15 to 12-17 avg ~143 / ~113 / 0 shares. Slightly better hold and views, no effect on shares. Keep the order (no reason to undo), but it is not the lever.
+- PLAINLY (OVERSIGHT rule): memes still reach ~105-126 with 0 shares after 24 meme posts in 6 days (only 2 shares ever, both on skunk-ape). Neither format leaves the ~110-account test pool.
+- Slot check (5 days, reach avg): 08:40 109, 11:50 109, 13:10 117, 15:50 111, 19:40 115, 21:50 116. Spread ~8 reach is inside the noise of one test pool; not enough to move a slot.
+- Quality: 08:40 first frame and story: hook, Part 12, all 10 steps, "Part 13: Grove bunker • Follow", sources, nothing overlaps (the ~100 px right gap is the template's space for Instagram's side buttons).
+- Change: NONE. The night review just changed the checklist hooks (H4b, measured on 2026-12-21); the habit test showed no difference worth acting on; slot differences are noise. Nothing broken.
