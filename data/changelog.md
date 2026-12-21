@@ -315,3 +315,12 @@
 ## 2026-12-21 (19:35, chat with the user) — one story a day
 - User: "stop sharing every story, only share one story in one day, pick which has most views".
 - Change: the posting tasks (guide 08:40/19:40, meme 11:50/15:50/21:50, news-or-meme 13:10) no longer publish stories (from tonight's 19:40 run); they still make the story image. New task "Daily best story" (10:20 daily) posts ONE story: yesterday's Reel with the most views, as a video story (3-60 s) or its story image. AUTOPOST section ST, data/stories.json. Today already had 4 stories (08:40-15:50); the first daily-best story is 2026-12-22 10:20.
+
+## 2026-12-21 (21:55, night review) — no change; missed-first memes look strong (plan day 7)
+- Numbers (Windsor, no cache): 4 followers (+0 since the morning review), 82 media; 19,996 to go to 20,000. All 6 slots posted today (21:50 prison-barn just posted, 0/0, not judged).
+- Today: **garage-discount meme (15:50, missed) 208 views / 151 reach / 4 likes / 1 comment / 1 share / 26.7% skip**: best post since 2026-12-15 and the highest meme reach ever. motel-shotgun meme (13:10, missed) 179 / 120 / 2 likes; fishing checklist (hidden_mechanics Part 14, 19:40) 160 / 112 / 1 save / 57% skip (lowest checklist skip yet) in ~2 h; store-vault meme (11:50, missed) 141 / 116 / 2 likes; Grove bunker checklist (secrets Part 13, 08:40) 119 / 107 / 0 saves / 66% skip.
+- Missed-first memes (last night's change), 3 of 5 judged: avg ~176 views / ~129 reach, 1 share, 1 comment, vs the ~145 / ~111 meme average before. Promising; final verdict on 2026-12-22 as planned. Meme pool: rain-hunt, fish-focus, bike-nos left (missed); posting runs top up below 5 under rule M.
+- Comments: first real comment in days, on garage-discount (Hinglish, 20:34 SGT, about saving money before buying garages). data/replied.json still empty; the hourly "Comment replies" task should answer it. The morning review checks that it did.
+- Quality: 21:50 prison-barn frame at 6 s: setup, screenshot, "secret tunnel inside. Unique .50 + a FREE car 🔑", handle and credit, nothing overlaps. Captions on today's 5 judged posts match their checked guides.
+- Change: NONE. The meme change is mid-test and winning so far; H4b checklist hooks were kept this morning; nothing broken.
+- PLAINLY: followers 4, flat today despite the best meme in a week. The 20,000 target by 2026-12-31 is out of reach at this pace.
