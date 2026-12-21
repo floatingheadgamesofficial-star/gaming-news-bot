@@ -1649,5 +1649,34 @@
   "reel_media_id": "17921948148263448",
   "story_media_id": "18125144726082303",
   "commit": "a7265b16c53f7a85aed2d012326e39e33e168604"
+ },
+ {
+  "date": "2026-12-21",
+  "time": "08:45",
+  "slot": "08:40",
+  "type": "guide",
+  "format": "checklist",
+  "series": "secrets",
+  "part": 13,
+  "theme": "violet",
+  "anim": "scan",
+  "bg_image": "data/screens/ambrosia-02.jpg",
+  "headline": "$5K + FREE SUV / YOU DROVE PAST",
+  "topic": "Grove bunker (Freddie's bunker, Ripe Pick'ns Grove, North Leonard County): north tower + fence jump, landmines/electric fences, drones, intercom adds Freddie, bulldozer moves orange container to tunnel, opens on 2nd visit, hurricane Stay/Leave, Stay = $5,000 + Freddie's SUV + days pass, partner relationship drop (delivers promised next_topic 'Grove bunker'; skipped the $6,250 figure only one source gave)",
+  "sources": [
+   "https://finalboss.io/gta-6-ripe-pickns-grove-bunker-tunnel",
+   "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-hidden-bunker-locations-rewards/",
+   "https://www.u7buy.com/blog/gta-6-bunker-locations/"
+  ],
+  "evidence": [
+   "Windsor last 7 days: secrets Part 11 garages 145 views / 6 saves, hidden_mechanics Part 12 hunting 144 / 4 saves, secrets Part 12 prison tunnel 133 views / 1 save / 1 share, hidden_mechanics Part 13 target decks 165 / 2 saves; memes 122-172 views, 0 saves",
+   "Previous guide was hidden_mechanics Part 13, so secrets; Part 13 'Grove bunker' was promised on Part 12 (next_topic)",
+   "data/trends.md: secret location / hidden tunnel 171K IG (118x), secret loot spots 554K TikTok. No vidIQ calls this run."
+  ],
+  "caption_first_line": "You drove past a GTA 6 bunker worth $5,000 + a free SUV 🍊 The secret Grove bunker, step by step (Part 13)",
+  "next_part_label": "Hidden gun spots",
+  "commit": "741d1bcef4f7441f4db75a0391643bb84ec74810",
+  "reel_media_id": "18006485126816904",
+  "story_media_id": "18084273185416647"
  }
 ]
