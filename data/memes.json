@@ -273,7 +273,7 @@
       "id": "prison-barn",
       "setup": "Drove past that barn north of the prison like 50 times",
       "punch": "secret tunnel inside. Unique .50 + a FREE car 🔑",
-      "img": "data/screens/ambrosia-05.jpg",
+      "img": "data/screens/brian-heder-01.jpg",
       "focus": "50% 50%",
       "fact": "Barn north of Leonida State Prison hides a tunnel with a unique .50 pistol and the code 120113 for the Classique Emancipator Stallion at Anthony's Auto Repair (checked on 2+ sources for our 2026-12-20 secrets Part 12 post: Gfinity, Critical Hits, Gaming Deputy)",
       "used": null,
@@ -286,6 +286,26 @@
       "img": "data/screens/grassrivers-01.jpg",
       "focus": "50% 50%",
       "fact": "Rain/bad weather makes animals despawn; Unique White Fox pays up to $18,250 (checked on 2+ sources for our 2026-12-19 and 2026-12-20 hidden_mechanics Parts 12-13: PowerPyx, KeenGamer, NeonLights Media)",
+      "used": null,
+      "style": "missed"
+    },
+    {
+      "id": "fish-focus",
+      "setup": "Skipped fishing for 30 hours because fish don't even sell",
+      "punch": "every catch PERMANENTLY boosts Focus 🎣",
+      "img": "data/screens/art-cal-hampton.jpg",
+      "focus": "50% 50%",
+      "fact": "Fish are catch-and-release (can't be sold) and every catch permanently raises Focus (checked on 2+ sources for our 2026-12-21 hidden_mechanics Part 14 post: Red Bull, PlayerOne, EGW, Timesaver)",
+      "used": null,
+      "style": "missed"
+    },
+    {
+      "id": "bike-nos",
+      "setup": "Me thinking nitro was a cars-only thing",
+      "punch": "bikes take NOS too, same Boost upgrade 🏍️",
+      "img": "data/screens/jason-duval-11.jpg",
+      "focus": "50% 50%",
+      "fact": "NOS can be fitted to motorcycles the same way as cars (checked on 2+ sources for our 2026-12-18 hidden_mechanics Part 11 post: Beebom, AllThings.How, GameBoost, StealthyGaming)",
       "used": null,
       "style": "missed"
     }
