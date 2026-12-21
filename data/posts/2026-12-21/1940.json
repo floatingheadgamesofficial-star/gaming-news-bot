@@ -1,0 +1,27 @@
+{
+ "tag": "GTA 6 • Part 14",
+ "music": "chill",
+ "theme": "ocean",
+ "anim": "tick",
+ "bg_image": "data/screens/jason-duval-03.jpg",
+ "hook": ["FREE FOCUS", "YOU SKIPPED"],
+ "hook_hl": 0,
+ "strip": "12 fishing secrets",
+ "strip_side": "Fish sell for $0. Grab this instead",
+ "cta": "Part 15: Survival dares • Follow",
+ "sources": ["Red Bull", "EGW", "Timesaver", "PlayerOne"],
+ "items": [
+  {"icon": "🎣", "title": "Rod's already yours", "detail": "Hold L1 • slot with binoculars + torch"},
+  {"icon": "🧠", "title": "Every catch = Focus", "detail": "Permanent boost • escaped fish = nothing"},
+  {"icon": "📳", "title": "Ignore the nibble", "detail": "Wait for the heavy rumble, then R2"},
+  {"icon": "🕹️", "title": "Tire it out", "detail": "Left stick against the pull, then reel"},
+  {"icon": "⚙️", "title": "Easier reeling", "detail": "Settings > Gameplay > Fishing: Hold/Tap"},
+  {"icon": "🐠", "title": "Cal's first dare", "detail": "After Feng Shui • parrotfish over 2 lb"},
+  {"icon": "🏆", "title": "Free trophy", "detail": "Baited My Tackle + Focus • Gambit Bay"},
+  {"icon": "🐟", "title": "Big dares, big lure", "detail": "Permit + Cobia 20 lb+ • Large Saltwater"},
+  {"icon": "🛒", "title": "Buy bigger lures", "detail": "Chuck's Tackle & Shot, Key Lento"},
+  {"icon": "🍬", "title": "Free Candy Cane Lure", "detail": "House SW of Ambrosia • can't be bought"},
+  {"icon": "📖", "title": "Off the Hook magazine", "detail": "Under Jason's house • adds fish spots"},
+  {"icon": "⚓", "title": "Drop anchor offshore", "detail": "Vehicle menu • deeper water = bigger fish"}
+ ]
+}
