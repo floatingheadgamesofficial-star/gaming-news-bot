@@ -1,0 +1,26 @@
+{
+ "tag": "GTA 6 • Part 13",
+ "music": "tense",
+ "theme": "violet",
+ "anim": "scan",
+ "bg_image": "data/screens/ambrosia-02.jpg",
+ "bg_focus": 50,
+ "hook": ["$5K + FREE SUV", "YOU DROVE PAST"],
+ "hook_hl": 0,
+ "strip": "Secret Grove bunker",
+ "strip_side": "Behind an orange grove fence",
+ "cta": "Part 14: Hidden gun spots • Follow",
+ "sources": ["FinalBoss", "games.gg", "U7BUY"],
+ "items": [
+  {"icon": "🍊", "title": "Ripe Pick'ns Grove", "detail": "West North Leonard County • Lake Leonida"},
+  {"icon": "🗼", "title": "Climb the north tower", "detail": "Jump from the top to get over the fence"},
+  {"icon": "💣", "title": "Watch your step", "detail": "Landmines + electric fences inside"},
+  {"icon": "🚁", "title": "Security drones", "detail": "Shoot them down on the way in"},
+  {"icon": "📞", "title": "Press the intercom", "detail": "Bunker door • adds Freddie to contacts"},
+  {"icon": "🚜", "title": "Bulldozer shortcut", "detail": "Push the orange container • hidden tunnel"},
+  {"icon": "🔁", "title": "Come back later", "detail": "Freddie opens up on your 2nd visit"},
+  {"icon": "🌀", "title": "Hurricane alert", "detail": "Stay or Leave • hurricanes unlock anyway"},
+  {"icon": "💰", "title": "Stay = $5,000", "detail": "+ Freddie's SUV • a few days pass"},
+  {"icon": "💔", "title": "The catch", "detail": "Staying lowers your partner relationship"}
+ ]
+}
