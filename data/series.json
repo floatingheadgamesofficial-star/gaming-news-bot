@@ -23,7 +23,7 @@
  },
  "hidden_mechanics": {
   "name": "Mechanics the game never explains",
-  "next_part": 14,
+  "next_part": 15,
   "covered": [
    "Part 1: 10 things never explained: wallet cash lost on death/bust, bank at ATM, yellow X, separate Criminal Profiles, Focus from non-lethal, Pay 'n' Spray heat, cloud CCTV, register tracked cars, WAiNK car scan, Key Cloner (2026-12-12)",
    "Part 2: wanted level: hollow/flashing/red/six stars, mask before crime, change look, split up, stash weapon (2026-12-12)",
@@ -37,9 +37,10 @@
    "Part 10: getaway cars: Charred Toros La Perle Trap House, Gunrunner Kamacho Leonida Carrier Warehouse, winch ATMs, T&J Caracara June Warehouse, Vanessa's Growler 92665, Pink Licorice Astron Vespucci Island, Burrito 10 bags, two cars out, skip supercars (2026-12-17)",
    "Part 11: car mods & nitro: free NOS Bumper to Bumper, Performance > Boost ~$5,000, hold L3 + gas, Hold/Press, ~30 s refill, D-pad Down meter, bikes, skip Ganado, register first, Vice Vinyl (2026-12-18)",
    "Part 12: hunting payouts: Ch.2 Coffee Break Bret text, free Killtelligence SM-69, pristine one shot L3+R3, photo big carcass, Unique Crocodile $28,250, Golf Course Gator $25,000, White Fox $18,250, Wild Boar $18,250, Coyote $16,750, Panther $15,000 (2026-12-19)",
-   "Part 13: Bret's Target Decks: Veteran Hunted unlock, Activities > Target Deck, Good/Pristine, photo pickup, Deck 1 W-22, Deck 4 camo, Deck 9 SMS-01, night-only raccoon/opossum, rain despawn, Deck 15 Bret's Rebel (2026-12-20)"
+   "Part 13: Bret's Target Decks: Veteran Hunted unlock, Activities > Target Deck, Good/Pristine, photo pickup, Deck 1 W-22, Deck 4 camo, Deck 9 SMS-01, night-only raccoon/opossum, rain despawn, Deck 15 Bret's Rebel (2026-12-20)",
+   "Part 14: fishing rewards (fish can't be sold): L1 rod slot, permanent Focus per catch, ignore nibble, left stick tire, Hold/Tap setting, Cal's dare after Feng Shui parrotfish 2 lb+ Gambit Bay Baited My Tackle, Permit/Cobia Large Saltwater, Chuck's Tackle & Shot, free Candy Cane lure, Off the Hook magazine, anchor (2026-12-21; swapped from 'Fish money')"
   ],
-  "next_topic": "Fish money"
+  "next_topic": "Survival dares"
  },
  "money": {
   "name": "Legit money tips",

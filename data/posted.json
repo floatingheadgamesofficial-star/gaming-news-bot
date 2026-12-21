@@ -1719,5 +1719,39 @@
     "story_media_id": "18119228339332102",
     "commit": "a9923764040d2289d98f2a182702fd00e6dfd4cf",
     "note": "No clip queued"
+  },
+  {
+    "date": "2026-12-21",
+    "time": "19:46",
+    "slot": "19:40",
+    "type": "guide",
+    "format": "checklist",
+    "series": "hidden_mechanics",
+    "part": 14,
+    "theme": "ocean",
+    "anim": "tick",
+    "bg_image": "data/screens/jason-duval-03.jpg",
+    "headline": "FREE FOCUS / YOU SKIPPED",
+    "topic": "Fishing rewards (swapped: promised 'Fish money' fails the fact check - every source says fish are catch-and-release and can't be sold): rod in L1 slot, permanent Focus per catch, ignore nibble, tire with left stick, reel setting, Cal's dare after Feng Shui (parrotfish 2 lb+, Gambit Bay, Baited My Tackle), Permit/Cobia 20 lb+ Large Saltwater, Chuck's Tackle & Shot, free Candy Cane lure SW of Ambrosia, Off the Hook magazine, anchor + deep water",
+    "sources": [
+      "https://www.redbull.com/gb-en/gta-6-fishing-guide",
+      "https://egw.news/gaming/news/38793/gta-6-fishing-guide-every-species-lure-and-spot-vL4rzarTP",
+      "https://timesaver.gg/blog/gta-6-fishing",
+      "https://www.player.one/gta-6-fishing-guide-shows-how-permanently-increase-focus-unlock-baited-my-tackle-trophy-164687",
+      "https://www.keengamer.com/articles/guides/gta-6-fishing-guide-how-to-fish-and-catch-bigger-fish/",
+      "https://stealthygaming.com/gta-6-fishing/",
+      "https://thedroidguy.com/gta-6-how-to-fish-1295200",
+      "https://www.gamerfuzion.com/gta-6-fishing-hunting-guide-how-to-fish-sell/"
+    ],
+    "evidence": [
+      "Windsor last 7d: 'reward you skipped' checklists keep the saves (garages 6, hunting $28K 4, Target Decks 2); hidden_mechanics Part 13 165 views 2 saves vs secrets Part 13 119 views 0 saves",
+      "Series rule: previous guide was secrets, hidden_mechanics had promised next_topic 'Fish money'",
+      "data/trends.md: numbered 'Unexplained Mechanics Pt. N' series 1.9-2M IG views (vidIQ 2026-12-13/14)",
+      "No vidIQ calls this run"
+    ],
+    "cta_next": "Part 15: Survival dares",
+    "reel_media_id": "17885176656545960",
+    "story_image": "data/posts/2026-12-21/1940-story.jpg",
+    "story_media_id": null
   }
 ]
