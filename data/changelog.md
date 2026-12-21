@@ -311,3 +311,7 @@
 - Quality: 08:40 first frame and story: hook, Part 13, all 10 steps (ticks on the story), "Part 14: Hidden gun spots • Follow", sources, nothing overlaps.
 - Change: NONE. Only 2 posts since last night's meme change, H4b is working as intended, and slot differences remain noise. Nothing broken.
 - PLAINLY: followers 3 -> 4 in 9 days; every Reel still lands in the ~105-125-reach test pool with almost no shares. The 20,000 target by 2026-12-31 is out of reach at this pace.
+
+## 2026-12-21 (19:35, chat with the user) — one story a day
+- User: "stop sharing every story, only share one story in one day, pick which has most views".
+- Change: the posting tasks (guide 08:40/19:40, meme 11:50/15:50/21:50, news-or-meme 13:10) no longer publish stories (from tonight's 19:40 run); they still make the story image. New task "Daily best story" (10:20 daily) posts ONE story: yesterday's Reel with the most views, as a video story (3-60 s) or its story image. AUTOPOST section ST, data/stories.json. Today already had 4 stories (08:40-15:50); the first daily-best story is 2026-12-22 10:20.

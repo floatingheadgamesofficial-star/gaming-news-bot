@@ -1,6 +1,8 @@
 # Autopost runbook (followed by the Claude scheduled tasks)
 
-Each run publishes ONE post (Reel or carousel) and one story to Instagram, @daily_gaming_news_fgh (account 17841442134555638), through the Windsor.ai connector.
+Each run publishes ONE post (a Reel) to Instagram, @daily_gaming_news_fgh (account 17841442134555638), through the Windsor.ai connector.
+
+STORIES (user, 2026-12-21: "stop sharing every story, only one story a day, pick the one with most views"): posting runs NEVER publish a story, whatever a section below says ("then the story", "publish the story"). They still make and push the story image file and record story_media_id null. Only the "Daily best story" task posts stories: one a day at 10:20, the Reel with the most views from the day before (section ST).
 
 ## Content plan: GTA 6 SECRETS & MEMES PAGE (updated 2026-12-15 10:50; Singapore time)
 User, 2026-12-11: gave 100% freedom ("you decide on your own, automate or schedule anything") with a target of 20,000 followers by 2026-12-31. 2026-12-15: user said follows are still zero, views are falling and "all posts look the same".
@@ -17,6 +19,13 @@ No other games. No general gaming news. Brand text on guide posts: "GTA 6 Secret
 Work out your slot from the current Singapore time and record it as "slot" in data/posted.json, plus "format" (checklist / meme / news / clip).
 No other games. No general gaming news. Brand text on posts: "GTA 6 Secrets & Tips".
 Ready post: if data/next-post.json exists and its for_date and for_slot match this run, publish its ready video (create_video_post with video_url = https://raw.githubusercontent.com/floatingheadgamesofficial-star/gaming-news-bot/<commit>/<video>, share_to_feed true, its caption, and its cover_url if it has one, otherwise its thumb_offset (default 300); is_ai_generated true if the file says so) and its story (<story> at the same commit), record it like any post (series, part from the file), update data/series.json as the file says, delete data/next-post.json in the same commit, and stop. If for_date is in the past, delete it and continue normally.
+
+### ST. Daily best story (task "Daily best story", 10:20 Singapore time; 2026-12-21)
+- One story per day, never more. If data/stories.json already has an entry for today's date, stop.
+- Candidates: every Reel in data/posted.json dated YESTERDAY (Singapore date) with a reel_media_id. Read media_views (and media_reach) for them with Windsor get_data (account 17841442134555638, date_from = date_to = yesterday). Pick the most views; tie: more reach, then the later post.
+- Find its Reel file in the repo (data/posts/YYYY-MM-DD/HHMM-reel.mp4, or the clip's "video" in data/clip-queue.json). If it is 3-60 seconds long (ffprobe), publish it as a VIDEO story: create_story with video_url = https://raw.githubusercontent.com/floatingheadgamesofficial-star/gaming-news-bot/<HEAD commit>/<path>. If it is longer than 60 s or missing, use its story image (HHMM-story.jpg) with image_url instead. If neither file exists, use the next-best Reel.
+- If publishing returns an error, follow section E (check the account's stories/media before any retry; retry at most once).
+- Record in data/stories.json: {"date": today, "for_date": yesterday, "reel_media_id", "slot", "format", "views", "reach", "kind": "video"|"image", "story_media_id"} and push.
 
 ### C. CLIP Reels from the user's own gameplay (newsbot/make_clip_reel.py; 2026-12-16) — FIRST PRIORITY in meme slots
 Why: Account Status (checked by the user 2026-12-16) shows NO reach limits, so the ~110-reach ceiling is the content: in 50+ posts the ~110 test viewers almost never liked, shared or followed. Every GTA 6 Reel that broke out for small pages used real gameplay. User, 2026-12-16: "I need results, do whatever you want."
