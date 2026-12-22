@@ -1804,5 +1804,17 @@
   "reel_media_id": "18092267852321856",
   "story_image": "data/posts/2026-12-22/0840-story.jpg",
   "story_media_id": null
+ },
+ {
+  "date": "2026-12-22",
+  "slot": "11:50",
+  "type": "meme",
+  "format": "meme",
+  "meme_id": "rain-hunt",
+  "bg_image": "data/screens/grassrivers-01.jpg",
+  "caption_line": "Check the forecast before you go hunting, not after 🌧️",
+  "reel_media_id": "17882826489566594",
+  "story_image": "data/posts/2026-12-22/1150-story.jpg",
+  "story_media_id": null
  }
 ]
