@@ -308,6 +308,36 @@
       "fact": "NOS can be fitted to motorcycles the same way as cars (checked on 2+ sources for our 2026-12-18 hidden_mechanics Part 11 post: Beebom, AllThings.How, GameBoost, StealthyGaming)",
       "used": null,
       "style": "missed"
+    },
+    {
+      "id": "beach-grappler",
+      "setup": "Me walking right past the guy on Vice City beach who wants to grapple",
+      "punch": "beat him and he pays you $1,000 💸",
+      "img": "data/screens/art-jason-and-lucia-beach-phone.jpg",
+      "focus": "50% 50%",
+      "fact": "Random encounter: the Vice City beach grappler pays $1,000 when you beat him (checked on 2+ sources for our 2026-12-17 secrets Part 9 'NPCs who pay' post: GTA Scoop, GTA6GPS)",
+      "used": null,
+      "style": "missed"
+    },
+    {
+      "id": "sal-chino",
+      "setup": "Me speeding past the shooting victim in Port Gellhorn",
+      "punch": "help Sal and he gives you his Chino 🚗",
+      "img": "data/screens/art-port-gellhorn-postcard-phone.jpg",
+      "focus": "50% 50%",
+      "fact": "Random encounter: help Sal, a shooting victim in Port Gellhorn, and he gives you his Chino (checked on 2+ sources for our 2026-12-17 secrets Part 9 post: GTA6Ops, GTA Scoop, GTA6 Community Wiki, GTA6GPS)",
+      "used": null,
+      "style": "missed"
+    },
+    {
+      "id": "thompson-court",
+      "setup": "Me spending my cash on a garage in Chapter 4",
+      "punch": "Company Cars hands you Thompson Court FREE 🤦",
+      "img": "data/screens/jason-and-lucia-17.jpg",
+      "focus": "50% 50%",
+      "fact": "Thompson Court is a free 2-car garage from the Chapter 4 mission Company Cars (checked for our 2026-12-19 secrets Part 11 garages post: KeenGamer, PowerPyx, AlcastHQ, Red Bull, GTABase, Beebom)",
+      "used": null,
+      "style": "missed"
     }
   ]
 }
