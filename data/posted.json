@@ -1854,5 +1854,39 @@
   "reel_media_id": "18355466131249151",
   "story_media_id": null,
   "notes": "Clip queue empty, no next-post.json. Added 3 missed-style memes (beach-grappler, sal-chino, thompson-court) from checked guide facts; 5 unused left after this."
+ },
+ {
+  "date": "2026-12-22",
+  "time": "19:58",
+  "slot": "19:40",
+  "type": "guide",
+  "format": "checklist",
+  "series": "hidden_mechanics",
+  "part": 15,
+  "theme": "night",
+  "anim": "stamp",
+  "bg_image": "data/screens/grassrivers-08.jpg",
+  "headline": "TANK CHEAT / YOU SKIPPED",
+  "topic": "Survival challenges (delivers promised next_topic 'Survival dares'): Alligator Kills, Big Fish 20 lb+, Marksman both ranges one day, Catch of the Day 3 per lure type, Zoologist 20 species, Angler 4 species <6 min, Pro Marksman 3 Master golds in a row, Hunting Spree boar/rattlesnake/panther <15 min no damage, Pro Angler, Legendary Hunter; 5 = Airboat cheat, 10 = Rhino Tank cheat; Progress > Challenges; cheats only after main story. Skipped single-source tips (range names, lure details, 8 unique animals, cheats disable saves/trophies).",
+  "sources": [
+   "https://www.theclick.gg/gta-6-survival-challenges/",
+   "https://www.neonlightsmedia.com/blog/gta-6-challenges",
+   "https://www.gamerfuzion.com/gta-6-challenges-all-80-list-rewards/",
+   "https://mein-mmo.de/gta-6-alle-80-herausforderungen-und-wie-ihr-sie-abschliesst/8/",
+   "https://alcasthq.com/gta-6-challenges/"
+  ],
+  "evidence": [
+   "Windsor last 7d: 'reward you skipped' checklists keep the saves (garages 6, $28K hunting 4, Target Decks 2); hidden_mechanics Part 14 fishing 162 views 1 save; secrets Part 13 bunker 119 views 0 saves",
+   "Series rule: previous guide was secrets Part 14, hidden_mechanics had promised next_topic 'Survival dares'",
+   "data/trends.md: numbered 'Unexplained Mechanics Pt. N' series 1.9-2M IG views (vidIQ 2026-12-13/14)",
+   "No vidIQ calls this run"
+  ],
+  "caption_first_line": "You skipped a free tank cheat in GTA 6 🐊 10 Survival dares the game never explains (Part 15)",
+  "cta_next": "Part 16: Cheat traps",
+  "commit": "ed68a9797b4815c0b389f241f74b54fb0afbd1b0",
+  "video": "data/posts/2026-12-22/1940-reel.mp4",
+  "reel_media_id": "18130106449932916",
+  "story_image": "data/posts/2026-12-22/1940-story.jpg",
+  "story_media_id": null
  }
 ]
