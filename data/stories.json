@@ -1,4 +1,16 @@
 {
  "note": "One story a day (AUTOPOST section ST): the Reel with the most views from the day before.",
- "stories": []
+ "stories": [
+  {
+   "date": "2026-12-22",
+   "for_date": "2026-12-21",
+   "reel_media_id": "18078280496593519",
+   "slot": "15:50",
+   "format": "meme",
+   "views": 208,
+   "reach": 151,
+   "kind": "video",
+   "story_media_id": "18134446423860195"
+  }
+ ]
 }
