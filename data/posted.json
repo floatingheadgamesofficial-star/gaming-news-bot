@@ -1888,5 +1888,24 @@
   "reel_media_id": "18130106449932916",
   "story_image": "data/posts/2026-12-22/1940-story.jpg",
   "story_media_id": null
+ },
+ {
+  "date": "2026-12-22",
+  "time": "21:53",
+  "slot": "21:50",
+  "type": "meme",
+  "format": "meme",
+  "meme_id": "beach-grappler",
+  "style": "missed",
+  "bg_image": "data/screens/art-jason-and-lucia-beach-phone.jpg",
+  "setup": "Me walking right past the guy on Vice City beach who wants to grapple",
+  "punch": "beat him and he pays you $1,000 💸",
+  "caption_line": "Free money was just standing there in the sand the whole time 😭",
+  "commit": "dcb7ca125fb617735772303dbb1f7a3d43bd17dc",
+  "video": "data/posts/2026-12-22/2150-reel.mp4",
+  "story_image": "data/posts/2026-12-22/2150-story.jpg",
+  "reel_media_id": "18001327455113323",
+  "story_media_id": null,
+  "notes": "Clip queue empty, no next-post.json. 4 unused memes left. vidIQ lookup skipped: balance 7 credits (needs >10)."
  }
 ]
