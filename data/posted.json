@@ -1816,5 +1816,24 @@
   "reel_media_id": "17882826489566594",
   "story_image": "data/posts/2026-12-22/1150-story.jpg",
   "story_media_id": null
+ },
+ {
+  "date": "2026-12-22",
+  "time": "13:20",
+  "slot": "13:10",
+  "type": "meme",
+  "format": "meme",
+  "meme_id": "fish-focus",
+  "style": "missed",
+  "bg_image": "data/screens/art-cal-hampton.jpg",
+  "setup": "Skipped fishing for 30 hours because fish don't even sell",
+  "punch": "every catch PERMANENTLY boosts Focus 🎣",
+  "caption_line": "All that time I could've been sitting on a boat getting stronger 😭",
+  "commit": "db40d976d7cee83df523b154a218bae3ea3cbf3d",
+  "video": "data/posts/2026-12-22/1310-reel.mp4",
+  "story_image": "data/posts/2026-12-22/1310-story.jpg",
+  "reel_media_id": "18123780979989195",
+  "story_media_id": null,
+  "notes": "No big GTA 6 news in the last 24h (no patch since Dec 8; Online timing only a single-outlet rumor), so meme fallback. Clip queue empty. 3 unused memes left after this."
  }
 ]
