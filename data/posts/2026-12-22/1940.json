@@ -1,0 +1,28 @@
+{
+ "tag": "GTA 6 • Part 15",
+ "music": "tense",
+ "theme": "night",
+ "anim": "stamp",
+ "bg_image": "data/screens/grassrivers-08.jpg",
+ "hook": ["TANK CHEAT", "YOU SKIPPED"],
+ "hook_hl": 0,
+ "strip": "10 Survival dares",
+ "strip_side": "5 = Airboat • 10 = Rhino Tank",
+ "cta": "Part 16: Cheat traps • Follow",
+ "sources": ["TheClick", "NeonLights", "GamerFuzion", "Mein-MMO"],
+ "items": [
+  {"icon": "🐊", "title": "Alligator Kills", "detail": "Kill 3 wild alligators"},
+  {"icon": "🐟", "title": "Big Fish", "detail": "Land one fish of 20 lb or more"},
+  {"icon": "🎯", "title": "Marksman", "detail": "A medal at BOTH ranges in one day"},
+  {"icon": "🎣", "title": "Catch of the Day", "detail": "3 fish with every lure type, one day"},
+  {"icon": "🔭", "title": "Zoologist", "detail": "Study 20 different animal species"},
+  {"icon": "⏱️", "title": "Angler", "detail": "4 fish species in under 6 minutes"},
+  {"icon": "🥇", "title": "Pro Marksman", "detail": "Gold in 3 Master events in a row"},
+  {"icon": "🐗", "title": "Hunting Spree", "detail": "Boar, rattlesnake, panther <15 min"},
+  {"icon": "🩹", "title": "...with zero damage", "detail": "Get hit by enemy or animal = redo"},
+  {"icon": "🏆", "title": "Pro Angler", "detail": "Catch every fish species"},
+  {"icon": "🦁", "title": "Legendary Hunter", "detail": "Kill all the unique animals"},
+  {"icon": "🚤", "title": "5 done = Airboat", "detail": "10 done = Rhino Tank cheat"}
+ ],
+ "bonus": {"text": "Track them: Progress > Challenges. Cheats only work after the main story"}
+}
