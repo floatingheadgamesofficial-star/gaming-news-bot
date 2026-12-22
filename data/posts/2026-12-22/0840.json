@@ -1,0 +1,28 @@
+{
+ "tag": "GTA 6 • Part 14",
+ "music": "tense",
+ "theme": "sunset",
+ "anim": "fill",
+ "bg_image": "data/screens/jason-duval-09.jpg",
+ "bg_focus": 50,
+ "hook": ["12 FREE GUNS", "YOU DROVE PAST"],
+ "hook_hl": 0,
+ "strip": "Hidden unique guns",
+ "strip_side": "Most sit inside gang hideouts",
+ "cta": "Part 15: Sunken loot • Follow",
+ "sources": ["The Game Haus", "games.gg", "allthings.how", "GTABoom"],
+ "items": [
+  {"icon": "🐊", "title": "Swamp Bait Akulus", "detail": "Hunter's cabin in the swamp • Pelican Valley"},
+  {"icon": "🎣", "title": "Kingfishers W-22", "detail": "Fishing Shacks hideout • Wetman Bay"},
+  {"icon": "🚐", "title": "Kingfishers Akulus", "detail": "Sunrise RV Park hideout • Pelican Valley"},
+  {"icon": "🧪", "title": "Zodiac Nipper .38", "detail": "Ocean Beach Lab hideout"},
+  {"icon": "🎳", "title": "Gutterball Moreland", "detail": "Kingpin Bowling • Port Gellhorn"},
+  {"icon": "🏨", "title": "Scrapper VF5C", "detail": "La Cascara Motel • Port Gellhorn"},
+  {"icon": "⚓", "title": "Clunker 556", "detail": "Brooks Boatworks • Port Gellhorn"},
+  {"icon": "💜", "title": "Chromium W-10", "detail": "La Perle Trap House • Vice City"},
+  {"icon": "📦", "title": "Quarter Mile ES9", "detail": "Chatfield Storage • Waxman Island"},
+  {"icon": "🛡️", "title": "The Guardian ES18", "detail": "Saber Shipping Yard • Little Cuba"},
+  {"icon": "🏭", "title": "GRX 556", "detail": "Leonida Carrier Warehouse • Balsero"},
+  {"icon": "🗄️", "title": "Marabunta Hobo", "detail": "Storage facility • Hamlet"}
+ ]
+}
