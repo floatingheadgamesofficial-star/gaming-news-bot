@@ -324,3 +324,13 @@
 - Quality: 21:50 prison-barn frame at 6 s: setup, screenshot, "secret tunnel inside. Unique .50 + a FREE car 🔑", handle and credit, nothing overlaps. Captions on today's 5 judged posts match their checked guides.
 - Change: NONE. The meme change is mid-test and winning so far; H4b checklist hooks were kept this morning; nothing broken.
 - PLAINLY: followers 4, flat today despite the best meme in a week. The 20,000 target by 2026-12-31 is out of reach at this pace.
+
+## 2026-12-22 (10:55, morning review) — no change; missed-first memes verdict: keep (plan day 8)
+- Numbers (Windsor, no cache): 4 followers (+0 since the night review, +1 since 2026-12-12), 84 media; 19,996 to go to 20,000. All 6 slots posted yesterday, no failures. Daily best story (10:20) posted garage-discount as a video story.
+- Yesterday (2026-12-21 SGT), final: **garage-discount meme (15:50, missed) 208 views / 151 reach / 4 likes / 2 comments (1 ours) / 1 share / 26.7% skip** (best post since 2026-12-15); motel-shotgun meme (13:10) 179 / 120; fishing checklist (19:40) 162 / 113 / 1 save / 58% skip; store-vault meme (11:50) 141 / 116; prison-barn meme (21:50) 137 / 113 / 1 save / 40.7% skip; Grove bunker checklist (08:40) 119 / 107 / 0 saves. Day total **~946 views (best day since the plan began; 12-19 ~876, 12-20 ~774)**, 2 saves, 1 share.
+- Overnight: hidden gun spots checklist (secrets Part 14, 08:40, H4b hook "12 FREE GUNS YOU DROVE PAST") 131 views / 109 reach / **3 saves** / 55% skip in ~2 h.
+- Missed-first meme verdict (5 judged: ganado, store-vault, motel-shotgun, garage-discount, prison-barn): avg ~162 views / ~123 reach, 1 share, 1 real comment, vs ~145 / ~111 and 0 shares for the 15 earlier memes. Keep "missed" first. Prison-barn (same topic as the 12-20 checklist) was the weakest of them; one post, not a rule.
+- Comments: the Hinglish comment on garage-discount was answered by the "Comment replies" task in Hinglish (data/replied.json); no other comments.
+- Quality: 08:40 first frame: hook, Part 14, all 12 guns with places, "Part 15: Sunken loot • Follow", sources, nothing overlaps. Captions on yesterday's posts match their checked guides.
+- Change: NONE. The meme change is working and only 2 days old; H4b checklist hooks keep earning saves (3 in 2 h this morning); slot gaps (13:10/15:50 memes ~120-150 reach vs 11:50 ~105-116) are not yet 3 clean days. Meme pool: 3 missed memes left (rain-hunt, fish-focus, bike-nos); posting runs top up in missed style under rule M.
+- PLAINLY: followers 4, flat for 2 days even after the best meme and best day of views. Every Reel still lands in the ~105-150-reach test pool; the 20,000 target by 2026-12-31 is out of reach at this pace.
