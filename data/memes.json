@@ -338,6 +338,26 @@
       "fact": "Thompson Court is a free 2-car garage from the Chapter 4 mission Company Cars (checked for our 2026-12-19 secrets Part 11 garages post: KeenGamer, PowerPyx, AlcastHQ, Red Bull, GTABase, Beebom)",
       "used": null,
       "style": "missed"
+    },
+    {
+      "id": "airboat-cheat",
+      "setup": "Me stealing a random airboat every single time I need one in the Grassrivers",
+      "punch": "5 Survival challenges unlock an Airboat cheat 🐊",
+      "img": "data/screens/grassrivers-03.jpg",
+      "focus": "50% 50%",
+      "fact": "Completing 5 Survival challenges (Progress > Challenges) unlocks the Airboat cheat; cheats work after the main story (checked for our 2026-12-22 hidden_mechanics Part 15 post: theclick.gg, neonlightsmedia, gamerfuzion, mein-mmo, alcasthq)",
+      "used": null,
+      "style": "missed"
+    },
+    {
+      "id": "kenton-dive",
+      "setup": "Me driving through Key Lento like it's just another island",
+      "punch": "Kenton's Island Dreams unlocks scuba + treasure wrecks 🤿",
+      "img": "data/screens/leonida-keys-04.jpg",
+      "focus": "50% 50%",
+      "fact": "Island Dreams with Kenton in Key Lento unlocks scuba diving and his sunken wrecks to search (checked for our 2026-12-23 secrets Part 15 post: finalboss.io, player.one, gfinityesports, allthings.how, gtabase)",
+      "used": null,
+      "style": "missed"
     }
   ]
 }
