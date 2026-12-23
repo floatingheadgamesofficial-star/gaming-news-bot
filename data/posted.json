@@ -1907,5 +1907,37 @@
   "reel_media_id": "18001327455113323",
   "story_media_id": null,
   "notes": "Clip queue empty, no next-post.json. 4 unused memes left. vidIQ lookup skipped: balance 7 credits (needs >10)."
+ },
+ {
+  "date": "2026-12-23",
+  "time": "08:45",
+  "slot": "08:40",
+  "type": "guide",
+  "format": "checklist",
+  "series": "secrets",
+  "part": 15,
+  "theme": "violet",
+  "anim": "scan",
+  "bg_image": "data/screens/leonida-keys-07.jpg",
+  "headline": "6 LOOT WRECKS / YOU SAILED PAST",
+  "topic": "Sunken loot (delivers promised next_topic): Island Dreams scuba unlock with Kenton (Key Lento), metal detector, Kenton wrecks Nuestra Señora del Ocio / de la Noche / de la Ética Laxa / Lujuriosa, Urca de Cinco Torres, Urca de Santa Sierra, turn in finds at Kenton's shop, BURG facility hatches under yellow platforms, 33 Underwater Discoveries for 100%. Skipped single-source details (speargun, meteorite sales, set payouts, controls) and disputed set counts (5 vs 7 sets).",
+  "sources": [
+   "https://finalboss.io/gta-6-kenton-underwater-discoveries",
+   "https://www.player.one/gta-6-underwater-treasure-guide-reveals-how-find-hidden-wrecks-complete-all-33-discoveries-164733",
+   "https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide",
+   "https://allthings.how/gta-6-underwater-discoveries-locations/",
+   "https://www.gtabase.com/side-missions/gta-6/scuba-diving"
+  ],
+  "evidence": [
+   "Windsor last 3 days: secrets Part 14 hidden guns 132 views / 3 saves (most saves of the period), hidden_mechanics Part 15 survival dares 161 / 1 save, Part 14 fishing 162 / 1 save, secrets Part 13 Grove bunker 119 / 0; best meme garage-discount 211 views / 1 share",
+   "Previous guide was hidden_mechanics Part 15, so secrets; Part 15 'Sunken loot' was promised on Part 14 (next_topic)",
+   "data/trends.md: 'Every secret cash and weapon location' 554K TikTok (132x); secret locations 164-171K IG. Next part 'Secret caves': web search shows Selkie Hole / cave-diving guides (gfinity, allthings.how). No vidIQ calls this run."
+  ],
+  "caption_first_line": "You sailed past 6 sunken loot wrecks in GTA 6 🤿 Kenton's treasure dives off Key Lento (Part 15)",
+  "next_part_label": "Secret caves",
+  "commit": "c671a9f00adfdfc1862d2bff5820a673ac160d5b",
+  "reel_media_id": "18001865511058298",
+  "story_image": "data/posts/2026-12-23/0840-story.jpg",
+  "story_media_id": null
  }
 ]
