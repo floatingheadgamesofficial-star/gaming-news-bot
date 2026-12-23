@@ -1958,5 +1958,23 @@
   "reel_media_id": "18659072194008248",
   "story_media_id": null,
   "notes": "Clip queue empty, no next-post.json. Added 2 missed-style memes (airboat-cheat, kenton-dive) from checked guide facts; 5 unused left after this."
+ },
+ {
+  "date": "2026-12-23",
+  "time": "13:17",
+  "slot": "13:10",
+  "type": "meme",
+  "format": "meme",
+  "meme_id": "thompson-court",
+  "style": "missed",
+  "bg_image": "data/screens/jason-and-lucia-17.jpg",
+  "setup": "Me spending my cash on a garage in Chapter 4",
+  "punch": "Company Cars hands you Thompson Court FREE 🤦",
+  "caption_line": "The story literally gives you a garage if you just keep playing 😅",
+  "evidence": "No huge GTA 6 news in last 24h (searches 2026-12-23: only an expansion rumor, PlayStation LifeStyle 2026-12-22; not a Rockstar announcement)",
+  "commit": "135aaaa65cd738d6003732826db57d87e2e75b9f",
+  "reel_media_id": "18113513183354463",
+  "story_image": "data/posts/2026-12-23/1310-story.jpg",
+  "story_media_id": null
  }
 ]
