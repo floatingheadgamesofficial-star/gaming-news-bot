@@ -358,6 +358,36 @@
       "fact": "Island Dreams with Kenton in Key Lento unlocks scuba diving and his sunken wrecks to search (checked for our 2026-12-23 secrets Part 15 post: finalboss.io, player.one, gfinityesports, allthings.how, gtabase)",
       "used": null,
       "style": "missed"
+    },
+    {
+      "id": "hideout-guns",
+      "setup": "Me paying full price for every gun at the store",
+      "punch": "12 unique guns were just sitting in gang hideouts 🔫",
+      "img": "data/screens/vice-city-14.jpg",
+      "focus": "50% 50%",
+      "fact": "12 unique guns hidden around Leonida, most inside gang hideouts (Swamp Bait Akulus at the hunter's cabin, Chromium W-10 at La Perle Trap House...) (checked on 2+ sources for our 2026-12-22 08:40 hidden guns Part 14 post: The Game Haus, games.gg, allthings.how, GTABoom)",
+      "used": null,
+      "style": "missed"
+    },
+    {
+      "id": "tank-cheat",
+      "setup": "Me after the credits, still outrunning the cops in a sports car",
+      "punch": "10 Survival challenges = a Rhino Tank cheat 🪖",
+      "img": "data/screens/jason-and-lucia-19.jpg",
+      "focus": "50% 50%",
+      "fact": "Completing 10 Survival challenges (Progress > Challenges) unlocks the Rhino Tank cheat; cheats work after the main story (checked on 2+ sources for our 2026-12-22 19:40 Survival challenges Part 15 post: TheClick, NeonLights, GamerFuzion, Mein-MMO)",
+      "used": null,
+      "style": "missed"
+    },
+    {
+      "id": "hunting-spree",
+      "setup": "Me 14 minutes into the Hunting Spree challenge with zero damage",
+      "punch": "one boar touches me. Start over 💀",
+      "img": "data/screens/mount-kalaga-national-park-03.jpg",
+      "focus": "50% 50%",
+      "fact": "Hunting Spree Survival challenge: boar, rattlesnake and panther in under 15 minutes, with zero damage; getting hit by an enemy or animal means redoing it (checked on 2+ sources for our 2026-12-22 19:40 Survival challenges Part 15 post: TheClick, NeonLights, GamerFuzion, Mein-MMO)",
+      "used": null,
+      "style": "habit"
     }
   ]
 }
