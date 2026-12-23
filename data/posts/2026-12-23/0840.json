@@ -1,0 +1,27 @@
+{
+ "tag": "GTA 6 • Part 15",
+ "music": "tense",
+ "theme": "violet",
+ "anim": "scan",
+ "bg_image": "data/screens/leonida-keys-07.jpg",
+ "bg_focus": 50,
+ "hook": ["6 LOOT WRECKS", "YOU SAILED PAST"],
+ "hook_hl": 0,
+ "strip": "Sunken loot spots",
+ "strip_side": "Dives stay open after the story",
+ "cta": "Part 16: Secret caves • Follow",
+ "sources": ["FinalBoss", "Player.One", "Gfinity", "allthings.how"],
+ "items": [
+  {"icon": "🤿", "title": "Island Dreams", "detail": "Ch. 1 with Kenton, Key Lento = scuba gear"},
+  {"icon": "📡", "title": "Metal detector", "detail": "Sweep the seabed around each wreck"},
+  {"icon": "⚓", "title": "N. Señora del Ocio", "detail": "First wreck, dived in Island Dreams"},
+  {"icon": "🌙", "title": "N. Señora de la Noche", "detail": "South of Key Lento"},
+  {"icon": "🧭", "title": "N. Señora Ética Laxa", "detail": "Southern waters past Key Lento"},
+  {"icon": "🏰", "title": "Urca de Cinco Torres", "detail": "Off the Key Lento coast"},
+  {"icon": "💎", "title": "N. Señora Lujuriosa", "detail": "Right by Urca de Cinco Torres"},
+  {"icon": "🔔", "title": "Urca de Santa Sierra", "detail": "Open water east of Key Lento"},
+  {"icon": "💰", "title": "Sell to Kenton", "detail": "Bring finds to his Key Lento shop"},
+  {"icon": "🚪", "title": "BURG facilities", "detail": "Hatch under the yellow platforms"},
+  {"icon": "📋", "title": "33 discoveries", "detail": "Needed for 100% • Progress > Collections"}
+ ]
+}
