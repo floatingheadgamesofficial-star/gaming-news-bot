@@ -1939,5 +1939,24 @@
   "reel_media_id": "18001865511058298",
   "story_image": "data/posts/2026-12-23/0840-story.jpg",
   "story_media_id": null
+ },
+ {
+  "date": "2026-12-23",
+  "time": "11:53",
+  "slot": "11:50",
+  "type": "meme",
+  "format": "meme",
+  "meme_id": "sal-chino",
+  "style": "missed",
+  "bg_image": "data/screens/art-port-gellhorn-postcard-phone.jpg",
+  "setup": "Me speeding past the shooting victim in Port Gellhorn",
+  "punch": "help Sal and he gives you his Chino 🚗",
+  "caption_line": "Stopping to help a stranger actually pays off in Leonida 🙏",
+  "commit": "edc1a7b5d47185505ab8cee2caaa6e0564c43a38",
+  "video": "data/posts/2026-12-23/1150-reel.mp4",
+  "story_image": "data/posts/2026-12-23/1150-story.jpg",
+  "reel_media_id": "18659072194008248",
+  "story_media_id": null,
+  "notes": "Clip queue empty, no next-post.json. Added 2 missed-style memes (airboat-cheat, kenton-dive) from checked guide facts; 5 unused left after this."
  }
 ]
