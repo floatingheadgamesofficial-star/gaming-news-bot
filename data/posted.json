@@ -1993,5 +1993,38 @@
   "reel_media_id": "17921798292263360",
   "story_image": "data/posts/2026-12-23/1550-story.jpg",
   "story_media_id": null
+ },
+ {
+  "date": "2026-12-23",
+  "time": "19:46",
+  "slot": "19:40",
+  "type": "guide",
+  "format": "checklist",
+  "series": "hidden_mechanics",
+  "part": 16,
+  "theme": "crimson",
+  "anim": "tick",
+  "bg_image": "data/screens/vice-city-11.jpg",
+  "headline": "PLATINUM / YOU SKIPPED",
+  "topic": "Trophy traps (swapped: promised 'Cheat traps' is about cheats, which the page rules forbid; closest verifiable topic): Ch.1 balcony meditation after Down to Earth gone later, 18 meditations, The Shootist 42 golds, Top Fun 14 drone spots, Cunning Stunts 250/397, Earn Cash Not Kudos 20 races, You WAiNKer! 100, Whip It Good 100, Strangers & Freaks 8, Maximum Withdrawal 5 vaults after Ch.4 side mission, Dime on the Dollar $250K laundered, Don't Touch My Deck 3 sets; no mission replay, free roam after story. Skipped single-source/disputed details (whether the balcony meditation is required, chapter gates, Pest Control gang count).",
+  "sources": [
+   "https://powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap",
+   "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/",
+   "https://www.neonlightsmedia.com/blog/gta-6-trophy-list",
+   "https://www.pushsquare.com/guides/gta-6-trophy-guide-and-roadmap",
+   "https://stack-archive.com/blog/gta-6-trophy-guide-55-missable-meditation-grinds-2026/"
+  ],
+  "evidence": [
+   "Windsor last 7d: 'reward you skipped' checklists still lead on saves (hidden guns 3, hunting 4, Target Decks 2); hidden_mechanics Part 15 161 views / 1 save; secrets Part 15 sunken loot 132 views / 0 saves",
+   "Series rule: previous guide was secrets Part 15, so hidden_mechanics; promised 'Cheat traps' swapped (cheats against page rules)",
+   "data/trends.md: numbered 'Unexplained Mechanics Pt. N' series 1.9-2M IG views (vidIQ 2026-12-13/14). Next part 'Laundering cash': web search shows GTA 6 laundering guides (games.gg, xboxplay, patchcrazy) and the Dime on the Dollar $250K trophy. No vidIQ calls this run."
+  ],
+  "caption_first_line": "You skipped the GTA 6 Platinum 🏆 12 trophy traps the game never explains (Part 16)",
+  "next_part_label": "Laundering cash",
+  "commit": "4720e335753c2cfe9eafe8c685d5ab5d1fd6d264",
+  "video": "data/posts/2026-12-23/1940-reel.mp4",
+  "reel_media_id": "17949375210379556",
+  "story_image": "data/posts/2026-12-23/1940-story.jpg",
+  "story_media_id": null
  }
 ]
