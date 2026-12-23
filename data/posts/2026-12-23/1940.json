@@ -1,0 +1,28 @@
+{
+ "tag": "GTA 6 • Part 16",
+ "music": "tense",
+ "theme": "crimson",
+ "anim": "tick",
+ "bg_image": "data/screens/vice-city-11.jpg",
+ "hook": ["PLATINUM", "YOU SKIPPED"],
+ "hook_hl": 0,
+ "strip": "12 trophy traps",
+ "strip_side": "Out of 55 trophies",
+ "cta": "Part 17: Laundering cash • Follow",
+ "sources": ["PowerPyx", "KeenGamer", "Neonlights", "Push Square"],
+ "items": [
+  {"icon": "🧘", "title": "Balcony meditation", "detail": "Ch.1 after Down to Earth, gone later"},
+  {"icon": "🌅", "title": "Meditate 18 spots", "detail": "Positive Mental Attitude trophy"},
+  {"icon": "🎯", "title": "The Shootist", "detail": "Gold in all 42 Shooting Range events"},
+  {"icon": "🚁", "title": "Top Fun", "detail": "Win the drone race at all 14 spots"},
+  {"icon": "🏍️", "title": "Cunning Stunts", "detail": "250 of 397 stunts (Silver)"},
+  {"icon": "🏁", "title": "Earn Cash, Not Kudos", "detail": "Finish 20 different races"},
+  {"icon": "📱", "title": "You WAiNKer!", "detail": "100 WAiNK locations"},
+  {"icon": "🚗", "title": "Whip It Good", "detail": "100 different vehicles"},
+  {"icon": "🤝", "title": "Strangers & Freaks", "detail": "Finish 8 stranger strands (Silver)"},
+  {"icon": "🏦", "title": "Maximum Withdrawal", "detail": "5 bank vaults, after a Ch.4 side mission"},
+  {"icon": "💸", "title": "Dime on the Dollar", "detail": "Launder $250,000 in dirty cash"},
+  {"icon": "🃏", "title": "Don't Touch My Deck", "detail": "Complete 3 card sets"}
+ ],
+ "bonus": {"text": "No mission replay after the story, but free roam stays open for the rest"}
+}
