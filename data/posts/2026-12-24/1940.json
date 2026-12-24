@@ -1,0 +1,25 @@
+{
+ "tag": "GTA 6 • Part 17",
+ "music": "tense",
+ "theme": "mint",
+ "anim": "zoom",
+ "bg_image": "data/screens/jason-and-lucia-02.jpg",
+ "hook": ["$205K VAULTS", "YOU SKIPPED"],
+ "hook_hl": 0,
+ "strip": "10 dirty cash rules",
+ "strip_side": "Marked bills explained",
+ "cta": "Part 18: Fence secrets • Follow",
+ "sources": ["games.gg", "XboxPlay", "Red Bull"],
+ "items": [
+  {"icon": "🧰", "title": "Do Credit Check first", "detail": "Ch.3: Karim gives the Dye Pack Jammer"},
+  {"icon": "🎨", "title": "No jammer = no cash", "detail": "Dye packs burst and ruin the bills"},
+  {"icon": "👜", "title": "You can't spend it", "detail": "Marked bills wait in the bag for a fence"},
+  {"icon": "🏢", "title": "No front business", "detail": "Nothing to buy or run to launder"},
+  {"icon": "🤝", "title": "Sell to Yasmani", "detail": "Vice City fence, best price for bills"},
+  {"icon": "🚐", "title": "Rob in a van", "detail": "Carries more loot than a car or bike"},
+  {"icon": "🏧", "title": "Bank it at an ATM", "detail": "BuckMe can't take paper cash"},
+  {"icon": "💀", "title": "Die = cash gone", "detail": "Busted or killed: wallet cash is lost"},
+  {"icon": "🏦", "title": "Vaults up to $205K", "detail": "Ch.4 side mission, 4 stars on entry"},
+  {"icon": "🏆", "title": "Dime on the Dollar", "detail": "Trophy: fence $250,000 in marked bills"}
+ ]
+}
