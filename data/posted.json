@@ -2163,5 +2163,23 @@
   "reel_media_id": "18106035515400629",
   "story_image": "data/posts/2026-12-24/1940-story.jpg",
   "story_media_id": null
+ },
+ {
+  "date": "2026-12-24",
+  "time": "21:53",
+  "slot": "21:50",
+  "type": "meme",
+  "format": "meme",
+  "meme_id": "balcony-meditation",
+  "style": "missed",
+  "bg_image": "data/screens/vice-city-02.jpg",
+  "setup": "Me saving the Chapter 1 balcony meditation for \"later\"",
+  "punch": "later never came. It's missable 💀",
+  "caption_line": "Thought I'd come back for the chill moment. Leonida had other plans 🌅",
+  "commit": "b1230c8563c0334939c3035c386dd7fda15d3d74",
+  "video": "data/posts/2026-12-24/2150-reel.mp4",
+  "reel_media_id": "18200835874393355",
+  "story_image": "data/posts/2026-12-24/2150-story.jpg",
+  "story_media_id": null
  }
 ]
