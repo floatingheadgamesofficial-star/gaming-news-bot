@@ -388,6 +388,56 @@
    "fact": "Hunting Spree Survival challenge: boar, rattlesnake and panther in under 15 minutes, with zero damage; getting hit by an enemy or animal means redoing it (checked on 2+ sources for our 2026-12-22 19:40 Survival challenges Part 15 post: TheClick, NeonLights, GamerFuzion, Mein-MMO)",
    "used": null,
    "style": "habit"
+  },
+  {
+   "id": "candy-cane-lure",
+   "setup": "Me paying for every lure at Chuck's Tackle & Shot",
+   "punch": "a FREE Candy Cane lure was SW of Ambrosia 🍭",
+   "img": "data/screens/jason-duval-03.jpg",
+   "focus": "50% 50%",
+   "fact": "Free Candy Cane lure southwest of Ambrosia; lures from Chuck's Tackle & Shot (checked on 2+ sources for our 2026-12-21 19:40 fishing rewards post: Red Bull, EGW, Timesaver, KeenGamer)",
+   "used": null,
+   "style": "missed"
+  },
+  {
+   "id": "balcony-meditation",
+   "setup": "Me saving the Chapter 1 balcony meditation for \"later\"",
+   "punch": "later never came. It's missable 💀",
+   "img": "data/screens/vice-city-02.jpg",
+   "focus": "50% 50%",
+   "fact": "The Chapter 1 balcony meditation (after Down to Earth) is gone later (checked on 2+ sources for our 2026-12-23 19:40 trophy traps post: PowerPyx, KeenGamer, NeonLights, PushSquare)",
+   "used": null,
+   "style": "missed"
+  },
+  {
+   "id": "night-raccoon",
+   "setup": "Me searching for raccoons all afternoon for Bret's Target Deck",
+   "punch": "they only come out at night 🦝",
+   "img": "data/screens/grassrivers-08.jpg",
+   "focus": "50% 50%",
+   "fact": "Bret's Target Decks: raccoon and opossum are night-only (checked on 2+ sources for our 2026-12-20 19:40 Target Decks post: PowerPyx, KeenGamer, NeonLights, FinalBoss)",
+   "used": null,
+   "style": "missed"
+  },
+  {
+   "id": "discoveries-100",
+   "setup": "Me at 99% wondering what I still haven't done",
+   "punch": "33 Underwater Discoveries. Never got wet 🌊",
+   "img": "data/screens/leonida-keys-05.jpg",
+   "focus": "50% 50%",
+   "fact": "33 Underwater Discoveries are needed for 100% (checked on 2+ sources for our 2026-12-23 08:40 sunken loot post: FinalBoss, Player.one, Gfinity, AllThings.how)",
+   "used": null,
+   "style": "habit"
+  },
+  {
+   "id": "hurricane-stay",
+   "setup": "Me choosing Leave when the hurricane hits Freddie's bunker",
+   "punch": "Stay = $5,000 + Freddie's SUV 🌀",
+   "img": "data/screens/lucia-caminos-11.jpg",
+   "focus": "50% 50%",
+   "fact": "Freddie's grove bunker: hurricane Stay/Leave choice, Stay gives $5,000 + Freddie's SUV (checked on 2+ sources for our 2026-12-21 08:40 grove bunker post: FinalBoss, games.gg, U7BUY)",
+   "used": null,
+   "style": "missed"
   }
  ]
 }
