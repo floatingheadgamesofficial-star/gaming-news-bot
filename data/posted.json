@@ -2132,5 +2132,36 @@
   "reel_media_id": "17974845020963675",
   "story_image": "data/posts/2026-12-24/1550-story.jpg",
   "story_media_id": null
+ },
+ {
+  "date": "2026-12-24",
+  "time": "19:45",
+  "slot": "19:40",
+  "type": "guide",
+  "format": "checklist",
+  "series": "hidden_mechanics",
+  "part": 17,
+  "theme": "mint",
+  "anim": "zoom",
+  "bg_image": "data/screens/jason-and-lucia-02.jpg",
+  "headline": "$205K VAULTS / YOU SKIPPED",
+  "topic": "Laundering cash: Credit Check Dye Pack Jammer, dye packs ruin bills, marked bills need a fence, no front business, Yasmani best price, van carries more, ATM deposit (no BuckMe), death/bust loses wallet cash, vaults up to $205K (Ch.4, 4 stars), Dime on the Dollar $250K trophy",
+  "next_topic": "Fence secrets",
+  "sources": [
+   "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-money-laundering-explained/",
+   "https://xboxplay.games/gta-6/gta-6-money-laundering-guide-how-to-clean-cash-fast-77510",
+   "https://www.redbull.com/au-en/gta-6-make-money-fast-single-player-guide"
+  ],
+  "evidence": [
+   "Promised on hidden_mechanics Part 16 end card (series next_topic 'Laundering cash')",
+   "Windsor last 7 days: checklists with reward-you-skipped hooks keep getting saves (H4b)",
+   "trends.md: heist/robbery tricks and 'I robbed $1,000,000 undetected' 404K TikTok (287x); robbery vehicles 526K TikTok (202x)",
+   "FORMULAS.md #1 grid: number in hook, exact action + payoff"
+  ],
+  "commit": "d6bcbd844451ad425f97c696dfd17e02dacc369e",
+  "video": "data/posts/2026-12-24/1940-reel.mp4",
+  "reel_media_id": "18106035515400629",
+  "story_image": "data/posts/2026-12-24/1940-story.jpg",
+  "story_media_id": null
  }
 ]
