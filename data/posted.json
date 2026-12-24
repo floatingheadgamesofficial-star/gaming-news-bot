@@ -2077,5 +2077,23 @@
   "story_image": "data/posts/2026-12-24/0840-story.jpg",
   "story_media_id": null,
   "next_part_label": "Rare card spots"
+ },
+ {
+  "date": "2026-12-24",
+  "time": "11:53",
+  "slot": "11:50",
+  "type": "meme",
+  "format": "meme",
+  "meme_id": "hideout-guns",
+  "style": "missed",
+  "bg_image": "data/screens/vice-city-14.jpg",
+  "setup": "Me paying full price for every gun at the store",
+  "punch": "12 unique guns were just sitting in gang hideouts 🔫",
+  "caption_line": "Ammu-Nation really took my money for nothing 😭",
+  "commit": "ea4edf4d064cbb03233faa6d714a3c0a9a33dd9a",
+  "video": "data/posts/2026-12-24/1150-reel.mp4",
+  "reel_media_id": "18591753826073306",
+  "story_image": "data/posts/2026-12-24/1150-story.jpg",
+  "story_media_id": null
  }
 ]
