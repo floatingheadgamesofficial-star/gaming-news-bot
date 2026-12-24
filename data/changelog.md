@@ -364,3 +364,14 @@
 - Quality: 19:40 first frame: hook, Part 16, 12 rows matching "12 TROPHY TRAPS", bonus, "Part 17: Laundering cash • Follow", sources, nothing overlaps. 21:50 meme frame at 6 s: setup, underwater Keys art, "Kenton's Island Dreams unlocks scuba + treasure wrecks", handle and credit, nothing overlaps. Meme pool: 6 unused (kenton-dive now used).
 - Change: NONE. The morning review just changed checklist hooks (H4e, 1 post so far); no meme or slot difference is clear enough to act on; nothing broken.
 - PLAINLY: followers 4, flat for 3 days; every Reel lands in the same ~105-150-reach pool with 1 share in the last 18 posts. The 20,000 target by 2026-12-31 is out of reach at this pace.
+
+## 2026-12-24 (10:55, morning review) — no change (plan day 10)
+- Numbers (Windsor, no cache): 4 followers (+0 since the night review, +0 for 4 days), 96 media; 19,996 to go to 20,000. All 6 slots posted yesterday, no failures; Daily best story (10:20) picked the 19:40 checklist.
+- Yesterday (2026-12-23 SGT), final: hidden_mechanics Part 16 checklist (19:40, 12 trophy traps) **156 views / 115 reach / 2 likes / 1 save** / 54% skip (best); airboat-cheat meme (15:50) 152 / 113 / 35% skip; thompson-court meme (13:10) 140 / 113 / 29% skip; secrets Part 15 checklist (08:40) 132 / 111 / 0 saves; kenton-dive meme (21:50) 129 / 104 / 46% skip; sal-chino meme (11:50) 126 / 110 / 56% skip. Day total ~835 views (12-22 ~876, 12-21 ~958), 1 save, **0 shares, 0 comments**.
+- Overnight: secret caves checklist (secrets Part 16, 08:40, "FREE CAVE LOOT YOU DROVE PAST", no number in hook, 11 rows) **158 views / 110 reach / 3 saves** / 58.6% skip in ~2 h: best 08:40 start yet (previous 08:40s 119-134 final).
+- H4e (checklist hook number = rows), 2 posts: 156 / 1 save and 158 / 3 saves (early), vs 132-161 and 0-1 saves for the two that broke it. Positive, still thin; judge on 2026-12-25 as planned.
+- Memes vs checklists (12-21 to 12-23 final): memes ~146 views / ~114 reach, 1 share in 12; checklists ~144 / ~112 with all 7 saves. Slots unchanged in ranking (13:10 and 15:50 memes highest, 11:50 and 21:50 lowest), all inside one ~105-155-reach pool.
+- Comments: none new; replied.json still holds only the 12-21 Hinglish reply.
+- Quality: 08:40 first frame: hook, Part 16, 11 numbered rows with icons and checkboxes, "Both open in free roam", "Part 17: Rare card spots • Follow", sources; readable, nothing overlaps.
+- Change: NONE. H4e is mid-test with 2 posts and looks good; no meme, slot or series difference is clear enough to act on; nothing broken.
+- PLAINLY: followers 4, flat for 4 days; every Reel lands in the same ~105-155-reach test pool with 1 share in the last 19 posts. The 20,000 target by 2026-12-31 is out of reach at this pace.
