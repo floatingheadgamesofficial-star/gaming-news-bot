@@ -57,7 +57,7 @@
  },
  "secrets": {
   "name": "Secrets and easter eggs",
-  "next_part": 16,
+  "next_part": 17,
   "covered": [
    "Part 1: 8 free hidden cars: Purple Drank Emerus (Waxman Island container), Royal Ruby Emerus (Vespucci Mansion), '97 Penumbra FF (Vespucci Island garage), Devil's Rope Gauntlet (Hog Stars Garage, Ambrosia), Enforcer Coquette (Capri Police Station), Tsunami Zorrusso (Peacock Estates), Drift car (Gellhorn Raceway back garage), '96 Infernus (Crosstown Police garage L7) (2026-12-11)",
    "Part 2: 6 secret side quests: UFO car (Alien Dreams), No Flushers / The Final Flush, Kirk's Skunk Ape, Starlet Motel missing posters, Dodos Rising, Race Against Yago (2026-12-12)",
@@ -73,9 +73,10 @@
    "Part 12: secret prison tunnel: barn N of Leonida State Prison (Emerald River), solo/Split Up, side door, blueprint, tunnel, unique .50 pistol, card code 120113, shoot planks, Anthony's Auto Repair W of Ambrosia, Classique Emancipator Stallion (2026-12-20)",
    "Part 13: Grove bunker: Ripe Pick'ns Grove (N. Leonard County), north tower, mines/fences, drones, intercom Freddie, bulldozer container tunnel, 2nd visit, hurricane Stay/Leave, $5,000 + Freddie's SUV, partner drop (2026-12-21)",
    "Part 14: hidden gun spots: Swamp Bait Akulus, Kingfishers W-22, Kingfishers Akulus, Zodiac Nipper .38, Gutterball Moreland 850, Scrapper VF5C, Clunker 556, Chromium W-10, Quarter Mile ES9, The Guardian ES18, GRX 556, Marabunta Grande Hobo (2026-12-22)",
-   "Part 15: sunken loot: Island Dreams scuba (Kenton, Key Lento), metal detector, N.S. del Ocio, de la Noche, Ética Laxa, Lujuriosa, Urca de Cinco Torres, Urca de Santa Sierra, sell to Kenton, BURG hatches, 33 Underwater Discoveries (2026-12-23)"
+   "Part 15: sunken loot: Island Dreams scuba (Kenton, Key Lento), metal detector, N.S. del Ocio, de la Noche, Ética Laxa, Lujuriosa, Urca de Cinco Torres, Urca de Santa Sierra, sell to Kenton, BURG hatches, 33 Underwater Discoveries (2026-12-23)",
+   "Part 16: secret caves: Selkie Hole (W Emerald Springs, Kelly County) free scuba + flashlight, Ch.1, WAiNK, rope arrows = exit, Explorer's Knife left tunnel, meteorites pawn shop, refill air; Manifest Canyon Stranger Things cave (crack by railway tunnel, Chrissie NINE1NINE card, bike/tally/rift) (2026-12-24)"
   ],
-  "next_topic": "Secret caves"
+  "next_topic": "Rare card spots"
  },
  "unlocks": {
   "name": "Permanent unlocks worth doing",

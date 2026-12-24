@@ -2042,5 +2042,40 @@
   "reel_media_id": "17940860907224362",
   "story_image": "data/posts/2026-12-23/2150-story.jpg",
   "story_media_id": null
+ },
+ {
+  "date": "2026-12-24",
+  "time": "08:58",
+  "slot": "08:40",
+  "type": "guide",
+  "format": "checklist",
+  "series": "secrets",
+  "part": 16,
+  "theme": "ocean",
+  "anim": "fill",
+  "bg_image": "data/screens/mount-kalaga-national-park-04.jpg",
+  "headline": "FREE CAVE LOOT / YOU DROVE PAST",
+  "topic": "Secret caves (delivers promised next_topic): Selkie Hole (W Emerald Springs, Kelly County) free scuba gear + flashlight at shack, from Chapter 1, WAiNK scan, rope arrows point to exit, Explorer's Knife left tunnel past warning sign, meteorites sell at pawn shops, refill air at dive area; Manifest Canyon Stranger Things cave: crack in red rock by railway tunnel, purple Chrissie NINE1NINE Dancers card, bike/tally marks/glowing rift. Skipped single-source details (meteorite count, $1,800 shrooms, 42 tally marks, chain, Lucia bike, Kenton selling).",
+  "sources": [
+   "https://www.gfinityesports.com/article/gta-6-how-to-find-the-secret-underground-cave-system-selkie-hole",
+   "https://xboxplay.games/gta-6/gta-6-selkie-hole-location-map-amp-secret-loot-guide-77681",
+   "https://www.mmoso.com/news/gta-6-selkie-hole-explorers-knife-guide",
+   "https://www.magicgameworld.com/gta-6-explorers-knife-guide-follow-the-selkie-hole-cave-route/",
+   "https://www.ofzenandcomputing.com/how-to-get-the-explorers-knife-in-gta-6-location-guide/",
+   "https://www.gfinityesports.com/article/gta-6-how-to-find-the-stranger-things-cave",
+   "https://www.gamepro.de/artikel/stranger-things-fans-sollten-diese-hoehle-in-gta-6-besuchen,3465374.html",
+   "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-stranger-things-cave-location-manifest-canyon/",
+   "https://www.journaldugeek.com/2026/12/14/gta-6-ou-trouver-la-grotte-de-stranger-things/"
+  ],
+  "evidence": [
+   "Windsor last 7 days: hidden_mechanics Part 16 trophy traps 155 views / 1 save, Part 15 dares 161 / 1, secrets Part 15 sunken loot 132 / 0, Part 14 hidden guns 134 / 3 saves, Part 11 garages 148 / 6 saves (reward-you-passed hooks get saves)",
+   "Previous guide was hidden_mechanics Part 16, so secrets; its promised next_topic 'Secret caves' delivered",
+   "data/trends.md: 'Secret location' 171K IG (118x), 'Secret loot spots' 554K TikTok (132x)",
+   "Windsor trial plan active (get_current_user 2026-12-24 08:41)"
+  ],
+  "reel_media_id": "18165397186509256",
+  "story_image": "data/posts/2026-12-24/0840-story.jpg",
+  "story_media_id": null,
+  "next_part_label": "Rare card spots"
  }
 ]
