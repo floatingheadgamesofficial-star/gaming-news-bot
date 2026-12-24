@@ -375,3 +375,12 @@
 - Quality: 08:40 first frame: hook, Part 16, 11 numbered rows with icons and checkboxes, "Both open in free roam", "Part 17: Rare card spots • Follow", sources; readable, nothing overlaps.
 - Change: NONE. H4e is mid-test with 2 posts and looks good; no meme, slot or series difference is clear enough to act on; nothing broken.
 - PLAINLY: followers 4, flat for 4 days; every Reel lands in the same ~105-155-reach test pool with 1 share in the last 19 posts. The 20,000 target by 2026-12-31 is out of reach at this pace.
+
+## 2026-12-24 (21:55, night review) — no change; two memes stuck at 0 (plan day 10)
+- Numbers (Windsor, no cache): 4 followers (+0 since the morning review, +0 for 4 days), 101 media; 19,996 to go to 20,000. All 6 slots posted today, no run failures (21:50 balcony-meditation just posted, 0/0, not judged). Comments: none new; replied.json unchanged.
+- Today: hidden_mechanics Part 17 checklist (19:40, laundering cash) **169 views / 114 reach** / 0 saves / 65% skip in ~2 h (best today, highest 2-hour checklist start); secrets Part 16 checklist (08:40, secret caves) 158 / 110 / 3 saves; hideout-guns meme (11:50) 120 / 104 / 34% skip. 0 shares, 0 comments.
+- STUCK: tank-cheat meme (13:10) and candy-cane-lure meme (15:50) at **0 views / 0 reach after 6-8 h**, while the later 19:40 Reel has full numbers (so not a Windsor delay). The 7th and 8th stuck posts since 12-10, and the first two in a row. Files are normal (7 s, 1080x1920, same encoding as the working 11:50 meme), frames look fine, captions normal. Weapon-image idea from 12-20 ruled out: tank-cheat used jason-and-lucia-19, the same screenshot as nos-horn, which reached normally; candy-cane shows fishing. Cause unknown (Instagram-side distribution or processing).
+- H4e (hook number = rows): 3 posts, judge 2026-12-25 as planned. Memes since 12-22 (judged, not stuck): ~140 views / ~109 reach; checklists ~152 / ~112 and all the saves.
+- Quality: 13:10, 15:50 and 21:50 meme frames at 6 s: setup, Rockstar screenshot, punch, handle and credit, nothing overlaps.
+- Change: NONE. No evidence points to a cause for the stuck posts, and the H4e test is still running. If the 13:10/15:50 Reels are still at 0 in the morning review, treat it as an account-level distribution problem.
+- PLAINLY: followers 4, flat for 4 days; 2 of today's 5 judged Reels got no distribution at all. The 20,000 target by 2026-12-31 is out of reach at this pace.
