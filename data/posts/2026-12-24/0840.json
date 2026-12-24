@@ -1,0 +1,27 @@
+{
+ "tag": "GTA 6 • Part 16",
+ "music": "tense",
+ "theme": "ocean",
+ "anim": "fill",
+ "bg_image": "data/screens/mount-kalaga-national-park-04.jpg",
+ "bg_focus": 50,
+ "hook": ["FREE CAVE LOOT", "YOU DROVE PAST"],
+ "hook_hl": 0,
+ "strip": "Secret caves, step by step",
+ "strip_side": "Both open in free roam",
+ "cta": "Part 17: Rare card spots • Follow",
+ "sources": ["Gfinity", "xboxplay", "MMOSO", "GamePro", "games.gg"],
+ "items": [
+  {"icon": "🕳️", "title": "Selkie Hole", "detail": "West side of Emerald Springs, Kelly County"},
+  {"icon": "🤿", "title": "Free scuba gear", "detail": "Plus a flashlight at the dive shack"},
+  {"icon": "📅", "title": "Open from Chapter 1", "detail": "Free-roam find, no mission needed"},
+  {"icon": "📱", "title": "WAiNK scan", "detail": "Scan the cave mouth to log it in Collections"},
+  {"icon": "🧭", "title": "Rope arrows = exit", "detail": "Swim against them to go deeper"},
+  {"icon": "🔪", "title": "Explorer's Knife", "detail": "Left tunnel, past the warning sign"},
+  {"icon": "☄️", "title": "Meteorites", "detail": "Sell them at a pawn shop for cash"},
+  {"icon": "💨", "title": "Low on air?", "detail": "Swim back to the dive area to refill"},
+  {"icon": "🏜️", "title": "Manifest Canyon cave", "detail": "Crack in red rock by the railway tunnel"},
+  {"icon": "🃏", "title": "Chrissie card", "detail": "Purple NINE1NINE Dancers card inside"},
+  {"icon": "🚲", "title": "Stranger Things nod", "detail": "Bike, chalk tally marks, glowing rift"}
+ ]
+}
