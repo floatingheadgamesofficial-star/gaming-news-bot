@@ -2114,5 +2114,23 @@
   "reel_media_id": "17983133025170816",
   "story_image": "data/posts/2026-12-24/1310-story.jpg",
   "story_media_id": null
+ },
+ {
+  "date": "2026-12-24",
+  "time": "15:55",
+  "slot": "15:50",
+  "type": "meme",
+  "format": "meme",
+  "meme_id": "candy-cane-lure",
+  "style": "missed",
+  "bg_image": "data/screens/jason-duval-03.jpg",
+  "setup": "Me paying for every lure at Chuck's Tackle & Shot",
+  "punch": "a FREE Candy Cane lure was SW of Ambrosia 🍭",
+  "caption_line": "Early Christmas present from Rockstar and I walked right past it 🎄",
+  "commit": "5f7c01e99ac1f320a7f73daf3f161a849247dfd4",
+  "video": "data/posts/2026-12-24/1550-reel.mp4",
+  "reel_media_id": "17974845020963675",
+  "story_image": "data/posts/2026-12-24/1550-story.jpg",
+  "story_media_id": null
  }
 ]
