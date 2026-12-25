@@ -438,6 +438,46 @@
    "fact": "Freddie's grove bunker: hurricane Stay/Leave choice, Stay gives $5,000 + Freddie's SUV (checked on 2+ sources for our 2026-12-21 08:40 grove bunker post: FinalBoss, games.gg, U7BUY)",
    "used": "2026-12-25",
    "style": "missed"
+  },
+  {
+   "id": "selkie-scuba",
+   "setup": "Me diving into the Selkie Hole cave with no gear and no flashlight",
+   "punch": "free scuba gear + flashlight at the shack 🤿",
+   "img": "data/screens/leonida-keys-07.jpg",
+   "focus": "50% 50%",
+   "fact": "Selkie Hole (W Emerald Springs): free scuba gear and a flashlight at the shack, from Chapter 1 (checked on 2+ sources for our 2026-12-24 08:40 secret caves post: Gfinity, XboxPlay, MMOSO, MagicGameWorld)",
+   "used": null,
+   "style": "missed"
+  },
+  {
+   "id": "dye-pack",
+   "setup": "Me escaping with a whole bag of stolen cash",
+   "punch": "dye packs ruined it. Should've had the Jammer 💸",
+   "img": "data/screens/lucia-caminos-08.jpg",
+   "focus": "50% 50%",
+   "fact": "Dye packs ruin stolen bills; the Credit Check Dye Pack Jammer prevents it (checked on 2+ sources for our 2026-12-24 19:40 laundering post: games.gg, XboxPlay)",
+   "used": null,
+   "style": "missed"
+  },
+  {
+   "id": "wallet-cash",
+   "setup": "Me driving around with my whole heist cut still in my pocket",
+   "punch": "one bust and the wallet cash is gone 🚔",
+   "img": "data/screens/jason-duval-07.jpg",
+   "focus": "50% 50%",
+   "fact": "Dying or getting busted loses the cash in your wallet; deposit at an ATM (checked on 2+ sources for our 2026-12-24 19:40 laundering post: games.gg, XboxPlay, Red Bull)",
+   "used": null,
+   "style": "habit"
+  },
+  {
+   "id": "card-safe",
+   "setup": "Me skipping every safe because it's 'probably just cash'",
+   "punch": "rare collectible cards hide in safes too 🃏",
+   "img": "data/screens/boobie-ike-01.jpg",
+   "focus": "50% 50%",
+   "fact": "Some collectible cards are found inside safes (checked on 2+ sources for our 2026-12-25 08:40 rare cards post: KeenGamer, FinalBoss, Gfinity)",
+   "used": null,
+   "style": "missed"
   }
  ]
 }
