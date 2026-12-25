@@ -2245,5 +2245,23 @@
   "story_image": "data/posts/2026-12-25/1310-story.jpg",
   "story_media_id": null,
   "note": "no big GTA 6 news in last 24h (only unofficial PC-port takedown reports)"
+ },
+ {
+  "date": "2026-12-25",
+  "time": "15:58",
+  "slot": "15:50",
+  "type": "meme",
+  "format": "meme",
+  "meme_id": "selkie-scuba",
+  "style": "missed",
+  "bg_image": "data/screens/leonida-keys-07.jpg",
+  "setup": "Me diving into the Selkie Hole cave with no gear and no flashlight",
+  "punch": "free scuba gear + flashlight at the shack 🤿",
+  "caption_line": "Should've looked around before jumping in 😅",
+  "commit": "23c2658e6fdfa802c0fdea69b7bdac6ccd9bffd3",
+  "video": "data/posts/2026-12-25/1550-reel.mp4",
+  "reel_media_id": "18157259410554855",
+  "story_image": "data/posts/2026-12-25/1550-story.jpg",
+  "story_media_id": null
  }
 ]
