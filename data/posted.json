@@ -2263,5 +2263,39 @@
   "reel_media_id": "18157259410554855",
   "story_image": "data/posts/2026-12-25/1550-story.jpg",
   "story_media_id": null
+ },
+ {
+  "date": "2026-12-25",
+  "time": "19:50",
+  "slot": "19:40",
+  "type": "guide",
+  "format": "checklist",
+  "series": "hidden_mechanics",
+  "part": 18,
+  "theme": "night",
+  "anim": "scan",
+  "bg_image": "data/screens/cal-hampton-04.jpg",
+  "headline": "YOU SOLD / TOO CHEAP",
+  "topic": "Fence secrets: Tyrone (La Perle) best for narcotics, Yasmani (Little Cuba) best for jewelry + marked bills, both open Ch.3, Brian lowest/gone after Ch.1, Donnie gone at Swamped, drop boxes pay later (Brian/Donnie/Dunk), cash on the spot (Tyrone/Yasmani), partner Fence Goods via D-pad Right, lose wanted level first, Moses untracked cars (Port Gellhorn), Randy high-end tracked cars (Balsero)",
+  "next_topic": "Tracker tricks",
+  "sources": [
+   "https://www.powerpyx.com/gta-6-all-fence-locations/",
+   "https://www.redbull.com/au-en/gta-6-fence-locations-guide",
+   "https://www.keengamer.com/articles/guides/how-to-fence-stolen-goods-in-gta-6-all-fence-locations-and-marked-bills/",
+   "https://www.gtabase.com/gta-6/articles/gta-6-fence-locations-all-fences-what-they-buy",
+   "https://www.pcgamer.com/games/grand-theft-auto/gta-6-fence-locations/"
+  ],
+  "evidence": [
+   "Promised on hidden_mechanics Part 17 end card (series next_topic 'Fence secrets')",
+   "Windsor last 7 days: hidden_mechanics Part 17 (dirty cash) 170 views, best guide of the last 3 days; secrets Part 17 116 views",
+   "trends.md: heist/robbery tricks 404K TikTok (287x), 'every secret cash location' 554K TikTok (132x)",
+   "FORMULAS.md #1 grid: number in strip, exact place + payoff"
+  ],
+  "note": "No dollar figures agreed by 2 sources, so the hook uses 'sold too cheap' (best-price fence) instead of a number; Pay 'n' Spray, garage drop fee and tracker removal skipped (only 1-2 sources or unverified)",
+  "commit": "399033683fc4a45c14a2d93e025106fa123ff124",
+  "video": "data/posts/2026-12-25/1940-reel.mp4",
+  "reel_media_id": "18460767961124179",
+  "story_image": "data/posts/2026-12-25/1940-story.jpg",
+  "story_media_id": null
  }
 ]
