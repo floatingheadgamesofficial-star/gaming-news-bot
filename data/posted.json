@@ -2181,5 +2181,37 @@
   "reel_media_id": "18200835874393355",
   "story_image": "data/posts/2026-12-24/2150-story.jpg",
   "story_media_id": null
+ },
+ {
+  "date": "2026-12-25",
+  "time": "08:47",
+  "slot": "08:40",
+  "type": "guide",
+  "format": "checklist",
+  "series": "secrets",
+  "part": 17,
+  "theme": "violet",
+  "anim": "stamp",
+  "bg_image": "data/screens/port-gellhorn-06.jpg",
+  "headline": "FREE RARE CARDS / YOU SKIPPED",
+  "topic": "Rare card spots: 480 cards/18 sets, Judas Sterling Aqua Stadium roof, Ian Harris Silver orange lifeguard stand Ocean Beach, Mateo Caballero Gold Watson Bay water tower nest, Laki Maivia Bronze Grassrivers trailer safe, cards in safes, Vicki Ch.2 before Checking Out, Jason card Ch.3+, colour variants separate slots, pawn shops buy (collection keeps record), 15 of 18 sets for 100%",
+  "next_topic": "Stunt jumps",
+  "sources": [
+   "https://www.keengamer.com/articles/guides/all-collectible-cards-in-gta-6-locations-sets-prices-and-rewards/",
+   "https://finalboss.io/gta-6-collectible-cards",
+   "https://www.gfinityesports.com/article/gta-6-all-collectible-cards-guide-sets-locations-100-rules"
+  ],
+  "evidence": [
+   "Promised on secrets Part 16 end card (series next_topic 'Rare card spots')",
+   "Windsor last 7 days: secrets Part 16 'You drove past free cave loot' 158 views, 3 saves (most saves of the week); reward-you-skipped hooks keep getting saves (H4b)",
+   "trends.md: collectibles and 'where to find X' guides lead IG (watch spot 65-67K, 102-105x)",
+   "FORMULAS.md #1 grid: number in strip, exact place + payoff"
+  ],
+  "note": "Dollar values per card only on KeenGamer (not shown); Leroy Rook, Vicki location and Julian Cruz skipped (sources disagree)",
+  "commit": "d14d8f1de9c110872d46e58d11037524a2af13ff",
+  "video": "data/posts/2026-12-25/0840-reel.mp4",
+  "reel_media_id": "18137400722493644",
+  "story_image": "data/posts/2026-12-25/0840-story.jpg",
+  "story_media_id": null
  }
 ]
