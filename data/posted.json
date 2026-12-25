@@ -2297,5 +2297,19 @@
   "reel_media_id": "18460767961124179",
   "story_image": "data/posts/2026-12-25/1940-story.jpg",
   "story_media_id": null
+ },
+ {
+  "date": "2026-12-25",
+  "time": "21:50",
+  "slot": "21:50",
+  "type": "meme",
+  "format": "meme",
+  "meme_id": "dye-pack",
+  "bg_image": "data/screens/lucia-caminos-08.jpg",
+  "caption_line": "The getaway was perfect. The money? Not so much 🫠",
+  "reel_media_id": "18611139277068350",
+  "story_image": "data/posts/2026-12-25/2150-story.jpg",
+  "story_media_id": null,
+  "commit": "ad308b60e7a8be051bec3336ceb9f7d7fde70192"
  }
 ]
