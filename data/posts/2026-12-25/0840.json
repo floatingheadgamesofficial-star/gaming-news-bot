@@ -1,0 +1,78 @@
+{
+ "tag": "GTA 6 • Part 17",
+ "music": "drive",
+ "theme": "violet",
+ "anim": "stamp",
+ "bg_image": "data/screens/port-gellhorn-06.jpg",
+ "bg_focus": 27,
+ "hook": [
+  "FREE RARE CARDS",
+  "YOU SKIPPED"
+ ],
+ "hook_hl": 0,
+ "strip": "11 card secrets",
+ "strip_side": "Some are chapter-locked",
+ "cta": "Part 18: Stunt jumps • Follow",
+ "sources": [
+  "KeenGamer",
+  "FinalBoss",
+  "Gfinity"
+ ],
+ "items": [
+  {
+   "icon": "🃏",
+   "title": "480 cards, 18 sets",
+   "detail": "Each set has 12 to 36 cards"
+  },
+  {
+   "icon": "🏟️",
+   "title": "Judas Sterling",
+   "detail": "Aqua Stadium roof, via the ladder"
+  },
+  {
+   "icon": "🛟",
+   "title": "Ian Harris Silver",
+   "detail": "Orange lifeguard stand, Ocean Beach"
+  },
+  {
+   "icon": "🗼",
+   "title": "Mateo Caballero Gold",
+   "detail": "Watson Bay water tower, bird's nest"
+  },
+  {
+   "icon": "🔐",
+   "title": "Laki Maivia Bronze",
+   "detail": "Trailer safe in Grassrivers"
+  },
+  {
+   "icon": "🔒",
+   "title": "Check the safes",
+   "detail": "Some cards sit in locked safes"
+  },
+  {
+   "icon": "⚠️",
+   "title": "Vicki: Chapter 2 only",
+   "detail": "Before Checking Out or she's gone"
+  },
+  {
+   "icon": "⏳",
+   "title": "Jason card",
+   "detail": "Only appears from Chapter 3 on"
+  },
+  {
+   "icon": "🎨",
+   "title": "Colours count",
+   "detail": "Bronze, Silver, Gold = own slots"
+  },
+  {
+   "icon": "💵",
+   "title": "Pawn shops buy cards",
+   "detail": "Sold cards still count"
+  },
+  {
+   "icon": "💯",
+   "title": "15 of 18 sets",
+   "detail": "Needed for Story Mode 100%"
+  }
+ ]
+}
