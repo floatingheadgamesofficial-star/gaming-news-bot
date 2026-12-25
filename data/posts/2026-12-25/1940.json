@@ -1,0 +1,84 @@
+{
+ "tag": "GTA 6 • Part 18",
+ "music": "tense",
+ "theme": "night",
+ "anim": "scan",
+ "bg_image": "data/screens/cal-hampton-04.jpg",
+ "hook": [
+  "YOU SOLD",
+  "TOO CHEAP"
+ ],
+ "hook_hl": 1,
+ "strip": "12 fence secrets",
+ "strip_side": "Who pays best for your loot",
+ "cta": "Part 19: Tracker tricks • Follow",
+ "sources": [
+  "PowerPyx",
+  "Red Bull",
+  "KeenGamer",
+  "GTABase",
+  "PC Gamer"
+ ],
+ "items": [
+  {
+   "icon": "🎒",
+   "title": "Narcotics to Tyrone",
+   "detail": "La Perle, Vice City: best price for it"
+  },
+  {
+   "icon": "💎",
+   "title": "Jewelry to Yasmani",
+   "detail": "Little Cuba: best for jewelry"
+  },
+  {
+   "icon": "💵",
+   "title": "Marked bills: Yasmani",
+   "detail": "Top rate for dirty cash too"
+  },
+  {
+   "icon": "⏳",
+   "title": "Hoard until Chapter 3",
+   "detail": "Tyrone and Yasmani open in Ch.3"
+  },
+  {
+   "icon": "📉",
+   "title": "Brian pays least",
+   "detail": "Key Lento, gone when Chapter 1 ends"
+  },
+  {
+   "icon": "🚪",
+   "title": "Donnie leaves early",
+   "detail": "Key Lento, gone at Swamped (Ch.1)"
+  },
+  {
+   "icon": "📦",
+   "title": "Drop boxes pay later",
+   "detail": "Brian, Donnie, Dunk: cash comes after"
+  },
+  {
+   "icon": "💰",
+   "title": "Cash on the spot",
+   "detail": "Tyrone and Yasmani pay right away"
+  },
+  {
+   "icon": "🤝",
+   "title": "Partner can sell it",
+   "detail": "D-pad Right menu: Fence Goods"
+  },
+  {
+   "icon": "🚨",
+   "title": "Lose the cops first",
+   "detail": "Clear your wanted level before a fence"
+  },
+  {
+   "icon": "🚗",
+   "title": "Moses: no trackers",
+   "detail": "Port Gellhorn, untracked cars only"
+  },
+  {
+   "icon": "🏎️",
+   "title": "Randy buys high-end",
+   "detail": "Balsero: high-end cars, trackers OK"
+  }
+ ]
+}
