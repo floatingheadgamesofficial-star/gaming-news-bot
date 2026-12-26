@@ -2361,5 +2361,20 @@
   "reel_media_id": "17933695896440571",
   "story_image": "data/posts/2026-12-26/1150-story.jpg",
   "story_media_id": null
+ },
+ {
+  "date": "2026-12-26",
+  "time": "13:10",
+  "slot": "13:10",
+  "type": "meme",
+  "format": "meme",
+  "meme_id": "hunting-spree",
+  "bg_image": "data/screens/mount-kalaga-national-park-05.jpg",
+  "headline": "Me 14 minutes into the Hunting Spree challenge with zero damage / one boar touches me. Start over",
+  "caption_line": "That boar has no idea how much it just cost me 🐗",
+  "reel_media_id": "18125763364989996",
+  "story_image": "data/posts/2026-12-26/1310-story.jpg",
+  "story_media_id": null,
+  "note": "No big GTA 6 news in last 24h (only rumors and older patches/PC reports)"
  }
 ]
