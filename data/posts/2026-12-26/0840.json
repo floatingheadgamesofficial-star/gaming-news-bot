@@ -1,0 +1,28 @@
+{
+ "tag": "GTA 6 • Part 18",
+ "music": "drive",
+ "theme": "sunset",
+ "anim": "tick",
+ "bg_image": "data/screens/mount-kalaga-national-park-01.jpg",
+ "bg_focus": 50,
+ "hook": ["FREE BERSERKER", "YOU DROVE PAST"],
+ "hook_hl": 0,
+ "strip": "12 stunt jump secrets",
+ "strip_side": "Challenges are optional",
+ "cta": "Part 19: Base jump spots • Follow",
+ "sources": ["PowerPyx", "FinalBoss", "MetaForge", "Neon Lights Media", "AllThings.How"],
+ "items": [
+  {"icon": "🗺️", "title": "130 stunt jumps", "detail": "Map > Exploration > Stunt Spots"},
+  {"icon": "🟣", "title": "Purple vs white", "detail": "Purple = found, white = done"},
+  {"icon": "✅", "title": "One clean landing", "detail": "Land without crashing and it counts"},
+  {"icon": "🎁", "title": "All 130 = reward", "detail": "Unlocks the Berserker Sanchez bike"},
+  {"icon": "🏆", "title": "Cunning Stunts", "detail": "Trophy for any 250 stunts"},
+  {"icon": "🌉", "title": "Other stunts count", "detail": "Under Bridges, Knife Flights, Base Jumps"},
+  {"icon": "💯", "title": "300 of 397 stunts", "detail": "Needed for Story Mode 100%"},
+  {"icon": "🏍️", "title": "Bikes are easiest", "detail": "A dirt bike like the Sanchez"},
+  {"icon": "🏁", "title": "Long run-up", "detail": "Hit the ramp dead centre"},
+  {"icon": "🕹️", "title": "Steer in the air", "detail": "Left stick; slow or skip the cam"},
+  {"icon": "🌁", "title": "Saltrock Bridge", "detail": "Two jumps: West and East"},
+  {"icon": "✈️", "title": "Mile Zero Air Station", "detail": "Jumps on its south side"}
+ ]
+}
