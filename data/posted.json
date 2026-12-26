@@ -2376,5 +2376,22 @@
   "story_image": "data/posts/2026-12-26/1310-story.jpg",
   "story_media_id": null,
   "note": "No big GTA 6 news in last 24h (only rumors and older patches/PC reports)"
+ },
+ {
+  "date": "2026-12-26",
+  "time": "15:53",
+  "slot": "15:50",
+  "type": "meme",
+  "format": "meme",
+  "meme_id": "fence-wanted",
+  "bg_image": "data/screens/jason-and-lucia-09.jpg",
+  "setup": "Me driving my whole haul straight to the fence with the cops still on my tail",
+  "punch": "clear the wanted level FIRST, then sell 🚨",
+  "caption_line": "Learned this one the expensive way 😅",
+  "reel_media_id": "18124038812096518",
+  "story_image": "data/posts/2026-12-26/1550-story.jpg",
+  "story_media_id": null,
+  "commit": "8673f0e7c93daf69dab15f107702832f88a60dc7",
+  "note": "added memes fence-wanted and fence-jewelry (style missed) from the 2026-12-25 19:40 fence guide; six-stars img swapped to mount-kalaga-national-park-02"
  }
 ]
