@@ -2311,5 +2311,39 @@
   "story_image": "data/posts/2026-12-25/2150-story.jpg",
   "story_media_id": null,
   "commit": "ad308b60e7a8be051bec3336ceb9f7d7fde70192"
+ },
+ {
+  "date": "2026-12-26",
+  "time": "08:52",
+  "slot": "08:40",
+  "type": "guide",
+  "format": "checklist",
+  "series": "secrets",
+  "part": 18,
+  "theme": "sunset",
+  "anim": "tick",
+  "bg_image": "data/screens/mount-kalaga-national-park-01.jpg",
+  "headline": "FREE BERSERKER / YOU DROVE PAST",
+  "topic": "Stunt jumps (delivers promised next_topic): 130 jumps in Map > Exploration > Stunt Spots, purple found/white done, one clean landing counts (challenge optional), all 130 = Berserker Sanchez, Cunning Stunts 250 stunts, Under Bridges/Knife Flights/Base Jumps count, 300 of 397 for 100%, bikes easiest (Sanchez), long run-up dead centre, steer in air + slow/skip cam, Saltrock Bridge West/East, Mile Zero Air Station south jumps",
+  "next_topic": "Base jump spots",
+  "sources": [
+   "https://powerpyx.com/gta-6-all-stunt-jump-locations",
+   "https://finalboss.io/gta-6-stunt-jump-locations",
+   "https://metaforge.app/gta-6/gta-6-stunt-jumps-locations",
+   "https://www.neonlightsmedia.com/blog/gta-6-stunt-jumps",
+   "https://allthings.how/gta-6-stunt-jump-locations/"
+  ],
+  "evidence": [
+   "Promised on secrets Part 17 end card (series next_topic 'Stunt jumps')",
+   "Windsor last 7 days: reward-you-skipped hooks keep the saves (cave loot 158 views, 3 saves); guides 116-176 views",
+   "trends.md: collectibles / 'where to find X' and restricted-area guides lead IG and TikTok",
+   "FORMULAS.md #1 grid: number in strip, exact place + payoff"
+  ],
+  "note": "Unlimited Nitrous cheat at 50 jumps skipped (no cheats); Berserker pickup spot single-source, skipped; allthings.how 'counts twice' claim conflicts, skipped",
+  "commit": "bc75a2a43fd993c2b6e78adca87bec1a1ba0696d",
+  "video": "data/posts/2026-12-26/0840-reel.mp4",
+  "reel_media_id": "18140034949819212",
+  "story_image": "data/posts/2026-12-26/0840-story.jpg",
+  "story_media_id": null
  }
 ]
