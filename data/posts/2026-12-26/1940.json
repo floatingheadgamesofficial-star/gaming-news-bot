@@ -1,0 +1,26 @@
+{
+ "tag": "GTA 6 • Part 19",
+ "music": "tense",
+ "theme": "crimson",
+ "anim": "fill",
+ "bg_image": "data/screens/vice-city-22.jpg",
+ "hook": ["YOU LOST", "YOUR BEST CAR"],
+ "hook_hl": 1,
+ "strip": "11 tracker tricks",
+ "strip_side": "Keep the car, lose the cops",
+ "cta": "Part 20: Car theft tools • Follow",
+ "sources": ["GTABase", "Beebom", "Shacknews", "Gfinity", "iGeeksBlog", "GamerBlurb"],
+ "items": [
+  {"icon": "🟡", "title": "Yellow vs red icon", "detail": "Above the minimap: yellow standard, red advanced"},
+  {"icon": "🔴", "title": "Red: keep it fast", "detail": "Slow down ~5 s and cops get your location"},
+  {"icon": "💎", "title": "Best cars = red", "detail": "Most high-end rides carry an Advanced tracker"},
+  {"icon": "🔧", "title": "Pay 'n' Spray, Ch.3", "detail": "Registers yellow-tracker cars from Chapter 3"},
+  {"icon": "📝", "title": "Register, don't Sell", "detail": "Register removes it and you keep the car"},
+  {"icon": "🅿️", "title": "Free a garage slot", "detail": "No empty slot = no registration"},
+  {"icon": "📋", "title": "Finish Randy's list", "detail": "His Chapter 3 Wish List unlocks red removal"},
+  {"icon": "🐍", "title": "Steal the Mamba GT", "detail": "'64 Declasse in Leaf Links, deliver to Randy"},
+  {"icon": "📞", "title": "Wait for his call", "detail": "Then Pay 'n' Spray takes red-tracker cars"},
+  {"icon": "🎨", "title": "Paint won't fix it", "detail": "New paint leaves the tracker on"},
+  {"icon": "👻", "title": "Unregistered = risk", "detail": "Register it or you can lose the car"}
+ ]
+}
