@@ -493,11 +493,12 @@
    "id": "fence-jewelry",
    "setup": "Me selling all my stolen jewelry to the first fence I find",
    "punch": "Yasmani in Little Cuba pays the most for it 💎",
-   "img": "data/screens/vice-city-25.jpg",
+   "img": "data/screens/brian-heder-03.jpg",
    "focus": "50% 50%",
    "fact": "Yasmani (Little Cuba) gives the best price for jewelry (our 2026-12-25 19:40 fence secrets post, checked on PowerPyx, Red Bull, KeenGamer, GTABase, PC Gamer)",
    "used": null,
-   "style": "missed"
+   "style": "missed",
+   "img_note": "2026-12-26 21:50: swapped from vice-city-25 (suggestive club scene, now marked avoid)"
   }
  ]
 }
