@@ -173,7 +173,7 @@
    "id": "six-stars",
    "setup": "Me hitting 6 stars in GTA 6",
    "punch": "the WHOLE map is a Hot Area now 🚁",
-   "img": "data/screens/jason-and-lucia-09.jpg",
+   "img": "data/screens/mount-kalaga-national-park-02.jpg",
    "focus": "50% 50%",
    "fact": "Six stars: the Hot Area covers the whole map (KeenGamer, games.gg; our 2026-12-12 post)",
    "used": null,
@@ -477,6 +477,26 @@
    "focus": "50% 50%",
    "fact": "Some collectible cards are found inside safes (checked on 2+ sources for our 2026-12-25 08:40 rare cards post: KeenGamer, FinalBoss, Gfinity)",
    "used": "2026-12-26",
+   "style": "missed"
+  },
+  {
+   "id": "fence-wanted",
+   "setup": "Me driving my whole haul straight to the fence with the cops still on my tail",
+   "punch": "clear the wanted level FIRST, then sell 🚨",
+   "img": "data/screens/jason-and-lucia-09.jpg",
+   "focus": "50% 50%",
+   "fact": "Clear your wanted level before visiting a fence (our 2026-12-25 19:40 fence secrets post, checked on PowerPyx, Red Bull, KeenGamer, GTABase, PC Gamer)",
+   "used": null,
+   "style": "missed"
+  },
+  {
+   "id": "fence-jewelry",
+   "setup": "Me selling all my stolen jewelry to the first fence I find",
+   "punch": "Yasmani in Little Cuba pays the most for it 💎",
+   "img": "data/screens/vice-city-25.jpg",
+   "focus": "50% 50%",
+   "fact": "Yasmani (Little Cuba) gives the best price for jewelry (our 2026-12-25 19:40 fence secrets post, checked on PowerPyx, Red Bull, KeenGamer, GTABase, PC Gamer)",
+   "used": null,
    "style": "missed"
   }
  ]
