@@ -2393,5 +2393,39 @@
   "story_media_id": null,
   "commit": "8673f0e7c93daf69dab15f107702832f88a60dc7",
   "note": "added memes fence-wanted and fence-jewelry (style missed) from the 2026-12-25 19:40 fence guide; six-stars img swapped to mount-kalaga-national-park-02"
+ },
+ {
+  "date": "2026-12-26",
+  "time": "19:50",
+  "slot": "19:40",
+  "type": "guide",
+  "format": "checklist",
+  "series": "hidden_mechanics",
+  "part": 19,
+  "theme": "crimson",
+  "anim": "fill",
+  "bg_image": "data/screens/vice-city-22.jpg",
+  "headline": "YOU LOST / YOUR BEST CAR",
+  "topic": "Tracker tricks (delivers promised next_topic): yellow standard vs red advanced icon above minimap, red pings cops when slow ~5 s, most high-end cars have red, Pay 'n' Spray registers yellow from Ch.3, Register not Sell, free garage slot, Randy's Ch.3 Wish List, '64 Declasse Mamba GT in Leaf Links, wait for Randy's call, respray doesn't remove, unregistered cars can be lost. Skipped single-source/disputed: whether yellow pings cops, wish list count (18/20/22), registration fees, 3 sales/day limit, Moses, Key Cloner/Mamba keys.",
+  "next_topic": "Car theft tools",
+  "sources": [
+   "https://www.gtabase.com/gta-6/articles/how-to-remove-trackers-from-cars-in-gta-6",
+   "https://beebom.com/gta-6-vehicle-trackers/",
+   "https://www.shacknews.com/article/151427/disable-vehicle-trackers-gta6",
+   "https://www.gfinityesports.com/article/how-to-disable-trackers-in-gta-6",
+   "https://www.igeeksblog.com/gta-6-vehicle-trackers-remove/",
+   "https://gamerblurb.com/articles/gta-6-how-to-remove-trackers-advanced-trackers"
+  ],
+  "evidence": [
+   "Promised on hidden_mechanics Part 18 end card (series next_topic 'Tracker tricks')",
+   "Windsor last 7 days: hidden_mechanics Part 18 (fence) 176 views and Part 17 170 views, the best guides; secrets Parts 17-18 116-143 views",
+   "trends.md: robbery vehicles 241K-526K TikTok (202-254x), heist tricks 404K TikTok (287x)",
+   "Web search: 15+ current guides on GTA 6 vehicle trackers; 15+ on Key Cloner/Slim Jim (next part)"
+  ],
+  "commit": "6ee19c0116f0825d49d18a6b54e08ea81f705405",
+  "video": "data/posts/2026-12-26/1940-reel.mp4",
+  "reel_media_id": "18669509785055262",
+  "story_image": "data/posts/2026-12-26/1940-story.jpg",
+  "story_media_id": null
  }
 ]
