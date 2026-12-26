@@ -473,10 +473,10 @@
    "id": "card-safe",
    "setup": "Me skipping every safe because it's 'probably just cash'",
    "punch": "rare collectible cards hide in safes too 🃏",
-   "img": "data/screens/raul-bautista-01.jpg",
+   "img": "data/screens/art-jason-and-lucia-robbery-with-logo.jpg",
    "focus": "50% 50%",
    "fact": "Some collectible cards are found inside safes (checked on 2+ sources for our 2026-12-25 08:40 rare cards post: KeenGamer, FinalBoss, Gfinity)",
-   "used": null,
+   "used": "2026-12-26",
    "style": "missed"
   }
  ]

@@ -2345,5 +2345,21 @@
   "reel_media_id": "18140034949819212",
   "story_image": "data/posts/2026-12-26/0840-story.jpg",
   "story_media_id": null
+ },
+ {
+  "date": "2026-12-26",
+  "time": "11:50",
+  "slot": "11:50",
+  "type": "meme",
+  "format": "meme",
+  "meme_id": "card-safe",
+  "bg_image": "data/screens/art-jason-and-lucia-robbery-with-logo.jpg",
+  "note": "artwork cropped to remove the logo (data/posts/2026-12-26/1150-img.jpg)",
+  "setup": "Me skipping every safe because it's 'probably just cash'",
+  "punch": "rare collectible cards hide in safes too 🃏",
+  "caption_line": "All those safes I walked past. Never again 🔐",
+  "reel_media_id": "17933695896440571",
+  "story_image": "data/posts/2026-12-26/1150-story.jpg",
+  "story_media_id": null
  }
 ]
