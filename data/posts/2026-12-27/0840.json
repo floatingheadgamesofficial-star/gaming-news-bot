@@ -1,0 +1,28 @@
+{
+ "tag": "GTA 6 • Part 19",
+ "music": "drive",
+ "theme": "violet",
+ "anim": "stamp",
+ "bg_image": "data/screens/vice-city-10.jpg",
+ "bg_focus": 50,
+ "hook": ["FREE CHUTES", "YOU SKIPPED"],
+ "hook_hl": 0,
+ "strip": "12 base jump secrets",
+ "strip_side": "Most are in Vice Dale County",
+ "cta": "Part 20: Knife flights • Follow",
+ "sources": ["PowerPyx", "GTABase", "AllThings.How", "Magic Game World"],
+ "items": [
+  {"icon": "🪂", "title": "25 BASE jumps", "detail": "Rooftops, radio masts and mountains"},
+  {"icon": "🆓", "title": "Free parachute", "detail": "Usually waiting at the jump site"},
+  {"icon": "💵", "title": "Or buy one", "detail": "About $270 at Ammu-Nation"},
+  {"icon": "👁️", "title": "Focus finds the start", "detail": "Shows the cones where you jump", "buttons": "L3 + R3"},
+  {"icon": "🎮", "title": "Open the chute", "detail": "Then steer with the left stick", "buttons": "CRS"},
+  {"icon": "⭕", "title": "Fly through rings", "detail": "Hit every checkpoint to finish"},
+  {"icon": "⏱️", "title": "Any time counts", "detail": "Par time is optional"},
+  {"icon": "🗺️", "title": "Map > Exploration", "detail": "Stunt Spots > Base Jumps"},
+  {"icon": "🟣", "title": "Purple vs white", "detail": "Purple = found, white = done"},
+  {"icon": "🏆", "title": "Cunning Stunts", "detail": "Base jumps count toward the 250"},
+  {"icon": "🏨", "title": "Tequesta Tides Hotel", "detail": "3 jumps: North, South and West"},
+  {"icon": "⛰️", "title": "Mount Kalaga", "detail": "Plus Kalaga Outcrop, Lummox County"}
+ ]
+}
