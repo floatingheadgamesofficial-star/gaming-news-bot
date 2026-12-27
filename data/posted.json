@@ -2505,5 +2505,22 @@
     "story_image": "data/posts/2026-12-27/1310-story.jpg",
     "story_media_id": null,
     "commit": "c71dbc7d71eafa6a10a437e8cb68d14ec243b321"
+  },
+  {
+    "date": "2026-12-27",
+    "time": "15:53",
+    "slot": "15:50",
+    "type": "meme",
+    "format": "meme",
+    "meme_id": "free-chute",
+    "style": "missed",
+    "bg_image": "data/screens/art-mount-kalaga-national-park-postcard.jpg",
+    "setup": "Me buying a parachute at Ammu-Nation before every single base jump",
+    "punch": "every base jump spot has a free one waiting 🪂",
+    "caption_line": "My wallet did not need to suffer like that 😭",
+    "reel_media_id": "18366015418217200",
+    "story_image": "data/posts/2026-12-27/1550-story.jpg",
+    "story_media_id": null,
+    "commit": "c52a8d09af01cb240371bf00d264d94496206abb"
   }
 ]
