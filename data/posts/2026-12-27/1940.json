@@ -1,0 +1,24 @@
+{
+ "tag": "GTA 6 • Part 20",
+ "music": "tense",
+ "theme": "ocean",
+ "anim": "tick",
+ "bg_image": "data/screens/ambrosia-05.jpg",
+ "hook": ["FREE TOOLS", "STOP SMASHING"],
+ "hook_hl": 0,
+ "strip": "9 car theft secrets",
+ "strip_side": "Get in quiet, drive off clean",
+ "cta": "Part 21: Store stickups • Follow",
+ "sources": ["Keengamer", "Shacknews", "GTABase", "ConsolePulse", "PC Gamer"],
+ "items": [
+  {"icon": "📱", "title": "Scan it first", "detail": "Hold D-pad Up, then hold R1 on WAiNK"},
+  {"icon": "🚪", "title": "Try the handle", "detail": "Triangle at the driver's door"},
+  {"icon": "🔨", "title": "Smash = alarm", "detail": "Square breaks glass; witnesses call cops"},
+  {"icon": "🔌", "title": "Hotwire it", "detail": "Both sticks to the marks, fill the circles"},
+  {"icon": "🪛", "title": "Free Slim Jim", "detail": "Chapter 2, from Moses in Port Gellhorn"},
+  {"icon": "🚫", "title": "Slim Jim limit", "detail": "It can't start Keyless cars"},
+  {"icon": "🔑", "title": "Free Key Cloner", "detail": "Chapter 3: Randy's Zorrusso job"},
+  {"icon": "🎯", "title": "Clone Key", "detail": "Right stick to the sweet spot, then hold"},
+  {"icon": "⚠️", "title": "Keyless rule", "detail": "Smashed glass still won't hotwire it"}
+ ]
+}
