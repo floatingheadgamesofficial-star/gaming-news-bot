@@ -55,6 +55,17 @@
       "reach": 120,
       "kind": "video",
       "story_media_id": "18166419739507701"
+    },
+    {
+      "date": "2026-12-27",
+      "for_date": "2026-12-26",
+      "reel_media_id": "18669509785055262",
+      "slot": "19:40",
+      "format": "checklist",
+      "views": 217,
+      "reach": 130,
+      "kind": "video",
+      "story_media_id": "18102819125438746"
     }
   ]
 }
