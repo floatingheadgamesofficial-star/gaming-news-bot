@@ -2445,5 +2445,31 @@
   "story_media_id": null,
   "commit": "38b3b6394414d4db5872fa0f0ba42b897fe78146",
   "note": "fence-jewelry skipped: its image vice-city-25 is a suggestive club scene (now marked avoid); image swapped to brian-heder-03 for later"
+ },
+ {
+  "date": "2026-12-27",
+  "time": "08:42",
+  "slot": "08:40",
+  "type": "guide",
+  "format": "checklist",
+  "series": "secrets",
+  "part": 19,
+  "theme": "violet",
+  "anim": "stamp",
+  "bg_image": "data/screens/vice-city-10.jpg",
+  "headline": "Free chutes you skipped: 12 base jump secrets",
+  "topic": "Base jump spots (delivers promised next_topic): 25 BASE jumps, free parachute at site, ~$270 Ammu-Nation, Focus L3+R3 cones, Cross opens + left stick, rings/checkpoints, any time counts (par optional), Map > Exploration > Stunt Spots > Base Jumps, purple/white, Cunning Stunts 250, Tequesta Tides Hotel 3 jumps N/S/W, Mount Kalaga + Kalaga Outcrop (Lummox). Skipped: AllThings.How location list (conflicts with the other 3), Parachute cheat (cheat), Berserker message (single source), Heath Bank helipad (single source).",
+  "sources": [
+   "https://powerpyx.com/gta-6-all-base-jump-locations",
+   "https://www.gtabase.com/gta-6/articles/how-to-use-a-parachute-in-gta-6-and-all-base-jump-locations-rewards",
+   "https://allthings.how/gta-6-base-jump-locations/",
+   "https://www.magicgameworld.com/?p=150479"
+  ],
+  "evidence": "Windsor last 7 days: guide checklists 116-217 views (tracker tricks 217, stunt jumps 143 with 1 save); previous guide was hidden_mechanics so secrets runs; secrets Part 18 promised 'Base jump spots'. data/trends.md: secret location / restricted area outliers 171K IG, 3.2M TikTok. No vidIQ call (rules).",
+  "next_part_label": "Knife flights",
+  "reel_media_id": "18129549082920759",
+  "story_image": "data/posts/2026-12-27/0840-story.jpg",
+  "story_media_id": null,
+  "commit": "55c5a664ccfa8c0e95ba7eb202faba1bb5b1fd1b"
  }
 ]
