@@ -2553,5 +2553,20 @@
     "story_image": "data/posts/2026-12-27/1940-story.jpg",
     "story_media_id": null,
     "commit": "5866df439c40282196e166a9e9becc8b35fe16d4"
+  },
+  {
+    "date": "2026-12-27",
+    "time": "22:05",
+    "slot": "21:50",
+    "type": "meme",
+    "format": "meme",
+    "meme_id": "slim-jim",
+    "bg_image": "data/screens/lucia-caminos-12.jpg",
+    "headline": "Me smashing car windows for 10 hours and wondering why the cops always show up / Moses had a Slim Jim for me in Chapter 2",
+    "caption_line": "All that broken glass for nothing 🥲",
+    "reel_media_id": "17997875004096783",
+    "story_image": "data/posts/2026-12-27/2150-story.jpg",
+    "story_media_id": null,
+    "commit": "6f28dfe03f2bdf68b15c2d5c9eee213a25ea02ee"
   }
 ]
