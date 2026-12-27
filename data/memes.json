@@ -529,6 +529,26 @@
       "fact": "Any finishing time completes a base jump; par is optional (our 2026-12-27 08:40 base jump guide, checked on PowerPyx, GTABase, MagicGameWorld)",
       "used": null,
       "style": "habit"
+    },
+    {
+      "id": "slim-jim",
+      "setup": "Me smashing car windows for 10 hours and wondering why the cops always show up",
+      "punch": "Moses had a Slim Jim for me in Chapter 2 🪛",
+      "img": "data/screens/lucia-caminos-12.jpg",
+      "focus": "40% 50%",
+      "fact": "Slim Jim from Moses in a Chapter 2 mission opens cars quietly; smashing the glass sets off the alarm and witnesses call the cops (our 2026-12-27 19:40 car theft tools guide: Keengamer, Shacknews, GTABase, ConsolePulse, PC Gamer; titles also confirm on Beebom, izoate)",
+      "used": null,
+      "style": "missed"
+    },
+    {
+      "id": "key-cloner",
+      "setup": "Me walking past every keyless car because hotwiring just won't work on it",
+      "punch": "Randy's Key Cloner was a Chapter 3 job away 🔑",
+      "img": "data/screens/vice-city-09.jpg",
+      "focus": "50% 50%",
+      "fact": "Keyless cars can't be hotwired; Key Cloner from Randy's Chapter 3 Zorrusso job clones their key (our 2026-12-27 19:40 car theft tools guide: Keengamer, PC Gamer, GTABase; also AltChar, izoate)",
+      "used": null,
+      "style": "missed"
     }
   ]
 }
