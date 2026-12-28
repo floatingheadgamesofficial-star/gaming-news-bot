@@ -23,7 +23,7 @@
  },
  "hidden_mechanics": {
   "name": "Mechanics the game never explains",
-  "next_part": 21,
+  "next_part": 22,
   "covered": [
    "Part 1: 10 things never explained: wallet cash lost on death/bust, bank at ATM, yellow X, separate Criminal Profiles, Focus from non-lethal, Pay 'n' Spray heat, cloud CCTV, register tracked cars, WAiNK car scan, Key Cloner (2026-12-12)",
    "Part 2: wanted level: hollow/flashing/red/six stars, mask before crime, change look, split up, stash weapon (2026-12-12)",
@@ -44,9 +44,10 @@
    "Part 17: laundering cash: Credit Check Dye Pack Jammer, dye packs ruin bills, marked bills need a fence, no front business, Yasmani best price, van, ATM not BuckMe, death/bust loses wallet cash, vaults up to $205K, Dime on the Dollar $250K (2026-12-24)",
    "Part 18: fence secrets: Tyrone narcotics (La Perle), Yasmani jewelry + marked bills (Little Cuba), hoard until Ch.3, Brian lowest gone after Ch.1, Donnie gone at Swamped, drop boxes pay later, cash on the spot, partner Fence Goods D-pad Right, lose cops first, Moses untracked cars, Randy high-end tracked cars (2026-12-25)",
    "Part 19: tracker tricks: yellow vs red icon, red pings cops when slow ~5 s, high-end = red, Pay 'n' Spray Ch.3 registers yellow, Register not Sell, garage slot, Randy's Wish List, Mamba GT Leaf Links, Randy's call, respray no, unregistered can be lost (2026-12-26)",
-   "Part 20: car theft tools: WAiNK D-pad Up + R1, Triangle door, Square smash = alarm + witnesses, hotwire both sticks, Slim Jim Ch.2 Moses Port Gellhorn, Slim Jim no Keyless, Key Cloner Ch.3 Randy Zorrusso, Clone Key sweet spot, Keyless can't hotwire (2026-12-27)"
+   "Part 20: car theft tools: WAiNK D-pad Up + R1, Triangle door, Square smash = alarm + witnesses, hotwire both sticks, Slim Jim Ch.2 Moses Port Gellhorn, Slim Jim no Keyless, Key Cloner Ch.3 Randy Zorrusso, Clone Key sweet spot, Keyless can't hotwire (2026-12-27)",
+   "Part 21: store stickups: L2 + Square, keep tapping, tills $100-$300, 1-2 stars, white alarm panel, camera icon vs cloud, mask/hat/glasses, safe code note/staff, Snap Gun Yasmani Ch.3, harming clerks = Criminal Profile, no back-to-back, Wasted/Busted wallet loss, 50 stores for 100% (2026-12-28)"
   ],
-  "next_topic": "Store stickups"
+  "next_topic": "Pawn shop jobs"
  },
  "money": {
   "name": "Legit money tips",
