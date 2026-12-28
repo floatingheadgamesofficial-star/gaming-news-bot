@@ -1,0 +1,28 @@
+{
+ "tag": "GTA 6 • Part 21",
+ "music": "tense",
+ "theme": "crimson",
+ "anim": "fill",
+ "bg_image": "data/screens/jason-and-lucia-15.jpg",
+ "hook": ["YOU LOST", "THE TILL CASH"],
+ "hook_hl": 1,
+ "strip": "12 store stickup rules",
+ "strip_side": "Tills hold about $100-$300 each",
+ "cta": "Part 22: Pawn shops • Follow",
+ "sources": ["games.gg", "Stealthy Gaming", "Gfinity", "TheGamesWiki", "GamesFuze", "MeowDB"],
+ "items": [
+  {"icon": "🔫", "title": "Aim, then demand", "detail": "Hold L2, press Square for the cash"},
+  {"icon": "👆", "title": "Clerk stalling?", "detail": "Keep tapping Square to keep the pressure on"},
+  {"icon": "💵", "title": "Small tills", "detail": "Most registers hold about $100-$300"},
+  {"icon": "⭐", "title": "1-2 stars", "detail": "A store job alone usually gives 1 or 2 stars"},
+  {"icon": "🚨", "title": "Kill the alarm", "detail": "White wall panel, usually in the back room"},
+  {"icon": "📹", "title": "Camera icon", "detail": "Wipe the recorder; cloud CCTV can't be wiped"},
+  {"icon": "🎭", "title": "Hide your face", "detail": "Mask, hat or glasses; spare outfit in trunk"},
+  {"icon": "🔐", "title": "Back-room safe", "detail": "Code on a note or screen, or staff know it"},
+  {"icon": "🚪", "title": "Snap Gun", "detail": "Yasmani's Ch.3 jobs: opens back doors quietly"},
+  {"icon": "😇", "title": "Don't hurt staff", "detail": "Harming clerks feeds your Criminal Profile"},
+  {"icon": "🔁", "title": "No back-to-back", "detail": "A robbed store shuts for a while"},
+  {"icon": "💀", "title": "Busted = broke", "detail": "Wasted or Busted = your wallet cash is gone"}
+ ],
+ "bonus": {"text": "Rob 50 different stores: they count toward 100% completion"}
+}
