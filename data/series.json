@@ -61,7 +61,7 @@
  },
  "secrets": {
   "name": "Secrets and easter eggs",
-  "next_part": 20,
+  "next_part": 21,
   "covered": [
    "Part 1: 8 free hidden cars: Purple Drank Emerus (Waxman Island container), Royal Ruby Emerus (Vespucci Mansion), '97 Penumbra FF (Vespucci Island garage), Devil's Rope Gauntlet (Hog Stars Garage, Ambrosia), Enforcer Coquette (Capri Police Station), Tsunami Zorrusso (Peacock Estates), Drift car (Gellhorn Raceway back garage), '96 Infernus (Crosstown Police garage L7) (2026-12-11)",
    "Part 2: 6 secret side quests: UFO car (Alien Dreams), No Flushers / The Final Flush, Kirk's Skunk Ape, Starlet Motel missing posters, Dodos Rising, Race Against Yago (2026-12-12)",
@@ -81,9 +81,10 @@
    "Part 16: secret caves: Selkie Hole (W Emerald Springs, Kelly County) free scuba + flashlight, Ch.1, WAiNK, rope arrows = exit, Explorer's Knife left tunnel, meteorites pawn shop, refill air; Manifest Canyon Stranger Things cave (crack by railway tunnel, Chrissie NINE1NINE card, bike/tally/rift) (2026-12-24)",
    "Part 17: rare card spots: 480 cards/18 sets, Judas Sterling Aqua Stadium roof, Ian Harris Silver Ocean Beach lifeguard stand, Mateo Caballero Gold Watson Bay water tower nest, Laki Maivia Bronze Grassrivers trailer safe, safes, Vicki Ch.2 before Checking Out, Jason Ch.3+, colour variants, pawn shops, 15/18 sets for 100% (2026-12-25)",
    "Part 18: stunt jumps: 130 jumps, Map > Exploration > Stunt Spots purple/white, clean landing counts, all 130 = Berserker Sanchez, Cunning Stunts 250, other stunt types count, 300/397 for 100%, bikes easiest, run-up dead centre, steer in air, Saltrock Bridge W/E, Mile Zero Air Station south (2026-12-26)",
-   "Part 19: base jumps: 25 jumps, free parachute at site, ~$270 Ammu-Nation, Focus L3+R3 cones, Cross + left stick, rings, any time counts, Map > Exploration > Stunt Spots > Base Jumps, purple/white, Cunning Stunts 250, Tequesta Tides Hotel N/S/W, Mount Kalaga + Kalaga Outcrop (2026-12-27)"
+   "Part 19: base jumps: 25 jumps, free parachute at site, ~$270 Ammu-Nation, Focus L3+R3 cones, Cross + left stick, rings, any time counts, Map > Exploration > Stunt Spots > Base Jumps, purple/white, Cunning Stunts 250, Tequesta Tides Hotel N/S/W, Mount Kalaga + Kalaga Outcrop (2026-12-27)",
+   "Part 20: knife flights: 40 between Vice City towers, any plane/small easiest, roll 90 deg, level wings fail, line up mid-gap, Map > Exploration > Stunt Spots > Knife Flights after first find, Progress > Activities > Stunts, Peacock Bay 6, Clarissa Hotel 3, Tequesta Tides 2, Cunning Stunts 250 (2026-12-28)"
   ],
-  "next_topic": "Knife flights"
+  "next_topic": "Bridge stunts"
  },
  "unlocks": {
   "name": "Permanent unlocks worth doing",
