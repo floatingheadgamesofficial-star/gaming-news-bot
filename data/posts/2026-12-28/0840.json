@@ -1,0 +1,28 @@
+{
+ "tag": "GTA 6 • Part 20",
+ "music": "drive",
+ "theme": "night",
+ "anim": "scan",
+ "bg_image": "data/screens/vice-city-01.jpg",
+ "bg_focus": 56,
+ "hook": ["TROPHY GAPS", "YOU FLEW PAST"],
+ "hook_hl": 0,
+ "strip": "12 knife flight secrets",
+ "strip_side": "All 40 are between Vice City towers",
+ "cta": "Part 21: Bridge stunts • Follow",
+ "sources": ["PowerPyx", "games.gg", "TheClick", "AllThings.How"],
+ "items": [
+  {"icon": "✈️", "title": "40 knife flights", "detail": "Gaps between Vice City skyscrapers"},
+  {"icon": "🛩️", "title": "Any plane works", "detail": "A small, nimble plane is easiest"},
+  {"icon": "↪️", "title": "Roll 90 degrees", "detail": "Wingtips pointing up and down"},
+  {"icon": "🚫", "title": "Level wings fail", "detail": "Flying flat through it won't count"},
+  {"icon": "🎯", "title": "Line up early", "detail": "Aim mid-gap, level out once clear"},
+  {"icon": "🗺️", "title": "Map > Exploration", "detail": "Stunt Spots > Knife Flights"},
+  {"icon": "👀", "title": "Find one first", "detail": "The map list only shows up after"},
+  {"icon": "📊", "title": "Track progress", "detail": "Progress > Activities > Stunts"},
+  {"icon": "🏢", "title": "Peacock Bay = 6", "detail": "3 Luxury Condos + 3 Fitz-Gerald"},
+  {"icon": "🏨", "title": "The Clarissa Hotel", "detail": "3 gaps: North, South and East"},
+  {"icon": "🌊", "title": "Tequesta Tides Hotel", "detail": "2 gaps: North and South"},
+  {"icon": "🏆", "title": "Cunning Stunts", "detail": "They count toward the 250 trophy"}
+ ]
+}
