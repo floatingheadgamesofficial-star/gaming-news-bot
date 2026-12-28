@@ -569,6 +569,36 @@
       "fact": "After the first knife flight, Map > Exploration > Stunt Spots > Knife Flights lists them (our 2026-12-28 08:40 knife flight guide, checked on PowerPyx, games.gg, TheClick, AllThings.How)",
       "used": null,
       "style": "missed"
+    },
+    {
+      "id": "drop-box-cash",
+      "setup": "Me standing next to the fence's drop box waiting for my money like it's an ATM",
+      "punch": "drop boxes pay LATER. Tyrone & Yasmani pay on the spot 💵",
+      "img": "data/screens/raul-bautista-01.jpg",
+      "focus": "50% 50%",
+      "fact": "Drop boxes (Brian, Donnie, Dunk) pay later; Tyrone and Yasmani pay cash on the spot (our 2026-12-25 19:40 fence guide, checked on PowerPyx, Red Bull, KeenGamer, GTABase, PC Gamer)",
+      "used": null,
+      "style": "missed"
+    },
+    {
+      "id": "store-safe-code",
+      "setup": "Me trying every number combo on the store safe like a movie hacker",
+      "punch": "the code was on a note in the back room 📝",
+      "img": "data/screens/lucia-caminos-03.jpg",
+      "focus": "50% 50%",
+      "fact": "Store safe codes are found on a note or screen, or from staff (our 2026-12-28 19:40 store stickup guide, checked on games.gg, StealthyGaming, Gfinity, TheGamesWiki, GamesFuze)",
+      "used": null,
+      "style": "missed"
+    },
+    {
+      "id": "card-pawn",
+      "setup": "Me hoarding every rare card because selling it would wipe it from my collection",
+      "punch": "pawn shops buy them. The collection keeps the record 🃏",
+      "img": "data/screens/vice-city-16.jpg",
+      "focus": "50% 40%",
+      "fact": "Pawn shops buy collectible cards and the collection keeps the record (our 2026-12-25 08:40 rare card guide, checked on KeenGamer, FinalBoss, Gfinity)",
+      "used": null,
+      "style": "missed"
     }
   ]
 }
