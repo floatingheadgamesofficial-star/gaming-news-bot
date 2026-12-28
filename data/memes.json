@@ -549,6 +549,26 @@
       "fact": "Keyless cars can't be hotwired; Key Cloner from Randy's Chapter 3 Zorrusso job clones their key (our 2026-12-27 19:40 car theft tools guide: Keengamer, PC Gamer, GTABase; also AltChar, izoate)",
       "used": "2026-12-28",
       "style": "missed"
+    },
+    {
+      "id": "knife-roll",
+      "setup": "Me flying perfectly level through the skyscraper gap for the 10th time",
+      "punch": "you have to roll 90°. Flat never counts 😭",
+      "img": "data/screens/grassrivers-05.jpg",
+      "focus": "50% 50%",
+      "fact": "Knife flights only count with the wings rolled ~90 degrees; flying level through the gap fails (our 2026-12-28 08:40 knife flight guide, checked on PowerPyx, games.gg, TheClick, AllThings.How)",
+      "used": null,
+      "style": "missed"
+    },
+    {
+      "id": "knife-map",
+      "setup": "Me circling every Vice City skyscraper looking for knife flight gaps",
+      "punch": "find ONE and they all show on the map 🗺️",
+      "img": "data/screens/jason-and-lucia-16.jpg",
+      "focus": "50% 50%",
+      "fact": "After the first knife flight, Map > Exploration > Stunt Spots > Knife Flights lists them (our 2026-12-28 08:40 knife flight guide, checked on PowerPyx, games.gg, TheClick, AllThings.How)",
+      "used": null,
+      "style": "missed"
     }
   ]
 }
