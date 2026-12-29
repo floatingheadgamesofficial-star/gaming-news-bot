@@ -2740,5 +2740,25 @@
     "story_image": "data/posts/2026-12-29/1150-story.jpg",
     "story_media_id": null,
     "commit": "d3291ab108c5921549874dfb951bed0c4f301cbb"
+  },
+  {
+    "date": "2026-12-29",
+    "time": "13:12",
+    "slot": "13:10",
+    "type": "meme",
+    "format": "meme",
+    "meme_id": "store-safe-code",
+    "style": "missed",
+    "bg_image": "data/screens/lucia-caminos-03.jpg",
+    "setup": "Me trying every number combo on the store safe like a movie hacker",
+    "punch": "the code was on a note in the back room 📝",
+    "caption_line": "Read the room before you crack the safe 🕵️",
+    "reel_media_id": "18104929649396287",
+    "story_image": "data/posts/2026-12-29/1310-story.jpg",
+    "story_media_id": null,
+    "commit": "c52b2c3f385100ab8ed37e7c84ba69d24f71c6a5",
+    "headline": "Me trying every number combo on the store safe like a movie hacker / the code was on a note in the back room 📝",
+    "video": "data/posts/2026-12-29/1310-reel.mp4",
+    "note": "No big GTA 6 news in the last 24h (only a collectibles partnership, a bug-fix patch and unconfirmed DLC rumors), so meme fallback."
   }
 ]

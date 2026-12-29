@@ -587,7 +587,7 @@
       "img": "data/screens/lucia-caminos-03.jpg",
       "focus": "50% 50%",
       "fact": "Store safe codes are found on a note or screen, or from staff (our 2026-12-28 19:40 store stickup guide, checked on games.gg, StealthyGaming, Gfinity, TheGamesWiki, GamesFuze)",
-      "used": null,
+      "used": "2026-12-29",
       "style": "missed"
     },
     {
@@ -597,6 +597,26 @@
       "img": "data/screens/vice-city-16.jpg",
       "focus": "50% 40%",
       "fact": "Pawn shops buy collectible cards and the collection keeps the record (our 2026-12-25 08:40 rare card guide, checked on KeenGamer, FinalBoss, Gfinity)",
+      "used": null,
+      "style": "missed"
+    },
+    {
+      "id": "seaplane-bridge",
+      "setup": "Me taxiing my seaplane under the bridge on the water so it counts as a bridge stunt",
+      "punch": "water doesn't count. You have to FLY under it 🛩️",
+      "img": "data/screens/art-cal-hampton-phone.jpg",
+      "focus": "50% 50%",
+      "fact": "Under the Bridges stunts: touching water fails it, taxiing a seaplane under on its floats does not count (our 2026-12-29 08:40 bridge stunt guide, checked on PowerPyx, games.gg, AllThings.How, Magic Game World)",
+      "used": null,
+      "style": "missed"
+    },
+    {
+      "id": "garage-slot",
+      "setup": "Me driving my dream car all the way to Pay 'n' Spray to register it",
+      "punch": "garage full = no registration. Free a slot first 🅿️",
+      "img": "data/screens/brian-heder-04.jpg",
+      "focus": "50% 50%",
+      "fact": "Registering a car at Pay 'n' Spray needs an empty garage slot (our 2026-12-26 19:40 tracker guide, checked on GTABase, Beebom, Shacknews, Gfinity)",
       "used": null,
       "style": "missed"
     }
