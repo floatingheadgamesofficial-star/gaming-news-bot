@@ -2816,5 +2816,21 @@
     "story_image": "data/posts/2026-12-29/1940-story.jpg",
     "story_media_id": null,
     "commit": "e34c7a4bc3ae446f5d4392d73ff446e15190fc62"
+  },
+  {
+    "date": "2026-12-29",
+    "time": "21:55",
+    "slot": "21:50",
+    "type": "meme",
+    "format": "meme",
+    "meme_id": "card-pawn",
+    "style": "missed",
+    "bg_image": "data/screens/vice-city-16.jpg",
+    "setup": "Me hoarding every rare card because selling it would wipe it from my collection",
+    "punch": "pawn shops buy them. The collection keeps the record 🃏",
+    "caption_line": "All that hoarding and the cash was sitting at the pawn shop the whole time 💸",
+    "reel_media_id": "17910030495607517",
+    "story_image": "data/posts/2026-12-29/2150-story.jpg",
+    "story_media_id": null
   }
 ]
