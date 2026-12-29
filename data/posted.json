@@ -2760,5 +2760,23 @@
     "headline": "Me trying every number combo on the store safe like a movie hacker / the code was on a note in the back room 📝",
     "video": "data/posts/2026-12-29/1310-reel.mp4",
     "note": "No big GTA 6 news in the last 24h (only a collectibles partnership, a bug-fix patch and unconfirmed DLC rumors), so meme fallback."
+  },
+  {
+    "date": "2026-12-29",
+    "time": "15:53",
+    "slot": "15:50",
+    "type": "meme",
+    "format": "meme",
+    "meme_id": "seaplane-bridge",
+    "style": "missed",
+    "bg_image": "data/screens/art-cal-hampton-phone.jpg",
+    "setup": "Me taxiing my seaplane under the bridge on the water so it counts as a bridge stunt",
+    "punch": "water doesn't count. You have to FLY under it 🛩️",
+    "caption_line": "The bridge didn't care that I was technically \"in a plane\" 😂",
+    "reel_media_id": "18090699761650920",
+    "story_image": "data/posts/2026-12-29/1550-story.jpg",
+    "story_media_id": null,
+    "commit": "cad81e076f250eb677ae3174dae1967ce1f8604c",
+    "video": "data/posts/2026-12-29/1550-reel.mp4"
   }
 ]

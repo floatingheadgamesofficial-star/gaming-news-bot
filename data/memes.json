@@ -605,9 +605,9 @@
       "setup": "Me taxiing my seaplane under the bridge on the water so it counts as a bridge stunt",
       "punch": "water doesn't count. You have to FLY under it 🛩️",
       "img": "data/screens/art-cal-hampton-phone.jpg",
-      "focus": "50% 50%",
+      "focus": "50% 8%",
       "fact": "Under the Bridges stunts: touching water fails it, taxiing a seaplane under on its floats does not count (our 2026-12-29 08:40 bridge stunt guide, checked on PowerPyx, games.gg, AllThings.How, Magic Game World)",
-      "used": null,
+      "used": "2026-12-29",
       "style": "missed"
     },
     {
