@@ -1,0 +1,28 @@
+{
+ "tag": "GTA 6 • Part 21",
+ "music": "drive",
+ "theme": "violet",
+ "anim": "tick",
+ "bg_image": "data/screens/mount-kalaga-national-park-06.jpg",
+ "bg_focus": 70,
+ "hook": ["YOU FLEW OVER", "TROPHY STUNTS"],
+ "hook_hl": 1,
+ "strip": "12 bridge stunt secrets",
+ "strip_side": "Fly under, never touch the water",
+ "cta": "Part 22: Meteorites • Follow",
+ "sources": ["PowerPyx", "games.gg", "AllThings.How", "Magic Game World"],
+ "items": [
+  {"icon": "🌉", "title": "202 Under the Bridges", "detail": "The biggest stunt type on the map"},
+  {"icon": "🚁", "title": "Plane or helicopter", "detail": "Fly beneath the marked crossing"},
+  {"icon": "🛩️", "title": "Lapwing Mallard", "detail": "Small plane, fits under every bridge"},
+  {"icon": "💦", "title": "Touch water = fail", "detail": "Stay airborne till you're through"},
+  {"icon": "💥", "title": "Don't clip it", "detail": "Hitting it or crashing after can void it"},
+  {"icon": "🚫", "title": "No seaplane on floats", "detail": "Taxiing under on water won't count"},
+  {"icon": "🗺️", "title": "Map > Exploration", "detail": "Stunt Spots > Under the Bridges"},
+  {"icon": "🟣", "title": "Purple = not done", "detail": "White = completed"},
+  {"icon": "📊", "title": "Progress > Activities", "detail": "Stunts, then R3 for each county"},
+  {"icon": "🌙", "title": "Road bridges at night", "detail": "Less traffic from 10 PM to 5 AM"},
+  {"icon": "🏝️", "title": "Mariana County = 35", "detail": "Saltrock Bridge, Keylime Causeway..."},
+  {"icon": "🏆", "title": "Cunning Stunts", "detail": "Count toward 250; 300 of 397 for 100%"}
+ ]
+}
