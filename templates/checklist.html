@@ -163,6 +163,7 @@ window.setup = async function (d) {
   while (window.BOTTOM > 1880 && size > 80) { size -= 6; $("hook").style.fontSize = size + "px"; window.BOTTOM = layout(d); }
   // animation style extras
   ANIM = d.anim || "tick";
+  if (ANIM === "stamp" && N > 6) ANIM = "fill";  // night review 2026-12-29: the big stamp covered the detail text in two-column lists
   if (ANIM === "cascade") STEP = 0.4;
   if (ANIM === "stamp") [...$("grid").children].forEach(c => { if (!c.dataset.btn) { const st = document.createElement("div"); st.className = "stamp"; st.textContent = "✓"; c.append(st); const ck = c.querySelector(".ck"); if (ck) ck.style.visibility = "hidden"; } });
   if (ANIM === "fill" || ANIM === "zoom") [...$("grid").children].forEach(c => { const f = document.createElement("div"); f.className = "fill"; c.prepend(f); });
