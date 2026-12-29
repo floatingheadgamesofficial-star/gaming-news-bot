@@ -1,0 +1,28 @@
+{
+ "tag": "GTA 6 • Part 22",
+ "music": "tense",
+ "theme": "mint",
+ "anim": "stamp",
+ "bg_image": "data/screens/jason-duval-13.jpg",
+ "hook": ["YOU SKIPPED", "$12K PAWN JOBS"],
+ "hook_hl": 1,
+ "strip": "12 pawn shop secrets",
+ "strip_side": "Most shops: $4,500-$12,000 take",
+ "cta": "Part 23: Jewelry jobs • Follow",
+ "sources": ["Pindrop", "Bloxodes", "RankedBoost", "Gamer Guides", "GamesFuze", "Mobalytics"],
+ "items": [
+  {"icon": "🔓", "title": "Opens in Chapter 2", "detail": "Pawn shops unlock after Coffee Break"},
+  {"icon": "🗺️", "title": "15 pawn shops", "detail": "Most in Vice City, 2 in Port Gellhorn"},
+  {"icon": "🃏", "title": "They buy collectibles", "detail": "Cards, doubloons and meteorites"},
+  {"icon": "🗣️", "title": "Sell at the counter", "detail": "L2 on the clerk > Sell Collectibles"},
+  {"icon": "💰", "title": "Big takes", "detail": "Most shops: $4,500-$12,000 to grab"},
+  {"icon": "💵", "title": "Smaller shops", "detail": "Avery, Buck's, Fast Cash: $1K-$10K"},
+  {"icon": "🗝️", "title": "Random safe code", "detail": "Threaten the clerk to get it"},
+  {"icon": "💣", "title": "No code?", "detail": "A sticky bomb opens the safe"},
+  {"icon": "📹", "title": "Alarm + recorder", "detail": "Disarm the alarm, destroy the recorder"},
+  {"icon": "⭐", "title": "2 stars", "detail": "Smash a case or force a door = 2 stars"},
+  {"icon": "🔐", "title": "Loot the safe", "detail": "Skip the back-room safe: may not count"},
+  {"icon": "🧳", "title": "Sell loot to a fence", "detail": "Avery loot: Dunk's Trailer, Port Gellhorn"}
+ ],
+ "bonus": {"text": "Pawn shops + jewelry stores count toward 100% completion"}
+}
