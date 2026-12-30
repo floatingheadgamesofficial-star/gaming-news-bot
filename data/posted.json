@@ -2893,5 +2893,20 @@
     "reel_media_id": "17973886776239601",
     "story_image": "data/posts/2026-12-30/1310-story.jpg",
     "story_media_id": null
+  },
+  {
+    "date": "2026-12-30",
+    "time": "15:53",
+    "slot": "15:50",
+    "type": "meme",
+    "format": "meme",
+    "meme_id": "red-tracker-slow",
+    "style": "missed",
+    "headline": "Me cruising slow in my stolen ride to enjoy the sunset / red tracker: slow down ~5 s and cops get your location 🚨",
+    "bg_image": "data/screens/jason-duval-14.jpg",
+    "caption_line": "That red icon above the minimap is not decoration 😭",
+    "reel_media_id": "17959020714298544",
+    "story_image": "data/posts/2026-12-30/1550-story.jpg",
+    "story_media_id": null
   }
 ]
