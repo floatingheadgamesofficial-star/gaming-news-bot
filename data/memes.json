@@ -619,6 +619,26 @@
       "fact": "Registering a car at Pay 'n' Spray needs an empty garage slot (our 2026-12-26 19:40 tracker guide, checked on GTABase, Beebom, Shacknews, Gfinity)",
       "used": null,
       "style": "missed"
+    },
+    {
+      "id": "meteor-night",
+      "setup": "Me checking every rock on the map in broad daylight for meteorites",
+      "punch": "they GLOW pink at night. Come back after dark 🌙",
+      "img": "data/screens/jason-and-lucia-16.jpg",
+      "focus": "50% 50%",
+      "fact": "Meteorites give off a pink-purple glow that is easiest to spot at night (our 2026-12-30 08:40 meteorites guide, checked on games.gg, NeonLightsMedia, The Click, PinDrop)",
+      "used": null,
+      "style": "missed"
+    },
+    {
+      "id": "meteor-pawn",
+      "setup": "Me boating all the way to Key Lento just to sell Kenton one meteorite",
+      "punch": "any pawn shop buys them too 🏪",
+      "img": "data/screens/art-leonida-keys-postcard-phone.jpg",
+      "focus": "50% 50%",
+      "fact": "Meteorites sell to Kenton Rees (Key Lento, after Island Dreams) OR any pawn shop under Collectible Items (our 2026-12-30 08:40 meteorites guide, checked on games.gg, NeonLightsMedia, The Click, PinDrop)",
+      "used": null,
+      "style": "missed"
     }
   ]
 }
