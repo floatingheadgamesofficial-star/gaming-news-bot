@@ -1,0 +1,29 @@
+{
+ "tag": "GTA 6 • Part 22",
+ "music": "chill",
+ "theme": "sunset",
+ "anim": "scan",
+ "bg_image": "data/screens/mount-kalaga-national-park-02.jpg",
+ "bg_focus": 50,
+ "hook": ["YOU SKIPPED", "$50 SPACE ROCKS"],
+ "hook_hl": 1,
+ "strip": "12 meteorite secrets",
+ "strip_side": "Glowing rocks you drove past",
+ "warning": "Not needed for 100%: pure side cash",
+ "cta": "Part 23: Gold doubloons • Follow",
+ "sources": ["games.gg", "NeonLightsMedia", "The Click", "PinDrop", "MapMaster", "Power Up Gaming"],
+ "items": [
+  {"icon": "🌙", "title": "Hunt after dark", "detail": "Pink-purple glow is easy to spot at night"},
+  {"icon": "👁️", "title": "Use Focus Mode", "detail": "Helps pick out the fragments"},
+  {"icon": "💵", "title": "About $50 each", "detail": "Check the offer before you sell"},
+  {"icon": "🚤", "title": "Sell to Kenton Rees", "detail": "Key Lento, after Island Dreams (Ch.1)"},
+  {"icon": "🏪", "title": "Or any pawn shop", "detail": "Collectible Items tab"},
+  {"icon": "🤿", "title": "Selkie Hole", "detail": "5 rocks in the cave, bring scuba gear"},
+  {"icon": "⛺", "title": "Mount Kalaga crater", "detail": "By the wrecked campsite tents"},
+  {"icon": "🛏️", "title": "Belville garage", "detail": "Look under the bed"},
+  {"icon": "🏢", "title": "Sands of Time", "detail": "Waning Sands, on the office desk"},
+  {"icon": "🔐", "title": "BURG sea lab safe", "detail": "Code 80085"},
+  {"icon": "⚓", "title": "Belpoint pier", "detail": "Under the north-side pier"},
+  {"icon": "🚢", "title": "Kraken wreck", "detail": "Off Dalton Island, dive down"}
+ ]
+}
