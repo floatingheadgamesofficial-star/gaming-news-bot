@@ -639,6 +639,46 @@
       "fact": "Meteorites sell to Kenton Rees (Key Lento, after Island Dreams) OR any pawn shop under Collectible Items (our 2026-12-30 08:40 meteorites guide, checked on games.gg, NeonLightsMedia, The Click, PinDrop)",
       "used": null,
       "style": "missed"
+    },
+    {
+      "id": "red-tracker-slow",
+      "setup": "Me cruising slow in my stolen ride to enjoy the sunset",
+      "punch": "red tracker: slow down ~5 s and cops get your location 🚨",
+      "img": "data/screens/jason-duval-14.jpg",
+      "focus": "50% 50%",
+      "fact": "Advanced (red) trackers send the cops your location if you slow down for ~5 s; most high-end cars carry one (our 2026-12-26 19:40 tracker guide, checked on GTABase, Beebom, Shacknews, Gfinity)",
+      "used": null,
+      "style": "missed"
+    },
+    {
+      "id": "stunt-bike",
+      "setup": "Me failing the same stunt jump 15 times in a supercar",
+      "punch": "bikes are the easiest. Grab a Sanchez 🏍️",
+      "img": "data/screens/jason-duval-01.jpg",
+      "focus": "50% 50%",
+      "fact": "Bikes are the easiest stunt jump vehicles, Sanchez recommended (our 2026-12-26 08:40 stunt jump guide, checked on PowerPyx, FinalBoss, MetaForge, NeonLightsMedia, AllThings.How)",
+      "used": null,
+      "style": "missed"
+    },
+    {
+      "id": "pawn-sticky",
+      "setup": "Me leaving a pawn shop safe full of cash because I never got the code",
+      "punch": "no code? A sticky bomb opens it 💣",
+      "img": "data/screens/art-raul-bautista-phone.jpg",
+      "focus": "50% 50%",
+      "fact": "Pawn shop safe: random code from threatening the clerk, or a sticky bomb opens it (our 2026-12-29 19:40 pawn shop guide, checked on PinDrop, GamerGuides, Mobalytics, AllThings.How, egamers)",
+      "used": null,
+      "style": "missed"
+    },
+    {
+      "id": "meteor-100",
+      "setup": "Me hunting every last meteorite at 3 AM for 100% completion",
+      "punch": "they don't even count for 100%. Pure side cash ☄️",
+      "img": "data/screens/art-mount-kalaga-national-park-postcard-phone.jpg",
+      "focus": "50% 50%",
+      "fact": "Meteorites are not needed for 100% completion (our 2026-12-30 08:40 meteorites guide, checked on games.gg, NeonLightsMedia, The Click, PinDrop)",
+      "used": null,
+      "style": "habit"
     }
   ]
 }
