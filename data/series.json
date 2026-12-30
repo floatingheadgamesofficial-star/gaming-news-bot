@@ -63,7 +63,7 @@
  },
  "secrets": {
   "name": "Secrets and easter eggs",
-  "next_part": 22,
+  "next_part": 23,
   "covered": [
    "Part 1: 8 free hidden cars: Purple Drank Emerus (Waxman Island container), Royal Ruby Emerus (Vespucci Mansion), '97 Penumbra FF (Vespucci Island garage), Devil's Rope Gauntlet (Hog Stars Garage, Ambrosia), Enforcer Coquette (Capri Police Station), Tsunami Zorrusso (Peacock Estates), Drift car (Gellhorn Raceway back garage), '96 Infernus (Crosstown Police garage L7) (2026-12-11)",
    "Part 2: 6 secret side quests: UFO car (Alien Dreams), No Flushers / The Final Flush, Kirk's Skunk Ape, Starlet Motel missing posters, Dodos Rising, Race Against Yago (2026-12-12)",
@@ -85,9 +85,10 @@
    "Part 18: stunt jumps: 130 jumps, Map > Exploration > Stunt Spots purple/white, clean landing counts, all 130 = Berserker Sanchez, Cunning Stunts 250, other stunt types count, 300/397 for 100%, bikes easiest, run-up dead centre, steer in air, Saltrock Bridge W/E, Mile Zero Air Station south (2026-12-26)",
    "Part 19: base jumps: 25 jumps, free parachute at site, ~$270 Ammu-Nation, Focus L3+R3 cones, Cross + left stick, rings, any time counts, Map > Exploration > Stunt Spots > Base Jumps, purple/white, Cunning Stunts 250, Tequesta Tides Hotel N/S/W, Mount Kalaga + Kalaga Outcrop (2026-12-27)",
    "Part 20: knife flights: 40 between Vice City towers, any plane/small easiest, roll 90 deg, level wings fail, line up mid-gap, Map > Exploration > Stunt Spots > Knife Flights after first find, Progress > Activities > Stunts, Peacock Bay 6, Clarissa Hotel 3, Tequesta Tides 2, Cunning Stunts 250 (2026-12-28)",
-   "Part 21: bridge stunts: 202 Under the Bridges, plane/heli, Lapwing Mallard, water = fail, clip/crash voids, no seaplane floats, Map > Exploration > Stunt Spots > Under the Bridges, purple/white, Progress + R3 county, night roads 10PM-5AM, Mariana 35, Cunning Stunts 250 / 300 of 397 (2026-12-29)"
+   "Part 21: bridge stunts: 202 Under the Bridges, plane/heli, Lapwing Mallard, water = fail, clip/crash voids, no seaplane floats, Map > Exploration > Stunt Spots > Under the Bridges, purple/white, Progress + R3 county, night roads 10PM-5AM, Mariana 35, Cunning Stunts 250 / 300 of 397 (2026-12-29)",
+   "Part 22: meteorites: pink-purple glow at night, Focus, ~$50 each, Kenton Rees after Island Dreams, pawn Collectible Items tab, Selkie Hole 5, Mount Kalaga crater campsite, Belville garage bed, Sands of Time desk, BURG lab safe 80085, Belpoint north pier, Kraken wreck Dalton Island, not for 100% (2026-12-30)"
   ],
-  "next_topic": "Meteorites"
+  "next_topic": "Gold doubloons"
  },
  "unlocks": {
   "name": "Permanent unlocks worth doing",

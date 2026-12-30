@@ -2832,5 +2832,37 @@
     "reel_media_id": "17910030495607517",
     "story_image": "data/posts/2026-12-29/2150-story.jpg",
     "story_media_id": null
+  },
+  {
+    "date": "2026-12-30",
+    "time": "08:40",
+    "slot": "08:40",
+    "type": "guide",
+    "format": "checklist",
+    "series": "secrets",
+    "part": 22,
+    "theme": "sunset",
+    "anim": "scan",
+    "bg_image": "data/screens/mount-kalaga-national-park-02.jpg",
+    "headline": "YOU SKIPPED / $50 SPACE ROCKS",
+    "topic": "Meteorites (promised next_topic): glow at night, Focus, ~$50, Kenton Rees after Island Dreams, pawn Collectible Items, Selkie Hole 5, Mount Kalaga crater, Belville garage bed, Sands of Time desk, BURG lab safe 80085, Belpoint north pier, Kraken wreck Dalton Island; not needed for 100%",
+    "sources": [
+      "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-meteorites-where-to-find-and-sell/",
+      "https://www.neonlightsmedia.com/blog/gta-6-meteorites",
+      "https://theclick.gg/gta-6-meteorite-locations",
+      "https://pindrop.gg/gta-6/checklists/meteorites",
+      "https://mapmaster.io/games/grand-theft-auto-6/guides/Meteorite",
+      "https://powerupgaming.co.uk/2026/11/23/gta-6-meteorite-chunk-locations-best-night-routes-for-glows/"
+    ],
+    "evidence": [
+      "Series rule: previous guide was hidden_mechanics Part 22, so secrets; delivers promised next_topic 'Meteorites'",
+      "Windsor last 7 days: 'You lost your best GTA 6 car' 220 views/133 reach (best checklist); secrets Part 21 133 views/107 reach; pawn Part 22 131 views/109 reach",
+      "data/trends.md: secret loot/location Reels 171K-554K views (outlier search 2026-12-14)"
+    ],
+    "next_topic": "Gold doubloons",
+    "commit": "a2f25902825ff736ed996a572c420f52230a0cd9",
+    "reel_media_id": "17903251554613860",
+    "story_image": "data/posts/2026-12-30/0840-story.jpg",
+    "story_media_id": null
   }
 ]
