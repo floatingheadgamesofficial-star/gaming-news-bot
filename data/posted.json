@@ -2941,5 +2941,21 @@
     "story_image": "data/posts/2026-12-30/1940-story.jpg",
     "story_media_id": null,
     "commit": "44980334719c87a8dff5fe0bde0dccccb87fb117"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "21:52",
+    "slot": "21:50",
+    "type": "meme",
+    "format": "meme",
+    "meme_id": "stunt-bike",
+    "style": "missed",
+    "headline": "Me failing the same stunt jump 15 times in a supercar / bikes are the easiest. Grab a Sanchez 🏍️",
+    "bg_image": "data/screens/jason-duval-01.jpg",
+    "caption_line": "All that horsepower and the dirt bike was the answer the whole time 😂",
+    "reel_media_id": "18005368077109684",
+    "story_image": "data/posts/2026-12-30/2150-story.jpg",
+    "story_media_id": null,
+    "commit": "94ab007228f4791f87875e2bd005c433a22ce27a"
   }
 ]
