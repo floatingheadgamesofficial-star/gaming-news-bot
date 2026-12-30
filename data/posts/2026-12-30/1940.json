@@ -1,0 +1,28 @@
+{
+ "tag": "GTA 6 • Part 23",
+ "music": "tense",
+ "theme": "night",
+ "anim": "tick",
+ "bg_image": "data/screens/jason-and-lucia-04.jpg",
+ "hook": ["YOU LOST", "$25K IN GEMS"],
+ "hook_hl": 1,
+ "strip": "12 jewelry job secrets",
+ "strip_side": "Top stores: $14,000-$25,000 take",
+ "cta": "Part 24: Hideout raids • Follow",
+ "sources": ["Beebom", "KeenGamer", "games.gg", "AllThings.How", "Stealthy Gaming"],
+ "items": [
+  {"icon": "🔓", "title": "Opens in Chapter 3", "detail": "Yasmani's Jewelry Jobs, after Boobie Time"},
+  {"icon": "🗺️", "title": "20 jewelry stores", "detail": "Map > Robberies > Smash 'n' Grabs"},
+  {"icon": "💎", "title": "Best takes", "detail": "Decor District trio: $14K-$25K each"},
+  {"icon": "🐚", "title": "Easy first job", "detail": "The Siren's Chest, Key Lento: $1K-$10K"},
+  {"icon": "🔢", "title": "Mission safe codes", "detail": "Richardson 6815, Donovan Banks 0104"},
+  {"icon": "🔫", "title": "Free Snap Gun", "detail": "After Yasmani's first delivery"},
+  {"icon": "🚪", "title": "Back door, quietly", "detail": "Snap Gun the lock instead of breaking it"},
+  {"icon": "📹", "title": "Wipe the footage", "detail": "Triangle at the monitor (not cloud CCTV)"},
+  {"icon": "📝", "title": "Find the safe code", "detail": "Sticky note, or threaten a worker"},
+  {"icon": "🔐", "title": "Loot the safe", "detail": "Cases only may not complete the store"},
+  {"icon": "🎭", "title": "Night + mask", "detail": "Add a hat or glasses, change after"},
+  {"icon": "💀", "title": "Wasted = bags gone", "detail": "Death or bust loses the stolen loot"}
+ ],
+ "bonus": {"text": "Sell jewelry to Yasmani in Little Cuba: he pays the most. 34 of 35 Smash 'n' Grabs count for 100%"}
+}
