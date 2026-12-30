@@ -2908,5 +2908,38 @@
     "reel_media_id": "17959020714298544",
     "story_image": "data/posts/2026-12-30/1550-story.jpg",
     "story_media_id": null
+  },
+  {
+    "date": "2026-12-30",
+    "slot": "19:40",
+    "time": "19:40",
+    "type": "guide",
+    "format": "checklist",
+    "series": "hidden_mechanics",
+    "part": 23,
+    "theme": "night",
+    "anim": "tick",
+    "bg_image": "data/screens/jason-and-lucia-04.jpg",
+    "headline": "YOU LOST / $25K IN GEMS",
+    "topic": "Jewelry jobs (delivers promised next_topic): Yasmani's Jewelry Jobs Ch.3 after Boobie Time, 20 stores via Map > Robberies > Smash 'n' Grabs, Decor District trio $14K-$25K, Siren's Chest Key Lento $1K-$10K, mission codes Richardson 6815 / Donovan Banks 0104, Snap Gun after first delivery, back door quietly, Triangle wipe footage (not cloud), safe code note/threaten, loot the safe or store may not complete, night + mask, death/bust loses loot; bonus Yasmani best jewelry price, 34 of 35 Smash 'n' Grabs for 100%. Skipped single-source/conflicting: Yasmani $20K for 3 items, Retail Therapy trophy, Sneakthief trophy, don't re-rob (restock), Blanc & Giroux 1632, Akoya/Ayoka name, 23 vs 20 count.",
+    "sources": [
+      "https://beebom.com/gta-6-jewelry-stores-robberies-guide/",
+      "https://allthings.how/gta-6-best-way-to-rob-jewelry-stores/",
+      "https://www.keengamer.com/articles/guides/all-20-jewelry-store-locations-in-gta-6/",
+      "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-jewelry-stores-guide-locations-codes/",
+      "https://stealthygaming.com/gta-6-jewelry-store-robbery/"
+    ],
+    "evidence": [
+      "Windsor last 14d: 19:40 hidden_mechanics guides 132-155 views (Part 21 store stickups 149, Part 22 pawn 132); H4f 'YOU LOST' hooks best (219 views 'You lost your best car')",
+      "Series promised next_topic 'Jewelry jobs' on Part 22",
+      "data/trends.md: robbery/heist hooks 241K-526K TikTok; 'I robbed $1,000,000 undetected' 404K TikTok",
+      "H4f 'YOU LOST' hook: real loss = death/bust loses stolen loot; payoff $25K = top store take"
+    ],
+    "next_topic_set": "Hideout raids",
+    "caption_first_line": "You lost $25K in gems in GTA 6 💎 12 jewelry job secrets the game never explains (Part 23)",
+    "reel_media_id": "17922348837483427",
+    "story_image": "data/posts/2026-12-30/1940-story.jpg",
+    "story_media_id": null,
+    "commit": "44980334719c87a8dff5fe0bde0dccccb87fb117"
   }
 ]
