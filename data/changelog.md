@@ -510,3 +510,8 @@
 - Change: AUTOPOST H4f ended; the H4b "<payoff> you skipped / drove past" hook is the standard for every checklist again (a loss hook only when it is the list's biggest real payoff). Night review made no change; H4f has run its 3 days.
 - Quality: 08:40 frames at 0.5 s and 4 s: "YOU SWAM PAST / FREE GOLD COINS", Part 23, "12 GOLD DOUBLOON SECRETS" = 12 rows, fill ticks in their own column, strip, "Part 24: Landmarks • Follow", sources; readable, nothing overlaps.
 - PLAINLY: followers 5, flat for 6 days; every Reel still lands in the ~105-125-reach test pool with 1 share in the last ~60 posts. The 20,000 target date is today and it was not reached (19,995 short).
+
+## 2026-12-31 19:55 SGT: 3-day push (user in chat: "decide on your own, I give you 3 more days")
+- Followers ~5 at the 2026-12-31 deadline. The user is unhappy with the result and gave 3 more days (2027-01-01 to 2027-01-03).
+- Change (see AUTOPOST.md "3-DAY PUSH"): 3 Reels a day instead of 6 (08:40 guide, 15:50 meme, 19:40 guide; 11:50, 21:50 meme runs and the 13:10 task are off), broad high-demand topics only (money, free cars/guns, early mistakes, missables, best ending), "missed"-style memes only.
+- Success test, judged 2027-01-03 night: one Reel above 500 views OR +20 followers. If not, recommend pausing. Reviews must NOT undo this before 2027-01-03 night.
