@@ -1,0 +1,28 @@
+{
+ "tag": "GTA 6 • Part 24",
+ "music": "tense",
+ "theme": "mint",
+ "anim": "scan",
+ "bg_image": "data/screens/port-gellhorn-02.jpg",
+ "hook": ["YOU DROVE PAST", "$47K HIDEOUTS"],
+ "hook_hl": 1,
+ "strip": "12 hideout raid secrets",
+ "strip_side": "La Cascara Motel: up to $47,200",
+ "cta": "Part 25: Cash trucks • Follow",
+ "sources": ["FinalBoss", "KeenGamer", "Conquest Capped", "SportsDigest", "AllThings.How"],
+ "items": [
+  {"icon": "🗺️", "title": "39 gang hideouts", "detail": "Map > Robberies > Illegal Operations"},
+  {"icon": "🟡", "title": "Get close first", "detail": "The yellow icon only shows up nearby"},
+  {"icon": "📊", "title": "Track every gang", "detail": "Progress > Gangs: found and cleared"},
+  {"icon": "💰", "title": "Biggest take", "detail": "La Cascara Motel: $21,600-$47,200"},
+  {"icon": "🏕️", "title": "Sunrise RV Park", "detail": "Kingfishers: $23,800-$42,200"},
+  {"icon": "🎳", "title": "Kingpin Bowling", "detail": "Kolt & Associates: $15,100-$25,600"},
+  {"icon": "🔐", "title": "Kills don't clear it", "detail": "Take every key valuable, safe too"},
+  {"icon": "🔫", "title": "Unique guns inside", "detail": "Weapon variants count as valuables"},
+  {"icon": "🤫", "title": "Go suppressed", "detail": "Pick guards off from cover, one by one"},
+  {"icon": "💊", "title": "Drugs aren't cash", "detail": "Fence them: Tyrone, La Perle (Ch.3+)"},
+  {"icon": "🏆", "title": "Pest Control trophy", "detail": "Rob one hideout from every gang"},
+  {"icon": "🔁", "title": "They come back", "detail": "Cleared hideouts respawn: raid again"}
+ ],
+ "bonus": {"text": "The Ultimate Edition's Illegal Goods Store doesn't count: the 39 standard hideouts are on the 100% list"}
+}
