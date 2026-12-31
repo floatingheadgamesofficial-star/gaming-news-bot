@@ -2957,5 +2957,37 @@
     "story_image": "data/posts/2026-12-30/2150-story.jpg",
     "story_media_id": null,
     "commit": "94ab007228f4791f87875e2bd005c433a22ce27a"
+  },
+  {
+    "date": "2026-12-31",
+    "time": "08:44",
+    "slot": "08:40",
+    "type": "guide",
+    "format": "checklist",
+    "series": "secrets",
+    "part": 23,
+    "theme": "violet",
+    "anim": "fill",
+    "bg_image": "data/screens/leonida-keys-04.jpg",
+    "headline": "YOU SWAM PAST / FREE GOLD COINS",
+    "topic": "Gold doubloons (delivers promised next_topic): Island Dreams Ch.1 Kenton Key Lento, metal detector from the mission, scuba gear from Kenton, light turns green near metal, Search prompt up close, Nuestra Señora del Ocio wreck 10 coins, wreck off Key Lento's east coast, sea floor around the Keys, Vice City waters, sell to Kenton (Island Dreams Boat Charters), pawn shop Sell Collectibles, Progress > Kenton's Treasures. Skipped single-source/conflicting: total count (88/99/103), prices $400 Kenton/$200 pawn (MapMaster only), not needed for 100% (MapMaster only), Kenton leaves after Ch.1, exact coin coordinates (PinDrop only).",
+    "sources": [
+      "https://allthings.how/gta-6-doubloons/",
+      "https://pindrop.gg/gta-6/checklists/gold-doubloons",
+      "https://mapmaster.io/games/grand-theft-auto-6/guides/Gold%20Doubloon",
+      "https://www.magicgameworld.com/gta-6-nuestra-senora-del-ocio-doubloons/",
+      "https://nerdschalk.com/gta-6-underwater-treasure-gold-doubloons/"
+    ],
+    "evidence": [
+      "Series rule: previous guide was hidden_mechanics Part 23, so secrets; delivers promised next_topic 'Gold doubloons'",
+      "Windsor last 3 days: secrets Part 22 meteorites 141 views/105 reach/1 save; hidden_mechanics Part 23 138/109; Part 22 132/110; memes 132-179",
+      "data/trends.md: secret loot/collectible Reels 65K-554K views (outlier searches 2026-12-13/14)"
+    ],
+    "next_topic": "Landmark scans",
+    "commit": "83d1f48fa590fb47f8ec70e7a37bbc5297631ca2",
+    "reel_media_id": "18023018159745471",
+    "story_image": "data/posts/2026-12-31/0840-story.jpg",
+    "story_media_id": null,
+    "note": "On-screen CTA shortened to 'Part 24: Landmarks • Follow' so it fits one line; caption says 'Landmark scans'."
   }
 ]
