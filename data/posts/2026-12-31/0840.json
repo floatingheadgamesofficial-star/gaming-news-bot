@@ -1,0 +1,29 @@
+{
+ "tag": "GTA 6 • Part 23",
+ "music": "chill",
+ "theme": "violet",
+ "anim": "fill",
+ "bg_image": "data/screens/leonida-keys-04.jpg",
+ "bg_focus": 50,
+ "hook": ["YOU SWAM PAST", "FREE GOLD COINS"],
+ "hook_hl": 1,
+ "strip": "12 gold doubloon secrets",
+ "strip_side": "Pirate gold on the sea floor",
+ "warning": "No detector, no doubloons: do Island Dreams",
+ "cta": "Part 24: Landmarks • Follow",
+ "sources": ["AllThings.How", "PinDrop", "MapMaster", "Magic Game World", "Nerdschalk"],
+ "items": [
+  {"icon": "🚤", "title": "Do Island Dreams", "detail": "Kenton's mission in Key Lento (Ch.1)"},
+  {"icon": "📡", "title": "Keep the detector", "detail": "The mission gives you the metal detector"},
+  {"icon": "🤿", "title": "Grab scuba gear", "detail": "Kenton sorts you out after the mission"},
+  {"icon": "🟢", "title": "Watch the light", "detail": "It turns green when metal is close"},
+  {"icon": "🔍", "title": "Get right on top", "detail": "Search prompt shows only up close"},
+  {"icon": "🏴‍☠️", "title": "Ocio wreck: 10 coins", "detail": "Nuestra Señora del Ocio holds ten"},
+  {"icon": "🧭", "title": "Where the wreck is", "detail": "Off Key Lento's east coast"},
+  {"icon": "🐠", "title": "Sweep the Keys", "detail": "Coins lie on the sea floor all around"},
+  {"icon": "🏙️", "title": "Vice City waters too", "detail": "More coins sit off the city coast"},
+  {"icon": "💰", "title": "Sell to Kenton", "detail": "Island Dreams Boat Charters, Key Lento"},
+  {"icon": "🏪", "title": "Or a pawn shop", "detail": "Sell Collectibles > Doubloons"},
+  {"icon": "📊", "title": "Track your count", "detail": "Progress menu > Kenton's Treasures"}
+ ]
+}
