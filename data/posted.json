@@ -3004,5 +3004,21 @@
     "reel_media_id": "17891027574512074",
     "story_image": "data/posts/2026-12-31/1150-story.jpg",
     "story_media_id": null
+  },
+  {
+    "date": "2026-12-31",
+    "time": "13:15",
+    "slot": "13:10",
+    "type": "meme",
+    "format": "meme",
+    "meme_id": "meteor-pawn",
+    "style": "missed",
+    "headline": "Me boating all the way to Key Lento just to sell Kenton one meteorite / any pawn shop buys them too 🏪",
+    "bg_image": "data/screens/grassrivers-02.jpg",
+    "caption_line": "The boat fuel cost more than the space rock 💀",
+    "evidence": "No big GTA 6 news in the last 24h (web searches 2026-12-31 13:10 SGT found only older launch/sales stories)",
+    "reel_media_id": "18088378127415833",
+    "story_image": "data/posts/2026-12-31/1310-story.jpg",
+    "story_media_id": null
   }
 ]
