@@ -2989,5 +2989,20 @@
     "story_image": "data/posts/2026-12-31/0840-story.jpg",
     "story_media_id": null,
     "note": "On-screen CTA shortened to 'Part 24: Landmarks • Follow' so it fits one line; caption says 'Landmark scans'."
+  },
+  {
+    "date": "2026-12-31",
+    "time": "11:55",
+    "slot": "11:50",
+    "type": "meme",
+    "format": "meme",
+    "meme_id": "pawn-sticky",
+    "style": "missed",
+    "headline": "Me leaving a pawn shop safe full of cash because I never got the code / no code? A sticky bomb opens it 💣",
+    "bg_image": "data/screens/art-raul-bautista-phone.jpg",
+    "caption_line": "Walked out empty-handed for nothing, every single time 🙃",
+    "reel_media_id": "17891027574512074",
+    "story_image": "data/posts/2026-12-31/1150-story.jpg",
+    "story_media_id": null
   }
 ]
