@@ -679,6 +679,36 @@
       "fact": "Meteorites are not needed for 100% completion (our 2026-12-30 08:40 meteorites guide, checked on games.gg, NeonLightsMedia, The Click, PinDrop)",
       "used": null,
       "style": "habit"
+    },
+    {
+      "id": "store-tape",
+      "setup": "Me robbing stores in a full mask for weeks with the cameras recording every second",
+      "punch": "the recorder in the back wipes the footage 📼",
+      "img": "data/screens/art-jason-and-lucia-robbery-with-logo-portrait.jpg",
+      "focus": "50% 62%",
+      "fact": "Store and jewelry robberies: wipe the camera footage on the back-room recorder (cloud cameras can't be wiped) (our 2026-12-28 19:40 store stickups guide and 2026-12-30 19:40 jewelry jobs guide, each item checked on 2+ sources incl. Beebom, AllThings.How, KeenGamer, games.gg)",
+      "used": null,
+      "style": "missed"
+    },
+    {
+      "id": "doubloon-green",
+      "setup": "Me swimming in circles on the sea floor hoping to bump into a gold coin",
+      "punch": "the metal detector light turns green near metal 🟢",
+      "img": "data/screens/art-leonida-keys-postcard-phone.jpg",
+      "focus": "50% 50%",
+      "fact": "Gold doubloons: the metal detector from Island Dreams lights green near metal, then a Search prompt up close (our 2026-12-31 08:40 doubloons guide, checked on AllThings.How, PinDrop, MapMaster, MagicGameWorld, NerdsChalk)",
+      "used": null,
+      "style": "missed"
+    },
+    {
+      "id": "fence-dpad",
+      "setup": "Me driving my stolen goods all the way across Leonida to find a fence",
+      "punch": "your partner can Fence Goods. D-pad Right 📱",
+      "img": "data/screens/art-brian-heder-phone.jpg",
+      "focus": "50% 50%",
+      "fact": "Fences: your partner can Fence Goods via D-pad Right (our 2026-12-25 19:40 fence secrets guide, items checked on 2+ sources)",
+      "used": null,
+      "style": "missed"
     }
   ]
 }
