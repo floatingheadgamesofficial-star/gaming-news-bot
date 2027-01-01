@@ -1,0 +1,28 @@
+{
+ "tag": "GTA 6 • Part 25",
+ "music": "tense",
+ "theme": "sunset",
+ "anim": "tick",
+ "bg_image": "data/screens/jason-and-lucia-02.jpg",
+ "hook": ["YOU DROVE PAST", "$21K CASH VANS"],
+ "hook_hl": 1,
+ "strip": "12 cash truck secrets",
+ "strip_side": "Street vans: $9,720-$21,600",
+ "cta": "Part 26: Early mistakes • Follow",
+ "sources": ["KeenGamer", "games.gg", "Item Level", "Insider Gaming", "NoobFeed"],
+ "items": [
+  {"icon": "🌴", "title": "Vice City only", "detail": "Routes: Downtown and Ocean Beach banks"},
+  {"icon": "📅", "title": "Earliest: Chapter 3", "detail": "Once Vice City opens up"},
+  {"icon": "👁️", "title": "Focus finds them", "detail": "L3 + R3 shows nearby trucks' routes"},
+  {"icon": "😴", "title": "None around?", "detail": "Sleep or reload a save to reset traffic"},
+  {"icon": "🛑", "title": "Stop the van", "detail": "Block it, ram it or shoot a tire"},
+  {"icon": "💣", "title": "Sticky bomb", "detail": "Rear doors, back off, then detonate"},
+  {"icon": "🎯", "title": "Watch the guard", "detail": "Keep your gun on him if he steps out"},
+  {"icon": "💵", "title": "Street van pays", "detail": "$9,720-$21,600 in marked bills"},
+  {"icon": "🚗", "title": "Not your own car", "detail": "Cars left in the search area get impounded"},
+  {"icon": "🧪", "title": "Dye Pack Jammer", "detail": "From Credit Check (Ch.3), Yasmani pays best"},
+  {"icon": "📞", "title": "$10K Yasmani tip", "detail": "After Payday Loans + That's Where the Money Is"},
+  {"icon": "🏦", "title": "Tail it to a vault", "detail": "Vaults pay $65K-$205K but hit 4 stars"}
+ ],
+ "bonus": {"text": "Trophy A Classic Blitz Play: rob a truck and escape. Billy's Twist Wrist job doesn't count"}
+}
