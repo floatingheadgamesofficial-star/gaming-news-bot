@@ -23,7 +23,7 @@
  },
  "hidden_mechanics": {
   "name": "Mechanics the game never explains",
-  "next_part": 25,
+  "next_part": 26,
   "covered": [
    "Part 1: 10 things never explained: wallet cash lost on death/bust, bank at ATM, yellow X, separate Criminal Profiles, Focus from non-lethal, Pay 'n' Spray heat, cloud CCTV, register tracked cars, WAiNK car scan, Key Cloner (2026-12-12)",
    "Part 2: wanted level: hollow/flashing/red/six stars, mask before crime, change look, split up, stash weapon (2026-12-12)",
@@ -48,9 +48,10 @@
    "Part 21: store stickups: L2 + Square, keep tapping, tills $100-$300, 1-2 stars, white alarm panel, camera icon vs cloud, mask/hat/glasses, safe code note/staff, Snap Gun Yasmani Ch.3, harming clerks = Criminal Profile, no back-to-back, Wasted/Busted wallet loss, 50 stores for 100% (2026-12-28)",
    "Part 22: pawn shops: Coffee Break Ch.2 unlock, 15 shops, cards/doubloons/meteorites, L2 Sell Collectibles, $4.5K-$12K take, Avery/Buck's/Fast Cash $1K-$10K, random safe code (threaten clerk), sticky bomb, alarm + recorder, 2 stars, back-room safe counts, fence Dunk's Trailer; pawn + jewelry 100% (2026-12-29)",
    "Part 23: jewelry jobs: Yasmani's Jewelry Jobs Ch.3 after Boobie Time, 20 stores Smash 'n' Grabs, Decor District $14K-$25K, Siren's Chest $1K-$10K, codes Richardson 6815/Donovan Banks 0104, Snap Gun, back door, wipe footage, safe code note/threaten, loot safe, night + mask, death/bust loses loot, Yasmani best price, 34/35 for 100% (2026-12-30)",
-   "Part 24: hideout raids: 39 Illegal Operations, Map > Robberies > Illegal Operations, yellow icon nearby, Progress > Gangs, La Cascara $21.6K-$47.2K, Sunrise RV Park $23.8K-$42.2K, Kingpin Bowling $15.1K-$25.6K, all key valuables + safe, unique weapon variants, suppressed from cover, Tyrone fences drugs Ch.3+, Pest Control one per gang, respawn, UE store not in 100% (2026-12-31)"
+   "Part 24: hideout raids: 39 Illegal Operations, Map > Robberies > Illegal Operations, yellow icon nearby, Progress > Gangs, La Cascara $21.6K-$47.2K, Sunrise RV Park $23.8K-$42.2K, Kingpin Bowling $15.1K-$25.6K, all key valuables + safe, unique weapon variants, suppressed from cover, Tyrone fences drugs Ch.3+, Pest Control one per gang, respawn, UE store not in 100% (2026-12-31)",
+   "Part 25: cash trucks: Vice City only (Downtown + Ocean Beach routes), Ch.3, Focus L3+R3, sleep/reload, block/ram/tire, sticky bomb rear doors, guard, $9,720-$21,600 marked bills, own car impounded, Dye Pack Jammer Credit Check, $10K Yasmani tip after Payday Loans + That's Where the Money Is, vault $65K-$205K 4 stars, A Classic Blitz Play (2027-01-01)"
   ],
-  "next_topic": "Cash trucks"
+  "next_topic": "Early mistakes"
  },
  "money": {
   "name": "Legit money tips",
