@@ -531,3 +531,11 @@
 - Quality: 08:40 frame at 4 s: "YOU DROVE PAST / $21K CASH VANS", Part 25, "12 CASH TRUCK SECRETS" = 12 rows, fill ticks in their column, bonus row, "Part 26: Early mistakes • Follow", sources; readable, nothing overlaps.
 - Change: NONE. The 3-day push (user chat, 2026-12-31 19:55) must not be changed before it is judged on 2027-01-03 night (test: one Reel above 500 views or +20 followers); its first broad-topic Reels are the 15:50 meme and 19:40 checklist today.
 - PLAINLY: followers 5, flat for 7 days; every Reel still lands in the ~105-125-reach test pool.
+
+## 2027-01-01 (21:55, night review) — no change; 3-day push day 1: no breakout yet
+- Numbers (Windsor, no cache): 5 followers (+0 since the morning review, +0 for 7 days), 145 media; 19,995 to go to 20,000. All 3 push slots posted today (08:40, 15:50, 19:40; 11:50, 13:10 and 21:50 are off by the push plan, expected); no run failures. Comments: none; replied.json unchanged.
+- Today: **early mistakes checklist (hidden_mechanics Part 26, 19:40, first broad push topic, hook "YOU LOST YOUR CASH") 155 views / 109 reach / 1 like in ~2 h** (best); cash trucks checklist (08:40) 141 / 106; fence-dpad meme (15:50, "missed"-style) 135 / 103. ~431 views across 3 Reels, 1 like, 0 saves, **0 shares, 0 comments**.
+- Push test (one Reel above 500 views OR +20 followers, judged 2027-01-03 night): not met so far. Best 155 views, followers +0. The broad topic started a bit above the recent checklists at the same point (137-152) but stays in the ~105-120-reach test pool.
+- Quality: 19:40 frame at 4 s: "YOU LOST / YOUR CASH", Part 26, "12 EARLY GTA 6 MISTAKES" = 12 rows, fill ticks in their column, bonus row, "Part 27: Fastest money • Follow", sources; readable, nothing overlaps. 15:50 fence-dpad frame at 6 s: setup, Rockstar artwork, punch, handle, credit; fine.
+- Change: NONE. The 3-day push must not be changed before it is judged on 2027-01-03 night.
+- PLAINLY: followers 5, flat for 7 days; every Reel still lands in the ~105-120-reach test pool.
