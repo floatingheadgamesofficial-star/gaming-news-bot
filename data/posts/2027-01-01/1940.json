@@ -1,0 +1,88 @@
+{
+ "tag": "GTA 6 • Part 26",
+ "music": "tense",
+ "theme": "crimson",
+ "anim": "fill",
+ "bg_image": "data/screens/lucia-caminos-14.jpg",
+ "hook": [
+  "YOU LOST",
+  "YOUR CASH"
+ ],
+ "hook_hl": 1,
+ "strip": "12 early GTA 6 mistakes",
+ "strip_side": "Fix these in Chapter 1",
+ "cta": "Part 27: Fastest money • Follow",
+ "sources": [
+  "GamingBolt",
+  "Tom's Guide",
+  "SVG",
+  "FandomWire",
+  "MitchCactus",
+  "Dot Esports"
+ ],
+ "items": [
+  {
+   "icon": "💸",
+   "title": "Cash in your pocket",
+   "detail": "Wasted or Busted = it's gone"
+  },
+  {
+   "icon": "🏠",
+   "title": "Use Jason's stash",
+   "detail": "Under the bedroom floorboards"
+  },
+  {
+   "icon": "🏧",
+   "title": "Bank the rest",
+   "detail": "BuckMe account, deposit at an ATM"
+  },
+  {
+   "icon": "💾",
+   "title": "Trusting autosaves",
+   "detail": "They're rare: rotate manual saves"
+  },
+  {
+   "icon": "😈",
+   "title": "Random killing",
+   "detail": "Pushes your Criminal Profile to Psycho"
+  },
+  {
+   "icon": "🕶️",
+   "title": "Stars gone? Not safe",
+   "detail": "Cops know your outfit and car: swap both"
+  },
+  {
+   "icon": "🚓",
+   "title": "Forcing the impound",
+   "detail": "Ch.1: scissor lift to the roof, no alarm"
+  },
+  {
+   "icon": "🔫",
+   "title": "Rifle on your back",
+   "detail": "It shows: long guns go in the trunk"
+  },
+  {
+   "icon": "🎒",
+   "title": "Carrying everything",
+   "detail": "2 sidearms max, rest in trunk or locker"
+  },
+  {
+   "icon": "🚗",
+   "title": "Own car as getaway",
+   "detail": "Steal one first: yours can get impounded"
+  },
+  {
+   "icon": "📡",
+   "title": "Tracked stolen car",
+   "detail": "Scan it with WAiNK, ditch it if chased"
+  },
+  {
+   "icon": "👁️",
+   "title": "Focus too late",
+   "detail": "Scout guards and entrances before a job"
+  }
+ ],
+ "bonus": {
+  "text": "Don't neglect Lucia: your bond changes who joins missions and which ending you get"
+ }
+}
