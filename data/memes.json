@@ -705,9 +705,9 @@
       "setup": "Me driving my stolen goods all the way across Leonida to find a fence",
       "punch": "your partner can Fence Goods. D-pad Right 📱",
       "img": "data/screens/art-brian-heder-phone.jpg",
-      "focus": "50% 50%",
+      "focus": "50% 12%",
       "fact": "Fences: your partner can Fence Goods via D-pad Right (our 2026-12-25 19:40 fence secrets guide, items checked on 2+ sources)",
-      "used": null,
+      "used": "2027-01-01",
       "style": "missed"
     }
   ]
