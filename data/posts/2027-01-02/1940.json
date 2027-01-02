@@ -1,0 +1,70 @@
+{
+ "tag": "GTA 6 • Part 28",
+ "music": "drive",
+ "theme": "ocean",
+ "anim": "scan",
+ "bg_image": "data/screens/vice-city-24.jpg",
+ "hook": [
+  "YOU DROVE PAST",
+  "A FREE 9.2 THRAX"
+ ],
+ "hook_hl": 1,
+ "strip": "8 fastest cars, ranked",
+ "strip_side": "In-game Speed rating out of 10",
+ "cta": "Part 29: Best free guns • Follow",
+ "sources": [
+  "GameLeap",
+  "Dexerto",
+  "KeenGamer",
+  "FinalBoss",
+  "RankedBoost",
+  "Beebom",
+  "games.gg",
+  "Metaforge"
+ ],
+ "items": [
+  {
+   "icon": "🏆",
+   "title": "Node's Thrax 9.2",
+   "detail": "Scan 10 No Flusher tags, Starfish Island"
+  },
+  {
+   "icon": "🕷️",
+   "title": "Black Widow Emerus",
+   "detail": "8.9: container D-38, Port Vice City"
+  },
+  {
+   "icon": "🌊",
+   "title": "Seaspray Emerus",
+   "detail": "8.9: villa garage, northwest Capri"
+  },
+  {
+   "icon": "🏎️",
+   "title": "Truffade Thrax",
+   "detail": "8.7: fastest stock car in the game"
+  },
+  {
+   "icon": "🚀",
+   "title": "Progen Emerus",
+   "detail": "8.3: second-fastest stock car"
+  },
+  {
+   "icon": "🟠",
+   "title": "Pegassi Vitello",
+   "detail": "8.2: villa garage, Flamingo Pkwy, Waning Sands"
+  },
+  {
+   "icon": "🐉",
+   "title": "Piccia Furia",
+   "detail": "7.8: Palladia Ln mansion, Peacock Estates"
+  },
+  {
+   "icon": "🔥",
+   "title": "Gauntlet Hellfire",
+   "detail": "7.8: fastest muscle car"
+  }
+ ],
+ "bonus": {
+  "text": "Node's Thrax has no tracker: it's free to take, ~$70K to register at Pay 'n' Spray"
+ }
+}
