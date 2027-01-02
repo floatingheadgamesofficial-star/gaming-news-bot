@@ -3169,5 +3169,22 @@
     "story_image": "data/posts/2027-01-02/0840-story.jpg",
     "story_media_id": null,
     "commit": "41362b42d5fcd500f4d7acb074911f9534675289"
+  },
+  {
+    "date": "2027-01-02",
+    "time": "15:53",
+    "slot": "15:50",
+    "type": "meme",
+    "format": "meme",
+    "meme_id": "own-getaway",
+    "style": "missed",
+    "headline": "Me using my own favorite car as the getaway for every single job / it can get impounded. Steal one first 🚗",
+    "bg_image": "data/screens/art-drequan-priest.jpg",
+    "caption_line": "RIP to every ride I ever loved 🥲",
+    "reel_media_id": "18108534812456306",
+    "story_image": "data/posts/2027-01-02/1550-story.jpg",
+    "story_media_id": null,
+    "commit": "00498699fc45b5e2634f3385a881d900a08de574",
+    "note": "3-day push: broad 'early mistakes' missed meme. Added wish-list and autosave missed memes (fresh images). Image: art-drequan-priest.jpg, focus 100% to crop out the club sign."
   }
 ]
