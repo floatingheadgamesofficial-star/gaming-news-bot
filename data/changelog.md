@@ -539,3 +539,12 @@
 - Quality: 19:40 frame at 4 s: "YOU LOST / YOUR CASH", Part 26, "12 EARLY GTA 6 MISTAKES" = 12 rows, fill ticks in their column, bonus row, "Part 27: Fastest money • Follow", sources; readable, nothing overlaps. 15:50 fence-dpad frame at 6 s: setup, Rockstar artwork, punch, handle, credit; fine.
 - Change: NONE. The 3-day push must not be changed before it is judged on 2027-01-03 night.
 - PLAINLY: followers 5, flat for 7 days; every Reel still lands in the ~105-120-reach test pool.
+
+## 2027-01-02 (10:55, morning review) — no change; 3-day push day 1 final: no breakout
+- Numbers (Windsor, no cache): 5 followers (+0 since the night review, +0 for 8 days), 146 media; 19,995 to go to 20,000. All 3 push slots of 2027-01-01 posted, today's 08:40 posted; no run failures. Comments: none; replied.json unchanged.
+- Yesterday (2027-01-01 SGT), final: **early mistakes checklist (hidden_mechanics Part 26, 19:40, broad topic) 161 views / 111 reach / 1 like** (best); cash trucks checklist (08:40) 141 / 106; fence-dpad meme (15:50) 135 / 103. ~437 views, 1 like, **0 saves, 0 shares, 0 comments**.
+- Overnight: fastest money checklist (hidden_mechanics Part 27, 08:40, broad topic, "YOU SKIPPED $205K VAULTS") 156 / 114 / 1 like / **2 saves** in ~2 h: best start of any checklist in ~2 weeks (cash trucks was 137 at the same point), still the ~105-120-reach test pool.
+- Push test (one Reel above 500 views OR +20 followers, judged 2027-01-03 night): not met. Best 161 views, followers +0. Broad topics are slightly ahead of the niche ones (161, 156 vs 137-152), far from 500.
+- Quality: 08:40 frame at 4 s: "YOU SKIPPED / $205K VAULTS", Part 27, "12 FASTEST MONEY MOVES" = 12 rows, fill ticks in their column, bonus row, "Part 28: Fastest cars • Follow" (broad, as the push asks), sources; readable, nothing overlaps.
+- Change: NONE. The 3-day push (user chat 2026-12-31 19:55) must not be changed before it is judged on 2027-01-03 night.
+- PLAINLY: followers 5, flat for 8 days; every Reel still lands in the ~105-120-reach test pool.
