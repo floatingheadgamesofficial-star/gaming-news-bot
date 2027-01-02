@@ -1,0 +1,28 @@
+{
+ "tag": "GTA 6 • Part 27",
+ "music": "drive",
+ "theme": "night",
+ "anim": "tick",
+ "bg_image": "data/screens/raul-bautista-02.jpg",
+ "hook": ["YOU SKIPPED", "$205K VAULTS"],
+ "hook_hl": 1,
+ "strip": "12 fastest money moves",
+ "strip_side": "Chapter by chapter, no glitches",
+ "cta": "Part 28: Fastest cars • Follow",
+ "sources": ["GTABase", "KeenGamer", "FandomWire", "FinalBoss", "Dexerto", "Dot Esports"],
+ "items": [
+  {"icon": "🐊", "title": "Ch.1: animal front", "detail": "Raid behind Three Sheets Liquor, Key Lento"},
+  {"icon": "🏚️", "title": "Gang hideouts reset", "detail": "39 Illegal Operations, raid them again"},
+  {"icon": "📱", "title": "Scan before stealing", "detail": "WAiNK: pick a car with No Tracker"},
+  {"icon": "🚗", "title": "Ch.2: Moses cars", "detail": "About $1K+ each, Port Gellhorn garage"},
+  {"icon": "💥", "title": "Don't wreck the car", "detail": "Damage cuts the pay; not outside his shop"},
+  {"icon": "🔑", "title": "Ch.3: Key Cloner", "detail": "Randy's Zorrusso job unlocks his buyers"},
+  {"icon": "🏎️", "title": "Randy's Wish List", "detail": "$30K+ per car, list in the Reminders app"},
+  {"icon": "💎", "title": "Ch.3: jewelry jobs", "detail": "$10K-$25K: Yasmani, after Boobie Time"},
+  {"icon": "🔓", "title": "Free Snap Gun", "detail": "First jewelry delivery to Yasmani"},
+  {"icon": "✈️", "title": "Pilot Pete drops", "detail": "Air deliveries pay up to $20K"},
+  {"icon": "🏦", "title": "Ch.4: bank vaults", "detail": "Up to $205K: That's Where the Money Is"},
+  {"icon": "🚨", "title": "Vault = 4 stars", "detail": "Plan the escape before you go in"}
+ ],
+ "bonus": {"text": "Smaller banks open earlier: after Credit Check in Chapter 3"}
+}
