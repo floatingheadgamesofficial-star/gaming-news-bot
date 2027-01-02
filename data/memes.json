@@ -709,6 +709,36 @@
       "fact": "Fences: your partner can Fence Goods via D-pad Right (our 2026-12-25 19:40 fence secrets guide, items checked on 2+ sources)",
       "used": "2027-01-01",
       "style": "missed"
+    },
+    {
+      "id": "own-getaway",
+      "setup": "Me using my own favorite car as the getaway for every single job",
+      "punch": "it can get impounded. Steal one first 🚗",
+      "img": "data/screens/art-drequan-priest.jpg",
+      "focus": "100% 50%",
+      "fact": "Using your own car as a getaway can get it impounded; steal one first (our 2027-01-01 19:40 early mistakes guide, each row agreed by 2+ of GamingBolt, Tom's Guide, SVG, FandomWire, MitchCactus, Dot Esports)",
+      "used": "2027-01-02",
+      "style": "missed"
+    },
+    {
+      "id": "wish-list",
+      "setup": "Me selling every stolen car for pocket change like it's a side hustle",
+      "punch": "Randy's Wish List pays $30K+. It's in Reminders 🏎️",
+      "img": "data/screens/ambrosia-06.jpg",
+      "focus": "50% 50%",
+      "fact": "Randy's Wish List pays $30K+ per car, the list is in the Reminders app (unlocked via the Chapter 3 Zorrusso job) (our 2027-01-02 08:40 fastest money guide, each row agreed by 2+ of GTABase, KeenGamer, FandomWire, FinalBoss, Dexerto, Dot Esports, Beebom)",
+      "used": null,
+      "style": "missed"
+    },
+    {
+      "id": "autosave",
+      "setup": "Me trusting the autosave after a 2-hour grind",
+      "punch": "autosaves are rare. Rotate manual saves 💾",
+      "img": "data/screens/jason-and-lucia-07.jpg",
+      "focus": "50% 50%",
+      "fact": "Autosaves are rare; keep rotating manual saves (our 2027-01-01 19:40 early mistakes guide, each row agreed by 2+ of GamingBolt, Tom's Guide, SVG, FandomWire, MitchCactus, Dot Esports)",
+      "used": null,
+      "style": "missed"
     }
   ]
 }
